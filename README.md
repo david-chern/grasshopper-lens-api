@@ -53,15 +53,15 @@ counts, ratings, bands, maFlags — is identical between the forms
 
 ## Publish state (Dec 18, 2026)
 
-**Staged locally, awaiting David's push tap:** API v0.0.4 — the
-data sync to Lens v2.1.9 (`data_v159`, data through 2026-12-17).
-Verified Dec 18, 2026: meta/index/healthz consistent at 0.0.4 /
-2.1.9 / 2026-12-17; ticker catalogue 100 symbols identical to the
+**Live:** API v0.0.4 — published Dec 18, 2026, serving Lens
+v2.1.9 data through the Dec 17, 2026 close (the data sync to
+Lens v2.1.9, `data_v159`, data through 2026-12-17). Verified
+Dec 18, 2026: meta/index/healthz consistent at 0.0.4 / 2.1.9 /
+2026-12-17; ticker catalogue 100 symbols identical to the
 `data_v159` source set; all 100 per-ticker files field-for-field
 identical to the `data_v159` source (levels, bands, maFlags —
 32,600 levels total); service bytes equal static bytes on the
-sampled tickers. **Live still serves v0.0.3** (below) until the
-push runs.
+sampled tickers; cold-verified live after the push.
 
 **Live:** https://david-chern.github.io/grasshopper-lens-api/ —
 GitHub Pages serving the export from the `main` branch of the
@@ -70,5 +70,5 @@ only thing in that repo). The same export also sits on the
 `gh-pages` branch of `david-chern/otb-trade-desk`. API v0.0.3
 added the root `index.html` landing page; v0.0.2 served the data
 paths only, so the bare root URL returned Pages' "Site not found"
-404. Data payloads are unchanged from v0.0.2 (Lens v2.1.8,
-`data_v158`, data through 2026-12-16).
+404. v0.0.3's data payloads were unchanged from v0.0.2 (Lens
+v2.1.8, `data_v158`, data through 2026-12-16).
