@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grasshopper Lens API — Standard tier</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; margin: 2.5rem auto;
+         max-width: 42rem; padding: 0 1rem; color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.6rem; margin-bottom: 0.25rem; }
+  .tier { color: #555; margin-top: 0; }
+  table { border-collapse: collapse; margin: 1rem 0; }
+  th, td { text-align: left; padding: 0.3rem 1.2rem 0.3rem 0; vertical-align: top; }
+  th { color: #555; font-weight: 600; }
+  code { background: #f0f0f0; padding: 0.1rem 0.35rem; border-radius: 4px; }
+  a { color: #0b5cad; }
+</style>
+</head>
+<body>
+<h1>Grasshopper Lens API</h1>
+<p class="tier">Standard tier — read-only JSON API over the published Grasshopper Lens dataset.</p>
+<table>
+  <tr><th>API version</th><td>0.0.3</td></tr>
+  <tr><th>Lens release</th><td>v2.1.8</td></tr>
+  <tr><th>Data through</th><td>2026-12-16</td></tr>
+</table>
+<h2>Endpoints</h2>
+<ul>
+  <li><a href="index.json"><code>index.json</code></a> — status + meta</li>
+  <li><a href="api/v1/meta.json"><code>api/v1/meta.json</code></a> — product, version, Lens release, data-through date</li>
+  <li><a href="api/v1/tickers.json"><code>api/v1/tickers.json</code></a> — the ticker catalogue</li>
+  <li><a href="api/v1/levels/SPY.json"><code>api/v1/levels/SPY.json</code></a> — levels, bands and MA flags for one ticker (example: SPY; replace the symbol with any ticker from the catalogue)</li>
+</ul>
+<p>The static form carries every timeframe in each per-ticker file;
+filter client-side on each level's <code>tf</code> field.</p>
+</body>
+</html>
