@@ -1,8 +1,8 @@
 {
  "status": "ok",
- "version": "0.0.3",
+ "version": "0.0.4",
  "product": "Grasshopper Lens API",
- "apiVersion": "0.0.3",
- "lensRelease": "2.1.8",
- "dataThrough": "2026-12-16"
+ "apiVersion": "0.0.4",
+ "lensRelease": "2.1.9",
+ "dataThrough": "2026-12-17"
 }

@@ -1,8 +1,8 @@
 {
  "ticker": "DELL",
- "lensRelease": "2.1.8",
- "dataThrough": "2026-12-16",
- "count": 495,
+ "lensRelease": "2.1.9",
+ "dataThrough": "2026-12-17",
+ "count": 496,
  "levels": [
   {
    "price": 595.51,
@@ -2465,6 +2465,27 @@
    "last": "2026-11-05"
   },
   {
+   "price": 351.58,
+   "role": "RESISTANCE",
+   "tf": "weekly",
+   "born": "2026-12-14",
+   "rating": 2,
+   "ratingRaw": "2/100",
+   "brk": ""
+  },
+  {
+   "price": 351.58,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "born": "2026-12-17",
+   "rating": 1,
+   "ratingRaw": "1/100",
+   "brk": "",
+   "prints": 1,
+   "first": "2026-12-17",
+   "last": "2026-12-17"
+  },
+  {
    "price": 350.36,
    "role": "RESISTANCE",
    "tf": "daily",
@@ -2537,16 +2558,16 @@
    "last": "2026-11-30"
   },
   {
-   "price": 336.72,
+   "price": 336.5,
    "role": "SUPPORT",
    "tf": "daily",
    "born": "2026-12-09",
-   "rating": 1,
-   "ratingRaw": "1/100",
-   "brk": "2026-12-10",
-   "prints": 1,
+   "rating": 2,
+   "ratingRaw": "2/100",
+   "brk": "",
+   "prints": 2,
    "first": "2026-12-09",
-   "last": "2026-12-09"
+   "last": "2026-12-17"
   },
   {
    "price": 336.36,
@@ -2692,20 +2713,11 @@
   {
    "price": 324.82,
    "role": "RESISTANCE",
-   "tf": "weekly",
-   "born": "2026-12-14",
-   "rating": 2,
-   "ratingRaw": "2/100",
-   "brk": ""
-  },
-  {
-   "price": 324.82,
-   "role": "RESISTANCE",
    "tf": "daily",
    "born": "2026-12-16",
    "rating": 1,
    "ratingRaw": "1/100",
-   "brk": "",
+   "brk": "2026-12-17",
    "prints": 1,
    "first": "2026-12-16",
    "last": "2026-12-16"
@@ -6518,9 +6530,9 @@
    "upper": "353.50 (1/100)",
    "top": "4/100",
    "anchor": "\u2014",
-   "sidx": "7/300 = 2%",
+   "sidx": "10/500 = 2%",
    "bstr": "4/100",
-   "members": "350.36: 2/100, 352.70: 4/100, 353.50: 1/100"
+   "members": "350.36: 2/100, 351.58: 2/100, 351.58: 1/100, 352.70: 4/100, 353.50: 1/100"
   },
   {
    "band": "345.28\u2013346.75",
@@ -6549,17 +6561,17 @@
    "members": "336.36: 4/100, 336.36: 4/100, 337.00: 1/100"
   },
   {
-   "band": "333.50\u2013336.72",
+   "band": "333.50\u2013336.50",
    "role": "SUPPORT",
-   "width": "0.97%",
+   "width": "0.90%",
    "tier": "<=1%",
    "lower": "333.50 (3/100)",
-   "upper": "336.72 (1/100)",
+   "upper": "336.50 (2/100)",
    "top": "3/100",
    "anchor": "ANCHOR 333.50",
-   "sidx": "6/300 = 2%",
+   "sidx": "7/300 = 2%",
    "bstr": "4/100",
-   "members": "333.50: 3/100, 335.20: 2/100, 336.72: 1/100"
+   "members": "333.50: 3/100, 335.20: 2/100, 336.50: 2/100"
   },
   {
    "band": "328.30\u2013331.12",
@@ -6579,13 +6591,13 @@
    "role": "RESISTANCE",
    "width": "0.90%",
    "tier": "<=1%",
-   "lower": "324.82 (2/100)",
+   "lower": "324.82 (1/100)",
    "upper": "327.73 (5/100)",
    "top": "5/100",
    "anchor": "ANCHOR 327.73",
-   "sidx": "8/300 = 3%",
+   "sidx": "6/200 = 3%",
    "bstr": "6/100",
-   "members": "324.82: 2/100, 324.82: 1/100, 327.73: 5/100"
+   "members": "324.82: 1/100, 327.73: 5/100"
   },
   {
    "band": "322.31\u2013325.10",
@@ -7604,27 +7616,63 @@
  ],
  "maFlags": {
   "emas": {
-   "e21": 335.28,
-   "e50": 377.26,
-   "e200": 338.99
+   "e21": 336.59,
+   "e50": 376.18,
+   "e200": 339.1
   },
   "flags": [
    {
     "ma": "21-day",
-    "maValue": 335.28,
+    "maValue": 336.59,
     "kind": "level",
-    "price": 335.2,
+    "price": 337,
+    "role": "RESISTANCE",
+    "tf": "daily",
+    "rating": 1
+   },
+   {
+    "ma": "21-day",
+    "maValue": 336.59,
+    "kind": "level",
+    "price": 336.5,
     "role": "SUPPORT",
     "tf": "daily",
     "rating": 2
    },
    {
     "ma": "21-day",
-    "maValue": 335.28,
+    "maValue": 336.59,
+    "kind": "level",
+    "price": 336.36,
+    "role": "RESISTANCE",
+    "tf": "weekly",
+    "rating": 4
+   },
+   {
+    "ma": "21-day",
+    "maValue": 336.59,
+    "kind": "level",
+    "price": 336.36,
+    "role": "RESISTANCE",
+    "tf": "daily",
+    "rating": 4
+   },
+   {
+    "ma": "21-day",
+    "maValue": 336.59,
     "kind": "band",
-    "band": "333.50\u2013336.72",
-    "role": "SUPPORT",
+    "band": "336.36\u2013337.00",
+    "role": "RESISTANCE",
     "bstr": "4/100"
+   },
+   {
+    "ma": "21-day",
+    "maValue": 336.59,
+    "kind": "storm edge",
+    "storm": "Volatility storm",
+    "edge": "upper",
+    "price": 337,
+    "stormRange": "333.5\u2013337"
    }
   ]
  }

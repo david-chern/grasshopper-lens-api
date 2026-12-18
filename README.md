@@ -5,10 +5,10 @@ The API computes nothing: the Lens engine already computed every
 level, band and MA flag and saved one JSON file per ticker in
 `data/`; the API serves those files.
 
-- **API version:** 0.0.3 (its own version line)
-- **Serves:** Lens v2.1.8, dataset `data_v158`
-- **Data through:** 2026-12-16 (the Dec 16, 2026 close)
-- **Ratings:** the v2.1.8 scale — `rating` is an integer and
+- **API version:** 0.0.4 (its own version line)
+- **Serves:** Lens v2.1.9, dataset `data_v159`
+- **Data through:** 2026-12-17 (the Dec 17, 2026 close)
+- **Ratings:** the v2.1.9 scale — `rating` is an integer and
   `ratingRaw` reads `"x/100"` (SCALE_MAX = 100 since Lens v2.1.8).
 
 ## Two forms, one contract
@@ -23,7 +23,7 @@ python3 -m service.app        # from this folder; PORT env var overrides the por
 
 | Path | Answer |
 |---|---|
-| `GET /healthz` | `{"status": "ok", "version": "0.0.3"}` |
+| `GET /healthz` | `{"status": "ok", "version": "0.0.4"}` |
 | `GET /api/v1/meta` | product, apiVersion, lensRelease, dataThrough |
 | `GET /api/v1/tickers` | `{"tickers": [...]}` — 100 symbols |
 | `GET /api/v1/levels/<SYM>` | `{ticker, lensRelease, dataThrough, count, levels, bands, maFlags}`; optional `?tf=daily|weekly|monthly` filters levels by timeframe; unknown ticker → 404 |
@@ -48,10 +48,20 @@ own answers and the two forms cannot drift.
 the static per-ticker file always carries every timeframe; clients
 filter client-side on each level's `tf` field. Everything else —
 counts, ratings, bands, maFlags — is identical between the forms
-(verified at build: 100 ticker files, 32,535 levels total, SPY
+(verified at build: 100 ticker files, 32,600 levels total, SPY
 696.09 at rating 17 / `"17/100"`).
 
-## Publish state (Dec 17, 2026)
+## Publish state (Dec 18, 2026)
+
+**Staged locally, awaiting David's push tap:** API v0.0.4 — the
+data sync to Lens v2.1.9 (`data_v159`, data through 2026-12-17).
+Verified Dec 18, 2026: meta/index/healthz consistent at 0.0.4 /
+2.1.9 / 2026-12-17; ticker catalogue 100 symbols identical to the
+`data_v159` source set; all 100 per-ticker files field-for-field
+identical to the `data_v159` source (levels, bands, maFlags —
+32,600 levels total); service bytes equal static bytes on the
+sampled tickers. **Live still serves v0.0.3** (below) until the
+push runs.
 
 **Live:** https://david-chern.github.io/grasshopper-lens-api/ —
 GitHub Pages serving the export from the `main` branch of the
