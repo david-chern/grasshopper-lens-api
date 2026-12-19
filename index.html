@@ -94,7 +94,7 @@
 <body>
 <header class="strip">
   <span class="prod">Grasshopper Lens API</span>
-  <span class="stamp">API <strong>v0.0.7</strong></span>
+  <span class="stamp">API <strong>v0.0.8</strong></span>
   <span class="stamp">Lens <strong>v2.2.4</strong></span>
   <span class="stamp">Data through <strong>December 18, 2026</strong></span>
 </header>
@@ -105,23 +105,30 @@ Grasshopper Lens dataset. No account, no API key, nothing to install:
 every answer is a plain web address you can open in a browser.</p>
 
 <div class="new">
-<strong>New in API v0.0.7 — a contract fix: every answer
-is JSON again.</strong>
+<strong>New in API v0.0.8 — older Lens releases, exactly
+as they were published.</strong>
 <ul>
-  <li><strong>The fix:</strong> the Python service used to answer any
-      non-<code>GET</code> request (<code>POST</code>, <code>PUT</code>,
-      <code>DELETE</code>, <code>PATCH</code>) with a bare HTTP 501 and
-      an HTML error page — the one crack in this API’s always-JSON
-      contract. It now answers <strong>405</strong> with the same JSON
-      error shape as every other answer: the API is read-only, and now
-      it says so in JSON.</li>
-  <li><strong>Nothing else changed:</strong> same data — Lens
-      v2.2.4 (dataset <code>data_v160</code>) through the
-      December 18, 2026 close, with <strong>483 “MA
-      meets level” alert events across 95 tickers</strong>
-      and <strong>527 storms across 100
-      tickers</strong>. Storms and the searchable catalogue arrived in
-      v0.0.6 and are untouched.</li>
+  <li><strong>The history surface:</strong> every retained Lens
+      dataset — back to Lens v2.1.0 (data through the December 10,
+      2026 close) — is now served under its own release and
+      data-through labels, so you can ask for a past release’s levels
+      exactly as that release published them. Start from the
+      <a href="api/v1/versions.json">versions index</a>, or read
+      <a href="#older">Older Lens releases</a> below.</li>
+  <li><strong>Honest by construction:</strong> each older dataset
+      carries only what it genuinely contains — levels and bands for
+      the oldest, MA flags from <code>data_v158</code>, alert events
+      for <code>data_v159</code> (genuinely computed by Lens at the
+      time), storms only in the current dataset. Nothing is
+      back-filled or recomputed.</li>
+  <li><strong>Nothing about the current data changed:</strong> same
+      data — Lens v2.2.4 (dataset <code>data_v160</code>)
+      through the December 18, 2026 close, with
+      <strong>483 “MA meets level” alert events across
+      95 tickers</strong> and <strong>527
+      storms across 100 tickers</strong>. The v0.0.7
+      always-JSON fix (non-<code>GET</code> answers 405 in JSON)
+      stands.</li>
 </ul>
 </div>
 
@@ -198,7 +205,69 @@ own code would fetch.</p>
       <td>All “MA meets level” alert events at once, grouped by ticker.</td></tr>
   <tr><td><a href="api/v1/storms.json"><code>api/v1/storms.json</code></a></td>
       <td>All storms at once, grouped by ticker (new in v0.0.6): kind, span, mass per side, band and level counts, category.</td></tr>
+  <tr><td><a href="api/v1/versions.json"><code>api/v1/versions.json</code></a></td>
+      <td>The versions index (new in v0.0.8): every retained older Lens dataset with its own Lens release, data-through date and surfaces. See <a href="#older">Older Lens releases</a>.</td></tr>
+  <tr><td><a href="api/v1/history/data_v152/levels/SPY.json"><code>api/v1/history/data_v152/levels/SPY.json</code></a></td>
+      <td>One ticker in one older dataset (new in v0.0.8): the levels exactly as that dataset published them, labeled with its own release. Swap the dataset and symbol as needed; each dataset also has a <code>history/&lt;dataset&gt;/meta.json</code>.</td></tr>
 </table></div>
+
+<h2 id="older">Older Lens releases</h2>
+<p>The current answers always describe the latest Lens release.
+This section is the opposite: <strong>a past release’s data, exactly
+as that release published it</strong> — the same levels, with the
+ratings and labels of their day, so a number you quoted last week
+can be re-checked against the release it came from.</p>
+<p><strong>How to ask.</strong> On this static site, each retained
+dataset lives under its own path:
+<code>api/v1/history/&lt;dataset&gt;/levels/&lt;SYM&gt;.json</code>
+(with a <code>meta.json</code> beside it). The Python service form
+takes a selector instead — <code>GET /api/v1/levels/SPY?dataset=data_v152</code>
+and <code>GET /api/v1/meta?dataset=data_v152</code>; an unknown
+dataset name answers a JSON 400, never the current data. The
+<a href="api/v1/versions.json">versions index</a>
+(<code>GET /api/v1/versions</code> on the service) lists every
+retained dataset with its labels.</p>
+<p><strong>The honesty rule.</strong> Every versioned answer carries
+<strong>its own</strong> <code>lensRelease</code> and
+<code>dataThrough</code> — the release that published that dataset
+and the close its data runs through — plus the dataset’s own
+reference close for the ticker. Nothing is relabeled with today’s
+release, and nothing is back-filled: a dataset carries only the
+surfaces it genuinely has. Levels and bands exist for all of them;
+MA flags arrive at <code>data_v158</code>; “MA meets level” events
+exist for <code>data_v159</code> because Lens genuinely computed
+them at that close (and for the current dataset); storms were only
+ever published for the current dataset, so older datasets have
+none. Each answer’s <code>surfaces</code> list says what it
+carries.</p>
+<p><strong>Releases are not datasets.</strong> History is by
+published dataset, because the two do not map 1:1 — Lens v2.2.2,
+v2.2.3 and v2.2.4 all ride the current dataset
+(<code>data_v160</code>), and the same happened earlier in the line
+(v2.1.2 rode <code>data_v153</code>; v2.1.6 and v2.1.7 rode
+<code>data_v156</code>; v2.2.0 and v2.2.1 rode
+<code>data_v159</code>). Each dataset below is labeled with the
+release that <em>published</em> it. There is no
+<code>data_v157</code>: the Lens sequence jumps from
+<code>data_v156</code> to <code>data_v158</code>, and no v157
+dataset was retained. One more worth knowing:
+<code>data_v158</code> holds the same market data as
+<code>data_v156</code> (through the December 16, 2026 close) —
+what changed was the rating scale (SCALE_MAX 100) and the arrival
+of MA flags, so the closes match and the ratings differ.</p>
+<div class="tw"><table class="eps">
+  <tr><th>Dataset</th><th>Lens release</th><th>Data through</th><th>SPY close</th><th>Carries</th></tr>
+<tr><td><a href="api/v1/history/data_v152/meta.json"><code>data_v152</code></a></td><td>Lens v2.1.0</td><td>2026-12-10</td><td>703.5</td><td>levels, bands</td></tr>
+<tr><td><a href="api/v1/history/data_v153/meta.json"><code>data_v153</code></a></td><td>Lens v2.1.1</td><td>2026-12-11</td><td>705.29</td><td>levels, bands</td></tr>
+<tr><td><a href="api/v1/history/data_v154/meta.json"><code>data_v154</code></a></td><td>Lens v2.1.3</td><td>2026-12-14</td><td>697.43</td><td>levels, bands</td></tr>
+<tr><td><a href="api/v1/history/data_v155/meta.json"><code>data_v155</code></a></td><td>Lens v2.1.4</td><td>2026-12-15</td><td>688.57</td><td>levels, bands</td></tr>
+<tr><td><a href="api/v1/history/data_v156/meta.json"><code>data_v156</code></a></td><td>Lens v2.1.5</td><td>2026-12-16</td><td>696.15</td><td>levels, bands</td></tr>
+<tr><td><a href="api/v1/history/data_v158/meta.json"><code>data_v158</code></a></td><td>Lens v2.1.8</td><td>2026-12-16</td><td>696.15</td><td>levels, bands, maFlags</td></tr>
+<tr><td><a href="api/v1/history/data_v159/meta.json"><code>data_v159</code></a></td><td>Lens v2.1.9</td><td>2026-12-17</td><td>719.14</td><td>levels, bands, maFlags, events</td></tr>
+<tr><td><a href="api/v1/history/data_v160/meta.json"><code>data_v160</code></a></td><td>Lens v2.2.4 (current)</td><td>2026-12-18</td><td>727.39</td><td>levels, bands, maFlags, events, storms</td></tr>
+</table></div>
+<p class="muted">“Also rode” notes and the full per-dataset detail
+are in the <a href="api/v1/versions.json">versions index</a>.</p>
 
 <h2>What an alert event looks like</h2>
 <p>One real event from the December 18, 2026 close:</p>
@@ -291,7 +360,7 @@ Category 5 at 1000 and above.</p>
       something (<code>POST</code>, <code>PUT</code>, <code>DELETE</code>,
       <code>PATCH</code>) and the service answers 405 with a JSON
       error — every answer this API gives is JSON, errors included.</li>
-  <li><strong>Versions:</strong> the API version (v0.0.7) and the
+  <li><strong>Versions:</strong> the API version (v0.0.8) and the
       Lens release (v2.2.4) are separate lines — the API can gain
       a surface (like storms) without the underlying Lens data changing,
       and the data can refresh without the API changing.</li>

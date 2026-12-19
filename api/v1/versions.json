@@ -1,0 +1,151 @@
+{
+ "product": "Grasshopper Lens API",
+ "apiVersion": "0.0.8",
+ "current": "data_v160",
+ "note": "Each dataset is labeled with the Lens release that published it and its own data-through date, from the Lens release records \u2014 see build_history.py. Releases do not map 1:1 to datasets; alsoRodeBy lists the later releases that rode the same dataset.",
+ "versions": [
+  {
+   "dataset": "data_v152",
+   "lensRelease": "2.1.0",
+   "pageVersion": "1.11.0",
+   "dataThrough": "2026-12-10",
+   "spyClose": 703.5,
+   "tickers": 100,
+   "surfaces": [
+    "levels",
+    "bands"
+   ],
+   "current": false,
+   "alsoRodeBy": [],
+   "note": "The Dec 10, 2026 fold-in: the 100-ticker expansion dataset."
+  },
+  {
+   "dataset": "data_v153",
+   "lensRelease": "2.1.1",
+   "pageVersion": "1.11.1",
+   "dataThrough": "2026-12-11",
+   "spyClose": 705.29,
+   "tickers": 100,
+   "surfaces": [
+    "levels",
+    "bands"
+   ],
+   "current": false,
+   "alsoRodeBy": [
+    "2.1.2"
+   ],
+   "note": "The Dec 11, 2026 fold-in. Lens v2.1.2 (postMessage hardening) later rode this same dataset."
+  },
+  {
+   "dataset": "data_v154",
+   "lensRelease": "2.1.3",
+   "pageVersion": "1.11.3",
+   "dataThrough": "2026-12-14",
+   "spyClose": 697.43,
+   "tickers": 100,
+   "surfaces": [
+    "levels",
+    "bands"
+   ],
+   "current": false,
+   "alsoRodeBy": [],
+   "note": "The Dec 14, 2026 fold-in."
+  },
+  {
+   "dataset": "data_v155",
+   "lensRelease": "2.1.4",
+   "pageVersion": "1.11.4",
+   "dataThrough": "2026-12-15",
+   "spyClose": 688.57,
+   "tickers": 100,
+   "surfaces": [
+    "levels",
+    "bands"
+   ],
+   "current": false,
+   "alsoRodeBy": [],
+   "note": "The Dec 15, 2026 fold-in."
+  },
+  {
+   "dataset": "data_v156",
+   "lensRelease": "2.1.5",
+   "pageVersion": "1.11.5",
+   "dataThrough": "2026-12-16",
+   "spyClose": 696.15,
+   "tickers": 100,
+   "surfaces": [
+    "levels",
+    "bands"
+   ],
+   "current": false,
+   "alsoRodeBy": [
+    "2.1.6",
+    "2.1.7"
+   ],
+   "note": "The Dec 16, 2026 fold-in. Lens v2.1.6 (confluence polish) and v2.1.7 (scale hardening) later rode this same dataset."
+  },
+  {
+   "dataset": "data_v158",
+   "lensRelease": "2.1.8",
+   "pageVersion": "1.11.8",
+   "dataThrough": "2026-12-16",
+   "spyClose": 696.15,
+   "tickers": 100,
+   "surfaces": [
+    "levels",
+    "bands",
+    "maFlags"
+   ],
+   "current": false,
+   "alsoRodeBy": [],
+   "note": "No new market data: the data_v156 candles carried byte-identical (data through the Dec 16, 2026 close), re-rated on the SCALE_MAX 100 scale with MA-reinforced flags added. Same closes as data_v156, different ratings \u2014 that is the point of the release."
+  },
+  {
+   "dataset": "data_v159",
+   "lensRelease": "2.1.9",
+   "pageVersion": "1.11.9",
+   "dataThrough": "2026-12-17",
+   "spyClose": 719.14,
+   "tickers": 100,
+   "surfaces": [
+    "levels",
+    "bands",
+    "maFlags",
+    "events"
+   ],
+   "current": false,
+   "alsoRodeBy": [
+    "2.2.0",
+    "2.2.1"
+   ],
+   "note": "The Dec 17, 2026 fold-in. Lens v2.2.0 (MA meets level) and v2.2.1 later rode this same dataset. Its MA-meets-level events (524 across 95 tickers, data_v159 diffed against data_v158) were genuinely computed by Lens and are served with it.",
+   "events": {
+    "count": 524,
+    "tickers": 95,
+    "date": "2026-12-17",
+    "priorDataset": "data_v158"
+   }
+  },
+  {
+   "dataset": "data_v160",
+   "lensRelease": "2.2.4",
+   "pageVersion": "1.12.2",
+   "dataThrough": "2026-12-18",
+   "spyClose": 727.39,
+   "tickers": 100,
+   "surfaces": [
+    "levels",
+    "bands",
+    "maFlags",
+    "events",
+    "storms"
+   ],
+   "current": true,
+   "alsoRodeBy": [
+    "2.2.3"
+   ],
+   "note": "The Dec 18, 2026 fold-in, first published by Lens v2.2.2. Lens v2.2.3 (version stamps) and v2.2.4 (storms) rode it; the API serves it under its current label, v2.2.4. This is the current dataset \u2014 the same files as data/, events/ and storms/, not a vendored copy.",
+   "firstPublishedBy": "2.2.2"
+  }
+ ]
+}

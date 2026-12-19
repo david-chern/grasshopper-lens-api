@@ -1,0 +1,12 @@
+{
+ "product": "Grasshopper Lens API",
+ "apiVersion": "0.0.8",
+ "dataset": "data_v158",
+ "lensRelease": "2.1.8",
+ "dataThrough": "2026-12-16",
+ "surfaces": [
+  "levels",
+  "bands",
+  "maFlags"
+ ]
+}

@@ -5,9 +5,38 @@ The API computes nothing: the Lens engine already computed every
 level, band and MA flag and saved one JSON file per ticker in
 `data/`; the API serves those files.
 
-- **API version:** 0.0.7 (its own version line)
+- **API version:** 0.0.8 (its own version line)
 - **Serves:** Lens v2.2.4, dataset `data_v160`
 - **Data through:** 2026-12-18 (the Dec 18, 2026 close)
+- **New in 0.0.8 — older Lens releases, exactly as published
+  (feature):** every retained Lens dataset — `data_v152` through
+  `data_v160` — is now served under its OWN Lens release and
+  data-through labels, so a customer can call a past release's
+  data exactly as that release published it. The service takes a
+  selector, `?dataset=data_vNNN`, on `/api/v1/meta` and
+  `/api/v1/levels/<SYM>` (an unknown dataset answers a JSON 400,
+  never silent current data), plus a versions index at
+  `GET /api/v1/versions`; the static export mirrors it as
+  `api/v1/versions.json` and `api/v1/history/<dataset>/…` paths.
+  Each dataset is labeled with the Lens release that published
+  it, from the Lens release records (see `build_history.py`):
+  data_v152 = v2.1.0 (through 2026-12-10), v153 = v2.1.1,
+  v154 = v2.1.3, v155 = v2.1.4, v156 = v2.1.5, v158 = v2.1.8
+  (the v156 data re-rated on SCALE_MAX 100, same Dec 16 close),
+  v159 = v2.1.9, v160 = v2.2.2's fold-in, served under its
+  current label v2.2.4. Releases do NOT map 1:1 to datasets —
+  v2.1.2 rode data_v153, v2.1.6/v2.1.7 rode data_v156, v2.2.0/
+  v2.2.1 rode data_v159, v2.2.3/v2.2.4 ride data_v160 — so
+  history is by published dataset; there is no `data_v157`.
+  Honesty rule: a versioned answer carries only the surfaces
+  that dataset genuinely has — levels/bands for the oldest,
+  MA flags from data_v158, "MA meets level" events for
+  data_v159 (genuinely computed by Lens at that close: 524
+  across 95 tickers) and the current dataset, storms only for
+  the current dataset. Nothing is back-filled. Default routes
+  are byte-identical to the v0.0.7 export (tree-hash verified
+  in `smoke_test.py`, 46/46, with service↔static parity on all
+  914 endpoint files). See `V008_BUILD.md`.
 - **New in 0.0.7 — the contract fix (fixes/testing only):** the
   Python service answered any non-`GET` request with
   `BaseHTTPRequestHandler`'s bare HTML **501**, breaking the
@@ -65,11 +94,14 @@ python3 -m service.app        # from this folder; PORT env var overrides the por
 
 | Path | Answer |
 |---|---|
-| `GET /healthz` | `{"status": "ok", "version": "0.0.7"}` |
+| `GET /healthz` | `{"status": "ok", "version": "0.0.8"}` |
 | `GET /api/v1/meta` | product, apiVersion, lensRelease, dataThrough, plus an `events` summary (type, date, count, tickers) and a `storms` summary (label, date, count, tickers) |
 | `GET /api/v1/tickers` | `{"tickers": [...]}` — 100 symbols |
 | `GET /api/v1/catalogue` | `{lensRelease, dataThrough, count, catalogue}` — per-ticker summary: close, nearest support/resistance, level/storm/event counts (new in 0.0.6) |
 | `GET /api/v1/levels/<SYM>` | `{ticker, lensRelease, dataThrough, count, levels, bands, maFlags, eventCount, events, stormCount, storms}`; optional `?tf=daily|weekly|monthly` filters levels by timeframe; unknown ticker → 404 |
+| `GET /api/v1/versions` | `{product, apiVersion, current, note, versions}` — the versions index (new in 0.0.8): every retained dataset with its own lensRelease, dataThrough, SPY close, surfaces and notes |
+| `GET /api/v1/meta?dataset=<DS>` | the meta answer for a retained older dataset (new in 0.0.8): that dataset's own lensRelease / dataThrough / surfaces, with events/storms blocks only where the dataset genuinely carries them; unknown dataset → 400 |
+| `GET /api/v1/levels/<SYM>?dataset=<DS>` | one ticker exactly as dataset `<DS>` published it (new in 0.0.8): `{ticker, dataset, lensRelease, dataThrough, referenceClose, surfaces, count, levels, bands, maFlags}` plus `events` / `storms` only where that dataset has them; `?tf=` still applies; unknown dataset → 400, unknown ticker → 404 |
 | `GET /api/v1/events` | `{type, label, lensRelease, dataThrough, date, count, tickers, events}` — every "MA meets level" event, grouped by ticker (only tickers with events appear) |
 | `GET /api/v1/storms` | `{label, lensRelease, dataThrough, date, count, tickers, storms}` — every storm, grouped by ticker, verbatim from the Lens v2.2.4 enriched payload (new in 0.0.6) |
 
@@ -91,19 +123,41 @@ own answers and the two forms cannot drift.
 | `GET /api/v1/levels/<SYM>` | `static/api/v1/levels/<SYM>.json` |
 | `GET /api/v1/events` | `static/api/v1/events.json` |
 | `GET /api/v1/storms` | `static/api/v1/storms.json` |
+| `GET /api/v1/versions` | `static/api/v1/versions.json` |
+| `GET /api/v1/meta?dataset=<DS>` | `static/api/v1/history/<DS>/meta.json` |
+| `GET /api/v1/levels/<SYM>?dataset=<DS>` | `static/api/v1/history/<DS>/levels/<SYM>.json` |
 
 **`?tf=` cannot be static.** A file server cannot run queries, so
 the static per-ticker file always carries every timeframe; clients
-filter client-side on each level's `tf` field. Everything else —
-counts, ratings, bands, maFlags, events, storms — is identical
-between the forms (verified at the v0.0.6 staging build: 100 ticker
-files, 32,653 levels total, 483 events across 95 tickers, 527
-storms across 100 tickers, service bytes equal to static bytes on
-every endpoint including all 100 per-ticker files; re-verified at
-the v0.0.7 build by `smoke_test.py` — parity 105/105 endpoint
-files, plus the combined `index.json`).
+filter client-side on each level's `tf` field. **The `?dataset=`
+selector cannot be static either** — each retained dataset gets
+its own `history/<dataset>/` folder instead (new in 0.0.8).
+Everything else — counts, ratings, bands, maFlags, events,
+storms — is identical between the forms (verified at the v0.0.6
+staging build: 100 ticker files, 32,653 levels total, 483 events
+across 95 tickers, 527 storms across 100 tickers, service bytes
+equal to static bytes on every endpoint including all 100
+per-ticker files; re-verified at the v0.0.7 build by
+`smoke_test.py` — parity 105/105 endpoint files, plus the
+combined `index.json`; re-verified at the v0.0.8 build —
+46/46 checks, parity on all 914 endpoint files including the
+808 history files, and the 104 unversioned default files
+byte-identical to the v0.0.7 export by tree hash).
 
 ## Publish state (Dec 19, 2026)
+
+**Built, NOT published: API v0.0.8** (built Dec 19, 2026; publish
+awaits David's tap) — the older-Lens feature release: the
+`?dataset=` selector and `/api/v1/versions` index on the service,
+the `history/<dataset>/` tree on the static export, every
+retained dataset (data_v152–data_v160) served under its own Lens
+release and data-through labels, events only where Lens
+genuinely computed them (data_v159 + current), storms only for
+the current dataset. Verified by `smoke_test.py` (46/46:
+versioned labels and SPY closes for the older datasets, JSON
+400s for unknown datasets, default files byte-identical to the
+v0.0.7 export, service↔static parity on all 914 endpoint
+files). The live site still serves v0.0.7. See `V008_BUILD.md`.
 
 **Live: API v0.0.7** (published Dec 19, 2026, on David's tap) —
 the fixes/testing release: non-`GET` methods now answer a JSON
