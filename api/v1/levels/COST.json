@@ -1,6 +1,6 @@
 {
  "ticker": "COST",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 266,
  "levels": [
@@ -3715,5 +3715,52 @@
     "bstr": "11/100"
    }
   ]
- }
+ },
+ "eventCount": 4,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 1058.65,
+   "kind": "level",
+   "price": 1057.5,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 3
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 1058.65,
+   "kind": "level",
+   "price": 1057.38,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 1
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 1040.59,
+   "kind": "level",
+   "price": 1039.22,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 3
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 989.18,
+   "kind": "level",
+   "price": 990.65,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 4
+  }
+ ]
 }

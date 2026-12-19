@@ -1,6 +1,6 @@
 {
  "ticker": "DIS",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 278,
  "levels": [
@@ -3875,5 +3875,7 @@
     "rating": 3
    }
   ]
- }
+ },
+ "eventCount": 0,
+ "events": []
 }

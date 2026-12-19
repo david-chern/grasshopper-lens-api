@@ -1,6 +1,6 @@
 {
  "ticker": "ABBV",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 308,
  "levels": [
@@ -4448,5 +4448,40 @@
     "bstr": "5/100"
    }
   ]
- }
+ },
+ "eventCount": 3,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 288.05,
+   "kind": "level",
+   "price": 287.93,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 1
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 255.99,
+   "kind": "level",
+   "price": 256.15,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 6
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 255.99,
+   "kind": "band",
+   "band": "255.99\u2013258.24",
+   "role": "RESISTANCE",
+   "bstr": "8/100"
+  }
+ ]
 }

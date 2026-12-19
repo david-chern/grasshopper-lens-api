@@ -1,6 +1,6 @@
 {
  "ticker": "PG",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 237,
  "levels": [
@@ -3373,5 +3373,84 @@
     "bstr": "3/100"
    }
   ]
- }
+ },
+ "eventCount": 7,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 172.19,
+   "kind": "level",
+   "price": 172.21,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 1
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 172.19,
+   "kind": "band",
+   "band": "170.52\u2013172.21",
+   "role": "RESISTANCE",
+   "bstr": "7/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 166.75,
+   "kind": "level",
+   "price": 166.89,
+   "role": "SUPPORT",
+   "tf": "weekly",
+   "rating": 2
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 166.75,
+   "kind": "level",
+   "price": 166.89,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 1
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 166.75,
+   "kind": "level",
+   "price": 166.85,
+   "role": "RESISTANCE",
+   "tf": "weekly",
+   "rating": 4
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 166.75,
+   "kind": "level",
+   "price": 166.85,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 5
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 155.25,
+   "kind": "level",
+   "price": 155.38,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 1
+  }
+ ]
 }

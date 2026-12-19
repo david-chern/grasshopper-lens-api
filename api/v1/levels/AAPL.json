@@ -1,6 +1,6 @@
 {
  "ticker": "AAPL",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 329,
  "levels": [
@@ -4689,5 +4689,74 @@
     "bstr": "5/100"
    }
   ]
- }
+ },
+ "eventCount": 6,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 342.19,
+   "kind": "level",
+   "price": 342.63,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 3
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 342.19,
+   "kind": "level",
+   "price": 342.28,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 6
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 342.19,
+   "kind": "level",
+   "price": 341.8,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 8
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 342.19,
+   "kind": "level",
+   "price": 341.72,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 7
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 342.2,
+   "kind": "level",
+   "price": 341.8,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 8
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 342.2,
+   "kind": "level",
+   "price": 341.72,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 7
+  }
+ ]
 }

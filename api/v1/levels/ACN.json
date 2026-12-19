@@ -1,6 +1,6 @@
 {
  "ticker": "ACN",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 398,
  "levels": [
@@ -5975,5 +5975,39 @@
     "stormRange": "215.16\u2013216.66"
    }
   ]
- }
+ },
+ "eventCount": 3,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 235.71,
+   "kind": "band",
+   "band": "234.46\u2013236.80",
+   "role": "RESISTANCE",
+   "bstr": "2/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 231.0,
+   "kind": "level",
+   "price": 231.2,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 1
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 231.0,
+   "kind": "band",
+   "band": "230.25\u2013231.36",
+   "role": "RESISTANCE",
+   "bstr": "4/100"
+  }
+ ]
 }

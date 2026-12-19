@@ -1,8 +1,15 @@
 {
  "status": "ok",
- "version": "0.0.4",
+ "version": "0.0.5",
  "product": "Grasshopper Lens API",
- "apiVersion": "0.0.4",
- "lensRelease": "2.1.9",
- "dataThrough": "2026-12-17"
+ "apiVersion": "0.0.5",
+ "lensRelease": "2.2.1",
+ "dataThrough": "2026-12-17",
+ "events": {
+  "type": "maMeetsLevel",
+  "label": "MA meets level",
+  "date": "2026-12-17",
+  "count": 524,
+  "tickers": 95
+ }
 }

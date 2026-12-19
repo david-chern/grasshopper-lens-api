@@ -1,6 +1,6 @@
 {
  "ticker": "INTC",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 485,
  "levels": [
@@ -7527,5 +7527,18 @@
     "bstr": "3/100"
    }
   ]
- }
+ },
+ "eventCount": 1,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 68.15,
+   "kind": "band",
+   "band": "67.67\u201368.28",
+   "role": "RESISTANCE",
+   "bstr": "3/100"
+  }
+ ]
 }

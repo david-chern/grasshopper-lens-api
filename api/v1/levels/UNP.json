@@ -1,6 +1,6 @@
 {
  "ticker": "UNP",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 301,
  "levels": [
@@ -4309,5 +4309,95 @@
     "bstr": "4/100"
    }
   ]
- }
+ },
+ "eventCount": 8,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 290.3,
+   "kind": "level",
+   "price": 290.53,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 7
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 290.3,
+   "kind": "level",
+   "price": 290.34,
+   "role": "SUPPORT",
+   "tf": "weekly",
+   "rating": 2
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 290.3,
+   "kind": "level",
+   "price": 290.17,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 6
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 290.3,
+   "kind": "level",
+   "price": 290.14,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 3
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 290.3,
+   "kind": "band",
+   "band": "288.87\u2013291.07",
+   "role": "RESISTANCE",
+   "bstr": "7/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 291.83,
+   "kind": "level",
+   "price": 291.93,
+   "role": "RESISTANCE",
+   "tf": "weekly",
+   "rating": 3
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 291.83,
+   "kind": "level",
+   "price": 291.81,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 7
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 291.83,
+   "kind": "level",
+   "price": 291.67,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 3
+  }
+ ]
 }

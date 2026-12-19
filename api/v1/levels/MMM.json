@@ -1,6 +1,6 @@
 {
  "ticker": "MMM",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 295,
  "levels": [
@@ -4167,5 +4167,39 @@
     "bstr": "5/100"
    }
   ]
- }
+ },
+ "eventCount": 3,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 184.82,
+   "kind": "band",
+   "band": "183.54\u2013184.90",
+   "role": "RESISTANCE",
+   "bstr": "8/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 169.35,
+   "kind": "level",
+   "price": 169.52,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 5
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 169.35,
+   "kind": "band",
+   "band": "169.34\u2013170.98",
+   "role": "RESISTANCE",
+   "bstr": "7/100"
+  }
+ ]
 }

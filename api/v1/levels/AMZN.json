@@ -1,6 +1,6 @@
 {
  "ticker": "AMZN",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 312,
  "levels": [
@@ -4507,5 +4507,84 @@
     "bstr": "11/100"
    }
   ]
- }
+ },
+ "eventCount": 7,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 255.46,
+   "kind": "level",
+   "price": 255.83,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 7
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 255.46,
+   "kind": "level",
+   "price": 255.63,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 6
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 255.46,
+   "kind": "band",
+   "band": "255.36\u2013257.85",
+   "role": "RESISTANCE",
+   "bstr": "8/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 255.81,
+   "kind": "level",
+   "price": 256.18,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 8
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 255.81,
+   "kind": "level",
+   "price": 256.16,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 5
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 247.47,
+   "kind": "level",
+   "price": 247.81,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 11
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 247.47,
+   "kind": "level",
+   "price": 247.76,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 7
+  }
+ ]
 }

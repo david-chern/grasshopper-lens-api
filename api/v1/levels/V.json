@@ -1,6 +1,6 @@
 {
  "ticker": "V",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 316,
  "levels": [
@@ -4540,5 +4540,30 @@
     "bstr": "14/100"
    }
   ]
- }
+ },
+ "eventCount": 2,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 413.82,
+   "kind": "level",
+   "price": 414.37,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 3
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 370.96,
+   "kind": "level",
+   "price": 371.16,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 14
+  }
+ ]
 }

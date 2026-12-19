@@ -1,6 +1,6 @@
 {
  "ticker": "MS",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 323,
  "levels": [
@@ -4631,5 +4631,30 @@
     "bstr": "7/100"
    }
   ]
- }
+ },
+ "eventCount": 2,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 186.66,
+   "kind": "level",
+   "price": 186.45,
+   "role": "SUPPORT",
+   "tf": "monthly",
+   "rating": 3
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 186.66,
+   "kind": "level",
+   "price": 186.42,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 5
+  }
+ ]
 }

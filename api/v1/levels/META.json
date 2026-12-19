@@ -1,6 +1,6 @@
 {
  "ticker": "META",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 300,
  "levels": [
@@ -4314,5 +4314,105 @@
     "bstr": "8/100"
    }
   ]
- }
+ },
+ "eventCount": 9,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 651.38,
+   "kind": "level",
+   "price": 652.2,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 5
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 651.38,
+   "kind": "level",
+   "price": 651.9,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 1
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 651.38,
+   "kind": "band",
+   "band": "650.31\u2013656.46",
+   "role": "SUPPORT",
+   "bstr": "6/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 651.38,
+   "kind": "band",
+   "band": "647.69\u2013652.55",
+   "role": "RESISTANCE",
+   "bstr": "11/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 647.4,
+   "kind": "level",
+   "price": 648.04,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 11
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 647.4,
+   "kind": "level",
+   "price": 647.69,
+   "role": "RESISTANCE",
+   "tf": "weekly",
+   "rating": 6
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 647.4,
+   "kind": "level",
+   "price": 647.5,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 6
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 642.41,
+   "kind": "level",
+   "price": 643.09,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 8
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 642.41,
+   "kind": "level",
+   "price": 643,
+   "role": "RESISTANCE",
+   "tf": "monthly",
+   "rating": 7
+  }
+ ]
 }

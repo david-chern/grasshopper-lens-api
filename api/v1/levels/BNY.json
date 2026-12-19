@@ -1,6 +1,6 @@
 {
  "ticker": "BNY",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 249,
  "levels": [
@@ -3598,5 +3598,72 @@
     "bstr": "12/100"
    }
   ]
- }
+ },
+ "eventCount": 6,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 142.71,
+   "kind": "level",
+   "price": 142.68,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 13
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 142.71,
+   "kind": "level",
+   "price": 142.63,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 2
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 142.71,
+   "kind": "band",
+   "band": "141.78\u2013143.00",
+   "role": "SUPPORT",
+   "bstr": "13/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 145.5,
+   "kind": "level",
+   "price": 145.31,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 2
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 145.5,
+   "kind": "level",
+   "price": 145.3,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 4
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 145.5,
+   "kind": "band",
+   "band": "144.20\u2013145.62",
+   "role": "RESISTANCE",
+   "bstr": "12/100"
+  }
+ ]
 }

@@ -1,6 +1,6 @@
 {
  "ticker": "AMAT",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 471,
  "levels": [
@@ -7120,5 +7120,41 @@
     "bstr": "3/100"
    }
   ]
- }
+ },
+ "eventCount": 3,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 363.41,
+   "kind": "level",
+   "price": 362.93,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 2
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 397.57,
+   "kind": "level",
+   "price": 397.37,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 2
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 397.57,
+   "kind": "level",
+   "price": 397.2,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 2
+  }
+ ]
 }

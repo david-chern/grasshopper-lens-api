@@ -1,6 +1,6 @@
 {
  "ticker": "CRM",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 363,
  "levels": [
@@ -5340,5 +5340,73 @@
     "rating": 5
    }
   ]
- }
+ },
+ "eventCount": 6,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 180.43,
+   "kind": "level",
+   "price": 180.6,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 1
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 180.43,
+   "kind": "level",
+   "price": 180.31,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 5
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 180.43,
+   "kind": "level",
+   "price": 180.24,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 3
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 180.43,
+   "kind": "band",
+   "band": "179.62\u2013180.78",
+   "role": "RESISTANCE",
+   "bstr": "7/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 198.23,
+   "kind": "level",
+   "price": 198.21,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 3
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 198.23,
+   "kind": "level",
+   "price": 198.09,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 5
+  }
+ ]
 }

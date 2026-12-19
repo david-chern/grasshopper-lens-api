@@ -1,6 +1,6 @@
 {
  "ticker": "SNDK",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 530,
  "levels": [
@@ -8106,5 +8106,29 @@
     "bstr": "4/100"
    }
   ]
- }
+ },
+ "eventCount": 2,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 133.32,
+   "kind": "level",
+   "price": 133.43,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 1
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 133.32,
+   "kind": "band",
+   "band": "132.50\u2013133.43",
+   "role": "SUPPORT",
+   "bstr": "4/100"
+  }
+ ]
 }

@@ -1,6 +1,6 @@
 {
  "ticker": "EMR",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 291,
  "levels": [
@@ -4142,5 +4142,18 @@
     "bstr": "6/100"
    }
   ]
- }
+ },
+ "eventCount": 1,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 160.16,
+   "kind": "band",
+   "band": "159.70\u2013161.06",
+   "role": "RESISTANCE",
+   "bstr": "8/100"
+  }
+ ]
 }

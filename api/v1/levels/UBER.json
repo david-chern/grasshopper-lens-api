@@ -1,6 +1,6 @@
 {
  "ticker": "UBER",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 316,
  "levels": [
@@ -4510,5 +4510,50 @@
     "bstr": "9/100"
    }
   ]
- }
+ },
+ "eventCount": 4,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 65.77,
+   "kind": "level",
+   "price": 65.8,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 4
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 65.77,
+   "kind": "level",
+   "price": 65.68,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 3
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 65.77,
+   "kind": "band",
+   "band": "65.47\u201365.88",
+   "role": "RESISTANCE",
+   "bstr": "5/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 65.77,
+   "kind": "band",
+   "band": "65.41\u201365.98",
+   "role": "SUPPORT",
+   "bstr": "7/100"
+  }
+ ]
 }

@@ -1,6 +1,6 @@
 {
  "ticker": "IBM",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 333,
  "levels": [
@@ -4788,5 +4788,85 @@
     "bstr": "5/100"
    }
   ]
- }
+ },
+ "eventCount": 7,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 262.16,
+   "kind": "level",
+   "price": 262.29,
+   "role": "SUPPORT",
+   "tf": "weekly",
+   "rating": 2
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 262.16,
+   "kind": "level",
+   "price": 262.29,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 1
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 262.16,
+   "kind": "level",
+   "price": 261.88,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 1
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 262.16,
+   "kind": "level",
+   "price": 261.8,
+   "role": "RESISTANCE",
+   "tf": "monthly",
+   "rating": 8
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 252.27,
+   "kind": "level",
+   "price": 252.56,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 4
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 252.27,
+   "kind": "level",
+   "price": 252.47,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 5
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 252.27,
+   "kind": "level",
+   "price": 252.22,
+   "role": "SUPPORT",
+   "tf": "monthly",
+   "rating": 3
+  }
+ ]
 }

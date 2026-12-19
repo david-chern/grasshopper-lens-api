@@ -1,6 +1,6 @@
 {
  "ticker": "CAT",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 405,
  "levels": [
@@ -6042,5 +6042,41 @@
     "bstr": "3/100"
    }
   ]
- }
+ },
+ "eventCount": 3,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 564.94,
+   "kind": "level",
+   "price": 565.74,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 1
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 619.68,
+   "kind": "level",
+   "price": 619.26,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 2
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 619.68,
+   "kind": "level",
+   "price": 619.15,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 1
+  }
+ ]
 }

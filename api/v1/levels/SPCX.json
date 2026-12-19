@@ -1,6 +1,6 @@
 {
  "ticker": "SPCX",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 215,
  "levels": [
@@ -3196,5 +3196,39 @@
     "bstr": "5/100"
    }
   ]
- }
+ },
+ "eventCount": 3,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 141.07,
+   "kind": "level",
+   "price": 141.05,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 6
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 141.07,
+   "kind": "band",
+   "band": "141.05\u2013142.13",
+   "role": "SUPPORT",
+   "bstr": "7/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 141.07,
+   "kind": "band",
+   "band": "140.76\u2013141.87",
+   "role": "RESISTANCE",
+   "bstr": "5/100"
+  }
+ ]
 }

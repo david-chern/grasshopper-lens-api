@@ -1,6 +1,6 @@
 {
  "ticker": "GILD",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 327,
  "levels": [
@@ -4701,5 +4701,73 @@
     "bstr": "7/100"
    }
   ]
- }
+ },
+ "eventCount": 6,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 165.87,
+   "kind": "level",
+   "price": 165.99,
+   "role": "SUPPORT",
+   "tf": "weekly",
+   "rating": 5
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 165.87,
+   "kind": "level",
+   "price": 165.99,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 6
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 165.87,
+   "kind": "level",
+   "price": 165.72,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 4
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 165.87,
+   "kind": "level",
+   "price": 165.7,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 4
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 165.87,
+   "kind": "band",
+   "band": "165.70\u2013166.30",
+   "role": "RESISTANCE",
+   "bstr": "4/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 165.87,
+   "kind": "storm edge",
+   "storm": "Volatility storm",
+   "edge": "lower",
+   "price": 165.7,
+   "stormRange": "165.7\u2013176.58"
+  }
+ ]
 }

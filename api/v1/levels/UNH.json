@@ -1,6 +1,6 @@
 {
  "ticker": "UNH",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 357,
  "levels": [
@@ -5162,5 +5162,40 @@
     "bstr": "6/100"
    }
   ]
- }
+ },
+ "eventCount": 3,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 355.51,
+   "kind": "band",
+   "band": "352.99\u2013356.00",
+   "role": "SUPPORT",
+   "bstr": "3/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 369.98,
+   "kind": "level",
+   "price": 370.14,
+   "role": "RESISTANCE",
+   "tf": "weekly",
+   "rating": 2
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 369.98,
+   "kind": "level",
+   "price": 369.63,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 5
+  }
+ ]
 }

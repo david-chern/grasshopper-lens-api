@@ -1,6 +1,6 @@
 {
  "ticker": "GEV",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 401,
  "levels": [
@@ -5950,5 +5950,29 @@
     "bstr": "4/100"
    }
   ]
- }
+ },
+ "eventCount": 2,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 759.79,
+   "kind": "level",
+   "price": 760,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 2
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 759.79,
+   "kind": "band",
+   "band": "758.34\u2013762.36",
+   "role": "RESISTANCE",
+   "bstr": "4/100"
+  }
+ ]
 }

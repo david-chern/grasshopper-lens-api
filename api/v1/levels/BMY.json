@@ -1,6 +1,6 @@
 {
  "ticker": "BMY",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 292,
  "levels": [
@@ -4245,5 +4245,136 @@
     "bstr": "6/100"
    }
   ]
- }
+ },
+ "eventCount": 12,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 59.37,
+   "kind": "level",
+   "price": 59.38,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 5
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 59.37,
+   "kind": "level",
+   "price": 59.3,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 6
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 59.37,
+   "kind": "band",
+   "band": "59.14\u201359.73",
+   "role": "RESISTANCE",
+   "bstr": "6/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 59.37,
+   "kind": "band",
+   "band": "58.91\u201359.48",
+   "role": "SUPPORT",
+   "bstr": "9/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 60.71,
+   "kind": "level",
+   "price": 60.78,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 6
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 60.71,
+   "kind": "level",
+   "price": 60.73,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 2
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 60.71,
+   "kind": "level",
+   "price": 60.68,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 4
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 60.71,
+   "kind": "level",
+   "price": 60.65,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 7
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 60.71,
+   "kind": "level",
+   "price": 60.64,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 4
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 60.71,
+   "kind": "band",
+   "band": "60.41\u201360.93",
+   "role": "RESISTANCE",
+   "bstr": "8/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 60.71,
+   "kind": "band",
+   "band": "60.24\u201360.73",
+   "role": "SUPPORT",
+   "bstr": "7/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 59.67,
+   "kind": "level",
+   "price": 59.61,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 6
+  }
+ ]
 }

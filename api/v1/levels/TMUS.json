@@ -1,6 +1,6 @@
 {
  "ticker": "TMUS",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 351,
  "levels": [
@@ -5070,5 +5070,62 @@
     "bstr": "8/100"
    }
   ]
- }
+ },
+ "eventCount": 5,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 162.35,
+   "kind": "level",
+   "price": 162.23,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 2
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 164.08,
+   "kind": "level",
+   "price": 164.02,
+   "role": "SUPPORT",
+   "tf": "weekly",
+   "rating": 5
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 164.08,
+   "kind": "level",
+   "price": 164.02,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 5
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 164.08,
+   "kind": "level",
+   "price": 163.93,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 3
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 178.58,
+   "kind": "band",
+   "band": "177.12\u2013178.66",
+   "role": "SUPPORT",
+   "bstr": "8/100"
+  }
+ ]
 }

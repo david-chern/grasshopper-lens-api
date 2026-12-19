@@ -1,6 +1,6 @@
 {
  "ticker": "JNJ",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 298,
  "levels": [
@@ -4321,5 +4321,117 @@
     "bstr": "7/100"
    }
   ]
- }
+ },
+ "eventCount": 10,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 264.02,
+   "kind": "level",
+   "price": 264.39,
+   "role": "RESISTANCE",
+   "tf": "weekly",
+   "rating": 5
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 264.02,
+   "kind": "level",
+   "price": 264.27,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 4
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 264.02,
+   "kind": "level",
+   "price": 264.2,
+   "role": "SUPPORT",
+   "tf": "weekly",
+   "rating": 4
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 264.02,
+   "kind": "level",
+   "price": 264.2,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 5
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 264.02,
+   "kind": "level",
+   "price": 264.15,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 4
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 264.02,
+   "kind": "level",
+   "price": 263.98,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 4
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 264.02,
+   "kind": "level",
+   "price": 263.71,
+   "role": "RESISTANCE",
+   "tf": "weekly",
+   "rating": 4
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 266.34,
+   "kind": "level",
+   "price": 266.19,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 9
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 266.34,
+   "kind": "level",
+   "price": 266.02,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 1
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 251.81,
+   "kind": "band",
+   "band": "249.91\u2013252.03",
+   "role": "SUPPORT",
+   "bstr": "7/100"
+  }
+ ]
 }

@@ -1,6 +1,6 @@
 {
  "ticker": "GS",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 318,
  "levels": [
@@ -4526,5 +4526,105 @@
     "bstr": "7/100"
    }
   ]
- }
+ },
+ "eventCount": 9,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 819.62,
+   "kind": "level",
+   "price": 819.2,
+   "role": "RESISTANCE",
+   "tf": "weekly",
+   "rating": 2
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 859.35,
+   "kind": "level",
+   "price": 859.77,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 6
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 859.35,
+   "kind": "level",
+   "price": 859.2,
+   "role": "RESISTANCE",
+   "tf": "monthly",
+   "rating": 4
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 859.35,
+   "kind": "level",
+   "price": 859.2,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 1
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 859.35,
+   "kind": "level",
+   "price": 859.03,
+   "role": "SUPPORT",
+   "tf": "weekly",
+   "rating": 4
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 859.35,
+   "kind": "band",
+   "band": "854.15\u2013859.77",
+   "role": "SUPPORT",
+   "bstr": "6/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 859.35,
+   "kind": "storm edge",
+   "storm": "Volatility storm",
+   "edge": "upper",
+   "price": 859.77,
+   "stormRange": "766.54\u2013859.77"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 911.72,
+   "kind": "level",
+   "price": 910.83,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 4
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 911.72,
+   "kind": "band",
+   "band": "903.98\u2013912.60",
+   "role": "SUPPORT",
+   "bstr": "7/100"
+  }
+ ]
 }

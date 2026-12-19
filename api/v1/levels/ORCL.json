@@ -1,6 +1,6 @@
 {
  "ticker": "ORCL",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 425,
  "levels": [
@@ -6429,5 +6429,83 @@
     "bstr": "7/100"
    }
   ]
- }
+ },
+ "eventCount": 7,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 108.07,
+   "kind": "level",
+   "price": 108.12,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 3
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 108.07,
+   "kind": "band",
+   "band": "107.80\u2013108.12",
+   "role": "SUPPORT",
+   "bstr": "3/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 108.07,
+   "kind": "band",
+   "band": "107.54\u2013108.60",
+   "role": "RESISTANCE",
+   "bstr": "4/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 145.53,
+   "kind": "level",
+   "price": 145.56,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 6
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 145.53,
+   "kind": "level",
+   "price": 145.5,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 1
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 145.53,
+   "kind": "level",
+   "price": 145.34,
+   "role": "SUPPORT",
+   "tf": "monthly",
+   "rating": 7
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 145.53,
+   "kind": "level",
+   "price": 145.33,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 4
+  }
+ ]
 }

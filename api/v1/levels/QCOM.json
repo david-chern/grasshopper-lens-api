@@ -1,6 +1,6 @@
 {
  "ticker": "QCOM",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 384,
  "levels": [
@@ -5775,5 +5775,73 @@
     "bstr": "6/100"
    }
   ]
- }
+ },
+ "eventCount": 6,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 161.22,
+   "kind": "level",
+   "price": 161.43,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 6
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 161.22,
+   "kind": "level",
+   "price": 161.25,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 3
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 161.22,
+   "kind": "level",
+   "price": 161.08,
+   "role": "RESISTANCE",
+   "tf": "weekly",
+   "rating": 2
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 161.22,
+   "kind": "level",
+   "price": 161.08,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 1
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 161.22,
+   "kind": "level",
+   "price": 161.07,
+   "role": "SUPPORT",
+   "tf": "weekly",
+   "rating": 3
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 161.22,
+   "kind": "band",
+   "band": "161.08\u2013162.54",
+   "role": "RESISTANCE",
+   "bstr": "7/100"
+  }
+ ]
 }

@@ -1,6 +1,6 @@
 {
  "ticker": "GD",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 246,
  "levels": [
@@ -3424,5 +3424,41 @@
     "bstr": "8/100"
    }
   ]
- }
+ },
+ "eventCount": 3,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 365.75,
+   "kind": "level",
+   "price": 365.71,
+   "role": "RESISTANCE",
+   "tf": "weekly",
+   "rating": 2
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 365.75,
+   "kind": "level",
+   "price": 365.42,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 5
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 365.75,
+   "kind": "level",
+   "price": 365.42,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 2
+  }
+ ]
 }

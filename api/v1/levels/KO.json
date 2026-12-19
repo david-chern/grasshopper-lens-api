@@ -1,6 +1,6 @@
 {
  "ticker": "KO",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 313,
  "levels": [
@@ -4506,5 +4506,41 @@
     "rating": 4
    }
   ]
- }
+ },
+ "eventCount": 3,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 94.92,
+   "kind": "level",
+   "price": 94.81,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 2
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 94.02,
+   "kind": "level",
+   "price": 93.9,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 7
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 85.97,
+   "kind": "level",
+   "price": 86.07,
+   "role": "SUPPORT",
+   "tf": "monthly",
+   "rating": 4
+  }
+ ]
 }

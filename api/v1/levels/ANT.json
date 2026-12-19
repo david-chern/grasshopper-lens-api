@@ -1,6 +1,6 @@
 {
  "ticker": "ANT",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 49,
  "levels": [
@@ -791,5 +791,40 @@
     "bstr": "7/100"
    }
   ]
- }
+ },
+ "eventCount": 3,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 115.24,
+   "kind": "level",
+   "price": 115.1,
+   "role": "RESISTANCE",
+   "tf": "monthly",
+   "rating": 5
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 115.24,
+   "kind": "level",
+   "price": 115.1,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 3
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 115.24,
+   "kind": "band",
+   "band": "115.05\u2013115.50",
+   "role": "SUPPORT",
+   "bstr": "7/100"
+  }
+ ]
 }

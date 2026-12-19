@@ -1,6 +1,6 @@
 {
  "ticker": "BRK.B",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 229,
  "levels": [
@@ -3217,5 +3217,52 @@
     "bstr": "2/100"
    }
   ]
- }
+ },
+ "eventCount": 4,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 567.89,
+   "kind": "level",
+   "price": 567.21,
+   "role": "RESISTANCE",
+   "tf": "weekly",
+   "rating": 2
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 567.89,
+   "kind": "level",
+   "price": 567.21,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 1
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 567.89,
+   "kind": "level",
+   "price": 567.13,
+   "role": "SUPPORT",
+   "tf": "weekly",
+   "rating": 2
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 521.63,
+   "kind": "level",
+   "price": 521.99,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 1
+  }
+ ]
 }

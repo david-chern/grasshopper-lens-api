@@ -1,6 +1,6 @@
 {
  "ticker": "SBUX",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 277,
  "levels": [
@@ -3932,5 +3932,41 @@
     "bstr": "7/100"
    }
   ]
- }
+ },
+ "eventCount": 3,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 105.52,
+   "kind": "level",
+   "price": 105.52,
+   "role": "SUPPORT",
+   "tf": "monthly",
+   "rating": 3
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 105.52,
+   "kind": "level",
+   "price": 105.49,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 5
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 100.14,
+   "kind": "level",
+   "price": 100.11,
+   "role": "SUPPORT",
+   "tf": "monthly",
+   "rating": 4
+  }
+ ]
 }

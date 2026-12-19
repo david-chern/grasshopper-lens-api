@@ -1,6 +1,6 @@
 {
  "ticker": "TMO",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 348,
  "levels": [
@@ -5053,5 +5053,83 @@
     "bstr": "6/100"
    }
   ]
- }
+ },
+ "eventCount": 7,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 690.37,
+   "kind": "level",
+   "price": 691.03,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 4
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 690.37,
+   "kind": "level",
+   "price": 690,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 3
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 690.37,
+   "kind": "band",
+   "band": "688.84\u2013695.03",
+   "role": "RESISTANCE",
+   "bstr": "7/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 681.56,
+   "kind": "level",
+   "price": 682.34,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 1
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 681.56,
+   "kind": "level",
+   "price": 681.38,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 5
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 610.46,
+   "kind": "level",
+   "price": 610.97,
+   "role": "RESISTANCE",
+   "tf": "monthly",
+   "rating": 6
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 610.46,
+   "kind": "band",
+   "band": "610.35\u2013616.27",
+   "role": "SUPPORT",
+   "bstr": "4/100"
+  }
+ ]
 }

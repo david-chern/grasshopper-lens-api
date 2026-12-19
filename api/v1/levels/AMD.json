@@ -1,6 +1,6 @@
 {
  "ticker": "AMD",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 431,
  "levels": [
@@ -6507,5 +6507,51 @@
     "bstr": "4/100"
    }
   ]
- }
+ },
+ "eventCount": 4,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 453.4,
+   "kind": "level",
+   "price": 453.31,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 1
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 481.41,
+   "kind": "level",
+   "price": 481.5,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 4
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 481.41,
+   "kind": "band",
+   "band": "480.88\u2013483.20",
+   "role": "SUPPORT",
+   "bstr": "7/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 428.47,
+   "kind": "level",
+   "price": 428.87,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 3
+  }
+ ]
 }

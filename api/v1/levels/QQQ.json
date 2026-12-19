@@ -1,6 +1,6 @@
 {
  "ticker": "QQQ",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 275,
  "levels": [
@@ -3911,5 +3911,40 @@
     "bstr": "5/100"
    }
   ]
- }
+ },
+ "eventCount": 3,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 652.34,
+   "kind": "level",
+   "price": 652.18,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 2
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 652.34,
+   "kind": "level",
+   "price": 652.06,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 1
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 652.34,
+   "kind": "band",
+   "band": "650.19\u2013656.53",
+   "role": "SUPPORT",
+   "bstr": "7/100"
+  }
+ ]
 }

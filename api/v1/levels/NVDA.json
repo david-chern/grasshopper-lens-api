@@ -1,6 +1,6 @@
 {
  "ticker": "NVDA",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 356,
  "levels": [
@@ -5149,5 +5149,72 @@
     "bstr": "11/100"
    }
   ]
- }
+ },
+ "eventCount": 6,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 165.98,
+   "kind": "level",
+   "price": 165.89,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 4
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 165.98,
+   "kind": "band",
+   "band": "165.89\u2013166.96",
+   "role": "SUPPORT",
+   "bstr": "5/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 190.1,
+   "kind": "level",
+   "price": 190.3,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 10
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 190.1,
+   "kind": "level",
+   "price": 190,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 2
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 190.1,
+   "kind": "level",
+   "price": 189.84,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 5
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "200-day",
+   "maValue": 190.1,
+   "kind": "band",
+   "band": "188.43\u2013190.30",
+   "role": "RESISTANCE",
+   "bstr": "11/100"
+  }
+ ]
 }

@@ -1,6 +1,6 @@
 {
  "ticker": "CSCO",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 353,
  "levels": [
@@ -5199,5 +5199,104 @@
     "bstr": "2/100"
    }
   ]
- }
+ },
+ "eventCount": 9,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 111.24,
+   "kind": "level",
+   "price": 111.33,
+   "role": "SUPPORT",
+   "tf": "weekly",
+   "rating": 5
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 111.24,
+   "kind": "level",
+   "price": 111.33,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 3
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 111.24,
+   "kind": "level",
+   "price": 111.22,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 4
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 111.24,
+   "kind": "level",
+   "price": 111.1,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 5
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 111.24,
+   "kind": "band",
+   "band": "110.93\u2013111.90",
+   "role": "SUPPORT",
+   "bstr": "7/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 111.24,
+   "kind": "band",
+   "band": "110.43\u2013111.50",
+   "role": "RESISTANCE",
+   "bstr": "6/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 107.95,
+   "kind": "level",
+   "price": 108.09,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 3
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 107.95,
+   "kind": "level",
+   "price": 107.9,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 1
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "50-day",
+   "maValue": 107.95,
+   "kind": "band",
+   "band": "107.90\u2013108.77",
+   "role": "RESISTANCE",
+   "bstr": "5/100"
+  }
+ ]
 }

@@ -6,32 +6,150 @@
 <title>Grasshopper Lens API — Standard tier</title>
 <style>
   body { font-family: system-ui, -apple-system, sans-serif; margin: 2.5rem auto;
-         max-width: 42rem; padding: 0 1rem; color: #1a1a1a; line-height: 1.5; }
-  h1 { font-size: 1.6rem; margin-bottom: 0.25rem; }
+         max-width: 46rem; padding: 0 1rem; color: #1a1a1a; line-height: 1.55; }
+  h1 { font-size: 1.7rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2.2rem; }
   .tier { color: #555; margin-top: 0; }
   table { border-collapse: collapse; margin: 1rem 0; }
   th, td { text-align: left; padding: 0.3rem 1.2rem 0.3rem 0; vertical-align: top; }
   th { color: #555; font-weight: 600; }
   code { background: #f0f0f0; padding: 0.1rem 0.35rem; border-radius: 4px; }
+  pre { background: #f6f6f6; border: 1px solid #e2e2e2; border-radius: 6px;
+        padding: 0.8rem 1rem; overflow-x: auto; font-size: 0.88rem; }
+  pre code { background: none; padding: 0; }
   a { color: #0b5cad; }
+  .new { background: #eef7ee; border: 1px solid #cfe3cf; border-radius: 6px;
+         padding: 0.8rem 1rem; }
+  dt { font-weight: 600; margin-top: 0.9rem; }
+  dd { margin: 0.2rem 0 0 0; }
 </style>
 </head>
 <body>
 <h1>Grasshopper Lens API</h1>
-<p class="tier">Standard tier — read-only JSON API over the published Grasshopper Lens dataset.</p>
+<p class="tier">Standard tier — a free, read-only JSON API over the published
+Grasshopper Lens dataset. No account, no API key, nothing to install:
+every answer is a plain web address you can open in a browser.</p>
+
 <table>
-  <tr><th>API version</th><td>0.0.4</td></tr>
-  <tr><th>Lens release</th><td>v2.1.9</td></tr>
-  <tr><th>Data through</th><td>2026-12-17</td></tr>
+  <tr><th>API version</th><td>0.0.5</td></tr>
+  <tr><th>Lens release</th><td>v2.2.1</td></tr>
+  <tr><th>Data through</th><td>December 17, 2026 (the most recent close in the data)</td></tr>
 </table>
+
+<div class="new">
+<strong>New in API v0.0.5 — “MA meets level” alert events.</strong>
+When a key moving average (a 21, 50 or 200-day average price line) newly
+arrives at a price level, a band, or a storm edge it was not touching at
+the previous close, Lens records an alert event. This release serves
+<strong>524 events across 95 tickers</strong> from the
+December 17, 2026 close — see <a href="api/v1/events.json"><code>api/v1/events.json</code></a>
+for all of them, or the <code>events</code> field inside any single ticker’s answer.
+The underlying price data is unchanged: it is still the December 17, 2026 close.
+The events are what is new, not the data.
+</div>
+
+<h2>Quickstart — your first call in under a minute</h2>
+<ol>
+  <li><strong>Check what you are looking at.</strong> Open
+      <a href="api/v1/meta.json"><code>api/v1/meta.json</code></a> in your browser.
+      It names the product, the API version, the Lens release, and the
+      date the data runs through. Always check this first — it is how
+      you know how fresh the numbers are.</li>
+  <li><strong>Ask about one stock.</strong> Open
+      <a href="api/v1/levels/SPY.json"><code>api/v1/levels/SPY.json</code></a> —
+      the levels, bands, moving-average flags and alert events for SPY.
+      Swap <code>SPY</code> for any symbol from the
+      <a href="api/v1/tickers.json">ticker catalogue</a> (100 tickers).</li>
+  <li><strong>Or ask from the command line.</strong> The same addresses
+      work with <code>curl</code> — copy, paste, run:</li>
+</ol>
+<pre><code>curl https://david-chern.github.io/grasshopper-lens-api/api/v1/meta.json
+curl https://david-chern.github.io/grasshopper-lens-api/api/v1/levels/AAPL.json
+curl https://david-chern.github.io/grasshopper-lens-api/api/v1/events.json</code></pre>
+<p>That is the whole trick: an address goes in, JSON (structured text a
+program can read) comes back. If you can open a link, you can use this API.</p>
+
 <h2>Endpoints</h2>
+<table>
+  <tr><th>Address</th><th>What you get</th></tr>
+  <tr><td><a href="index.json"><code>index.json</code></a></td>
+      <td>Status + meta in one file (the service’s <code>/healthz</code> and <code>/api/v1/meta</code> combined).</td></tr>
+  <tr><td><a href="api/v1/meta.json"><code>api/v1/meta.json</code></a></td>
+      <td>Product, API version, Lens release, data-through date, and the alert-event summary.</td></tr>
+  <tr><td><a href="api/v1/tickers.json"><code>api/v1/tickers.json</code></a></td>
+      <td>The catalogue: every ticker the API can answer about (100).</td></tr>
+  <tr><td><a href="api/v1/levels/SPY.json"><code>api/v1/levels/SPY.json</code></a></td>
+      <td>One ticker in full: <code>levels</code>, <code>bands</code>, <code>maFlags</code>,
+          plus <code>eventCount</code> and <code>events</code> (new in v0.0.5).
+          Replace the symbol with any catalogue ticker.</td></tr>
+  <tr><td><a href="api/v1/events.json"><code>api/v1/events.json</code></a></td>
+      <td>All “MA meets level” alert events at once, grouped by ticker (new in v0.0.5).</td></tr>
+</table>
+
+<h2>What an alert event looks like</h2>
+<p>One real event from the December 17, 2026 close — Apple’s 21-day
+average price line (at 342.19) newly sitting on a resistance level at 342.63:</p>
+<pre><code>{
+  "eventType": "maMeetsLevel",
+  "date": "2026-12-17",
+  "ma": "21-day",
+  "maValue": 342.19,
+  "kind": "level",
+  "price": 342.63,
+  "role": "RESISTANCE",
+  "tf": "daily",
+  "rating": 3
+}</code></pre>
+<p>Read it as a sentence: <em>on December 17, 2026, the 21-day moving
+average newly met the daily resistance level at 342.63.</em> An event with
+<code>"kind": "band"</code> met a band instead of a single price, and
+<code>"kind": "storm edge"</code> met the edge of a volatility storm range.</p>
+
+<h2>Field glossary — plain words</h2>
+<dl>
+  <dt>Level</dt>
+  <dd>A single price that has mattered before — a place where the stock
+      previously turned around, stalled, or broke through. A level above
+      the current price is <em>resistance</em> (sellers tend to appear);
+      below it, <em>support</em> (buyers tend to appear). Each level carries
+      a <code>rating</code> — how strong the evidence for that price is,
+      written as <code>ratingRaw</code>, e.g. <code>"17/100"</code>.</dd>
+  <dt>Band</dt>
+  <dd>A range of prices (written like <code>"718.29–722.12"</code>) that acts
+      as one wide level — a zone rather than a single line, usually where
+      several levels cluster together.</dd>
+  <dt>MA flag</dt>
+  <dd>A note that a key moving average — the 21, 50 or 200-day average
+      price line — is currently sitting on a level, inside a band, or on
+      a storm edge. Short for “moving-average flag”. Traders watch these
+      because an average line and a level reinforcing each other can make
+      that price harder to cross.</dd>
+  <dt>Alert event (“MA meets level”)</dt>
+  <dd>An MA flag that is <em>new</em>: the moving average was not on that
+      level, band or storm edge at the previous close, and it is now.
+      Events are the “what changed at this close” list — 524 of
+      them across 95 tickers at the December 17, 2026 close.</dd>
+  <dt>Timeframe (<code>tf</code>)</dt>
+  <dd>Which chart a level was computed from: <code>daily</code>,
+      <code>weekly</code> or <code>monthly</code>. Longer timeframes
+      generally mean stronger, slower levels.</dd>
+</dl>
+
+<h2>Good to know</h2>
 <ul>
-  <li><a href="index.json"><code>index.json</code></a> — status + meta</li>
-  <li><a href="api/v1/meta.json"><code>api/v1/meta.json</code></a> — product, version, Lens release, data-through date</li>
-  <li><a href="api/v1/tickers.json"><code>api/v1/tickers.json</code></a> — the ticker catalogue</li>
-  <li><a href="api/v1/levels/SPY.json"><code>api/v1/levels/SPY.json</code></a> — levels, bands and MA flags for one ticker (example: SPY; replace the symbol with any ticker from the catalogue)</li>
+  <li><strong>Freshness is printed, never implied.</strong> Every answer
+      carries <code>dataThrough</code>. This release’s data runs through
+      December 17, 2026; if that date matters to you, check
+      <code>meta.json</code> before quoting numbers.</li>
+  <li><strong>Timeframes:</strong> this static site carries every timeframe
+      in each per-ticker file; filter on each level’s <code>tf</code> field.
+      The Python service form of the API also accepts
+      <code>?tf=daily|weekly|monthly</code> on the levels address.</li>
+  <li><strong>Read-only:</strong> the API only answers questions
+      (<code>GET</code>); it never changes data.</li>
+  <li><strong>Versions:</strong> the API version (v0.0.5) and the
+      Lens release (v2.2.1) are separate lines — the API can gain
+      a feature (like events) without the underlying Lens data changing.</li>
 </ul>
-<p>The static form carries every timeframe in each per-ticker file;
-filter client-side on each level's <code>tf</code> field.</p>
 </body>
 </html>

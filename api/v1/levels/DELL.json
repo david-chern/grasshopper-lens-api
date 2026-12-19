@@ -1,6 +1,6 @@
 {
  "ticker": "DELL",
- "lensRelease": "2.1.9",
+ "lensRelease": "2.2.1",
  "dataThrough": "2026-12-17",
  "count": 496,
  "levels": [
@@ -7675,5 +7675,73 @@
     "stormRange": "333.5\u2013337"
    }
   ]
- }
+ },
+ "eventCount": 6,
+ "events": [
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 336.59,
+   "kind": "level",
+   "price": 337,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 1
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 336.59,
+   "kind": "level",
+   "price": 336.5,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 2
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 336.59,
+   "kind": "level",
+   "price": 336.36,
+   "role": "RESISTANCE",
+   "tf": "weekly",
+   "rating": 4
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 336.59,
+   "kind": "level",
+   "price": 336.36,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 4
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 336.59,
+   "kind": "band",
+   "band": "336.36\u2013337.00",
+   "role": "RESISTANCE",
+   "bstr": "4/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-17",
+   "ma": "21-day",
+   "maValue": 336.59,
+   "kind": "storm edge",
+   "storm": "Volatility storm",
+   "edge": "upper",
+   "price": 337,
+   "stormRange": "333.5\u2013337"
+  }
+ ]
 }
