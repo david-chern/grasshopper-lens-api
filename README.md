@@ -5,22 +5,42 @@ The API computes nothing: the Lens engine already computed every
 level, band and MA flag and saved one JSON file per ticker in
 `data/`; the API serves those files.
 
-- **API version:** 0.0.5 (its own version line)
-- **Serves:** Lens v2.2.1, dataset `data_v159`
-- **Data through:** 2026-12-17 (the Dec 17, 2026 close)
+- **API version:** 0.0.6 (its own version line)
+- **Serves:** Lens v2.2.4, dataset `data_v160`
+- **Data through:** 2026-12-18 (the Dec 18, 2026 close)
 - **Ratings:** the v2.1.9 scale — `rating` is an integer and
   `ratingRaw` reads `"x/100"` (SCALE_MAX = 100 since Lens v2.1.8).
-- **New in 0.0.5:** the "MA meets level" alert events Lens v2.2.0
-  added — 524 events across 95 tickers from the Dec 17, 2026 close,
-  served per ticker (`events` / `eventCount` in the levels answer),
-  all at once (`GET /api/v1/events`), and summarised in meta. The
-  underlying dataset is unchanged (`data_v159`, through 2026-12-17):
-  the events surface is what is new, not the data. Events are built
-  by `build_events.py` from the authoritative Lens datasets
-  (`data_v159` flags diffed against `data_v158` flag identity keys,
-  replicating the Lens page's own `maMeetsFor` computation) into
-  `events/<sym>_events.json`; the `data/` files themselves stay
-  byte-for-byte the Lens engine's output.
+- **New in 0.0.6 — the experience release:** three parts.
+  (1) *Data catch-up:* the served dataset is now Lens v2.2.4 /
+  `data_v160` (through the Dec 18, 2026 close) — the `data/` files
+  are byte-for-byte the `data_v160` engine output (32,653 levels,
+  7,124 bands, 1,193 MA flags across 100 tickers), and the "MA meets
+  level" events were rebuilt the same way as v0.0.5 (`data_v160`
+  flags diffed against `data_v159` flag identity keys): **483 events
+  across 95 tickers** (372 level / 107 band / 4 storm edge),
+  cross-checked event-for-event against Lens's own published
+  `ma_meets_level_v160.json` — identical.
+  (2) *Storms surface:* Lens v2.2.4's enriched storm payload —
+  **527 storms across all 100 tickers** (421 Volatility / 64 Forming
+  / 24 Support / 18 Resistance) — served per ticker (`storms` /
+  `stormCount` in the levels answer), all at once
+  (`GET /api/v1/storms`), and summarised in meta. Storms are built by
+  `build_storms.py`, which lifts the published per-ticker storm
+  lists out of `data_v160/addendum_v160_enriched.json` **verbatim**
+  into `storms/<sym>_storms.json` — kind, span, mass per side, band
+  and level counts, category, exactly as Lens published them; the
+  API recomputes nothing.
+  (3) *Experience pass:* the docs/front page is now a working front
+  end — a persistent version/data-through header strip, a searchable
+  ticker catalogue (backed by the new `GET /api/v1/catalogue`
+  summary: close, nearest support/resistance, counts per ticker,
+  built by `build_catalogue.py`), a try-it panel that runs every
+  endpoint against the site's own JSON and renders the answer
+  readably (levels and bands as tables, storms listed, events as
+  sentences; raw JSON one tap away), a human-readable per-ticker
+  view, and copy buttons on every snippet. The quickstart, worked
+  examples (regenerated from the served data itself), glossary and
+  freshness honesty are kept; the page stays fully static.
 
 ## Two forms, one contract
 
@@ -34,11 +54,13 @@ python3 -m service.app        # from this folder; PORT env var overrides the por
 
 | Path | Answer |
 |---|---|
-| `GET /healthz` | `{"status": "ok", "version": "0.0.5"}` |
-| `GET /api/v1/meta` | product, apiVersion, lensRelease, dataThrough, plus an `events` summary (type, date, count, tickers) |
+| `GET /healthz` | `{"status": "ok", "version": "0.0.6"}` |
+| `GET /api/v1/meta` | product, apiVersion, lensRelease, dataThrough, plus an `events` summary (type, date, count, tickers) and a `storms` summary (label, date, count, tickers) |
 | `GET /api/v1/tickers` | `{"tickers": [...]}` — 100 symbols |
-| `GET /api/v1/levels/<SYM>` | `{ticker, lensRelease, dataThrough, count, levels, bands, maFlags, eventCount, events}`; optional `?tf=daily|weekly|monthly` filters levels by timeframe; unknown ticker → 404 |
+| `GET /api/v1/catalogue` | `{lensRelease, dataThrough, count, catalogue}` — per-ticker summary: close, nearest support/resistance, level/storm/event counts (new in 0.0.6) |
+| `GET /api/v1/levels/<SYM>` | `{ticker, lensRelease, dataThrough, count, levels, bands, maFlags, eventCount, events, stormCount, storms}`; optional `?tf=daily|weekly|monthly` filters levels by timeframe; unknown ticker → 404 |
 | `GET /api/v1/events` | `{type, label, lensRelease, dataThrough, date, count, tickers, events}` — every "MA meets level" event, grouped by ticker (only tickers with events appear) |
+| `GET /api/v1/storms` | `{label, lensRelease, dataThrough, date, count, tickers, storms}` — every storm, grouped by ticker, verbatim from the Lens v2.2.4 enriched payload (new in 0.0.6) |
 
 ### 2. Static export (hosting form)
 
@@ -54,39 +76,53 @@ own answers and the two forms cannot drift.
 | `GET /healthz` + `/api/v1/meta` | `static/index.json` |
 | `GET /api/v1/meta` | `static/api/v1/meta.json` |
 | `GET /api/v1/tickers` | `static/api/v1/tickers.json` |
+| `GET /api/v1/catalogue` | `static/api/v1/catalogue.json` |
 | `GET /api/v1/levels/<SYM>` | `static/api/v1/levels/<SYM>.json` |
 | `GET /api/v1/events` | `static/api/v1/events.json` |
+| `GET /api/v1/storms` | `static/api/v1/storms.json` |
 
 **`?tf=` cannot be static.** A file server cannot run queries, so
 the static per-ticker file always carries every timeframe; clients
 filter client-side on each level's `tf` field. Everything else —
-counts, ratings, bands, maFlags, events — is identical between the
-forms (verified at the v0.0.5 staging build: 100 ticker files,
-32,600 levels total, 524 events across 95 tickers, service bytes
-equal to static bytes on every endpoint including all 100
-per-ticker files).
+counts, ratings, bands, maFlags, events, storms — is identical
+between the forms (verified at the v0.0.6 staging build: 100 ticker
+files, 32,653 levels total, 483 events across 95 tickers, 527
+storms across 100 tickers, service bytes equal to static bytes on
+every endpoint including all 100 per-ticker files).
 
-## Publish state (Dec 18, 2026)
+## Publish state (Dec 19, 2026)
 
-**Staged, NOT published: API v0.0.5** (built Dec 18, 2026) —
-the "MA meets level" events surface (Lens v2.2.1) plus the
-landing-page developer-experience pass (plain-language quickstart,
-copy-paste curl + browser examples, field glossary, visible version
-stamps, honest data-through labeling). Dataset unchanged
-(`data_v159`, through 2026-12-17). Staged verification Dec 18,
-2026, against the locally running service: healthz/meta report
-0.0.5 / 2.2.1 / 2026-12-17; events total 524 across 95 tickers
-(per-ticker `eventCount` sums to 524; the events endpoint agrees);
-service response bytes equal static export bytes on meta, tickers,
-events and all 100 per-ticker files; all 100 tickers' levels, bands
-and maFlags unchanged against the `data_v159` source (32,600 levels
-total); `?tf=` filter and unknown-ticker 404 intact. The events
-themselves were cross-checked three ways: the generator's diff
-computation (524/95), the MA_PREV_FLAG_KEYS block embedded in the
-Lens v2.2.1 page (matches the computed data_v158 key sets for all
-100 tickers), and both JS and Python key-string semantics (both
-524/95). Publish awaits David's separate decision; the live site
-still serves v0.0.4.
+**Staged, NOT published: API v0.0.6** (built Dec 19, 2026) —
+the experience release: data catch-up to Lens v2.2.4 / `data_v160`
+(through the Dec 18, 2026 close), the storms surface (527 storms
+across 100 tickers, served verbatim from the v2.2.4 enriched
+addendum), the new `/api/v1/catalogue` summary, and the docs-page
+experience pass (persistent header strip, searchable catalogue,
+try-it panel with readable renderings, human per-ticker view, copy
+buttons). Staged verification Dec 19, 2026, against the locally
+running service: healthz/meta report 0.0.6 / 2.2.4 / 2026-12-18;
+events total 483 across 95 tickers and match Lens's own
+`ma_meets_level_v160.json` event-for-event (kind split 372 level /
+107 band / 4 storm edge); storms total 527 across 100 tickers and
+match the enriched addendum object-for-object; all 100 `data/`
+files byte-identical to the `data_v160` source (32,653 levels,
+7,124 bands, 1,193 MA flags); service response bytes equal static
+export bytes on meta, tickers, catalogue, events, storms and all
+100 per-ticker files; `?tf=` filter and unknown-ticker 404 intact;
+the landing page's own scripts were exercised headlessly against
+the staged export (catalogue search, every try-it endpoint, the
+SPY and BRK.B ticker views — 14/14 checks pass). The export is
+staged in both publish clones (`lens-api-publish/gla` and
+`lens-api-publish/ghp`), uncommitted. Publish awaits David's tap;
+the live site still serves v0.0.5.
+
+**Live: API v0.0.5** (published Dec 18, 2026, on David's tap) —
+the "MA meets level" events surface (Lens v2.2.1, 524 events
+across 95 tickers, `data_v159` through 2026-12-17) plus the
+landing-page developer-experience pass. Published as commit
+`6046247` on `main` of `david-chern/grasshopper-lens-api` and
+commit `baa449c` on the `gh-pages` branch of
+`david-chern/otb-trade-desk`.
 
 **Live: API v0.0.4** (published Dec 18, 2026, on David's tap) —
 the data sync to Lens v2.1.9 (`data_v159`, data through

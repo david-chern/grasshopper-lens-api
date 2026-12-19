@@ -1,8 +1,8 @@
 {
  "ticker": "EMR",
- "lensRelease": "2.2.1",
- "dataThrough": "2026-12-17",
- "count": 291,
+ "lensRelease": "2.2.4",
+ "dataThrough": "2026-12-18",
+ "count": 292,
  "levels": [
   {
    "price": 172.29,
@@ -397,14 +397,23 @@
   {
    "price": 163.54,
    "role": "RESISTANCE",
+   "tf": "weekly",
+   "born": "2026-12-14",
+   "rating": 3,
+   "ratingRaw": "3/100",
+   "brk": ""
+  },
+  {
+   "price": 163.54,
+   "role": "RESISTANCE",
    "tf": "daily",
    "born": "2026-02-10",
-   "rating": 8,
-   "ratingRaw": "8/100",
+   "rating": 9,
+   "ratingRaw": "9/100",
    "brk": "2026-08-11",
-   "prints": 3,
+   "prints": 4,
    "first": "2026-02-10",
-   "last": "2026-10-19"
+   "last": "2026-12-18"
   },
   {
    "price": 163.19,
@@ -482,7 +491,7 @@
    "born": "2026-10-09",
    "rating": 3,
    "ratingRaw": "3/100",
-   "brk": "",
+   "brk": "2026-12-18",
    "prints": 2,
    "first": "2026-10-09",
    "last": "2026-12-09"
@@ -558,15 +567,6 @@
   },
   {
    "price": 161.06,
-   "role": "RESISTANCE",
-   "tf": "weekly",
-   "born": "2026-12-14",
-   "rating": 2,
-   "ratingRaw": "2/100",
-   "brk": ""
-  },
-  {
-   "price": 161.06,
    "role": "SUPPORT",
    "tf": "daily",
    "born": "2026-10-06",
@@ -615,12 +615,12 @@
    "role": "SUPPORT",
    "tf": "daily",
    "born": "2026-10-13",
-   "rating": 6,
-   "ratingRaw": "6/100",
+   "rating": 5,
+   "ratingRaw": "5/100",
    "brk": "2026-10-20",
-   "prints": 2,
+   "prints": 1,
    "first": "2026-10-13",
-   "last": "2026-11-05"
+   "last": "2026-10-13"
   },
   {
    "price": 160.35,
@@ -630,6 +630,18 @@
    "rating": 3,
    "ratingRaw": "3/100",
    "brk": "2026-11-16"
+  },
+  {
+   "price": 160.35,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "born": "2026-10-02",
+   "rating": 4,
+   "ratingRaw": "4/100",
+   "brk": "2026-11-17",
+   "prints": 2,
+   "first": "2026-10-02",
+   "last": "2026-11-05"
   },
   {
    "price": 160.29,
@@ -656,12 +668,12 @@
    "price": 160.09,
    "role": "SUPPORT",
    "tf": "daily",
-   "born": "2026-10-02",
+   "born": "2026-02-10",
    "rating": 7,
    "ratingRaw": "7/100",
    "brk": "2026-11-17",
    "prints": 3,
-   "first": "2026-10-02",
+   "first": "2026-02-10",
    "last": "2026-11-16"
   },
   {
@@ -686,18 +698,6 @@
    "brk": "2026-09-28"
   },
   {
-   "price": 159.72,
-   "role": "SUPPORT",
-   "tf": "daily",
-   "born": "2026-02-10",
-   "rating": 5,
-   "ratingRaw": "5/100",
-   "brk": "2026-12-10",
-   "prints": 3,
-   "first": "2026-02-10",
-   "last": "2026-11-27"
-  },
-  {
    "price": 159.7,
    "role": "RESISTANCE",
    "tf": "daily",
@@ -708,6 +708,18 @@
    "prints": 5,
    "first": "2026-08-10",
    "last": "2026-12-10"
+  },
+  {
+   "price": 159.69,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "born": "2026-08-13",
+   "rating": 5,
+   "ratingRaw": "5/100",
+   "brk": "",
+   "prints": 3,
+   "first": "2026-08-13",
+   "last": "2026-12-18"
   },
   {
    "price": 159.47,
@@ -3362,9 +3374,9 @@
    "upper": "164.42 (8/100)",
    "top": "10/100",
    "anchor": "\u2014",
-   "sidx": "48/700 = 7%",
+   "sidx": "52/800 = 6%",
    "bstr": "10/100",
-   "members": "163.19: 7/100, 163.54: 8/100, 163.85: 6/100, 164.09: 3/100, 164.35: 6/100, 164.37: 10/100, 164.42: 8/100"
+   "members": "163.19: 7/100, 163.54: 3/100, 163.54: 9/100, 163.85: 6/100, 164.09: 3/100, 164.35: 6/100, 164.37: 10/100, 164.42: 8/100"
   },
   {
    "band": "162.30\u2013163.71",
@@ -3397,26 +3409,26 @@
    "role": "SUPPORT",
    "width": "0.88%",
    "tier": "<=1%",
-   "lower": "160.50 (6/100)",
+   "lower": "160.50 (5/100)",
    "upper": "161.91 (3/100)",
-   "top": "6/100",
+   "top": "5/100",
    "anchor": "ANCHOR 160.50",
-   "sidx": "25/700 = 4%",
-   "bstr": "7/100",
-   "members": "160.50: 6/100, 160.81: 3/100, 160.81: 3/100, 161.06: 5/100, 161.53: 2/100, 161.53: 3/100, 161.91: 3/100"
+   "sidx": "24/700 = 3%",
+   "bstr": "6/100",
+   "members": "160.50: 5/100, 160.81: 3/100, 160.81: 3/100, 161.06: 5/100, 161.53: 2/100, 161.53: 3/100, 161.91: 3/100"
   },
   {
-   "band": "159.70\u2013161.06",
+   "band": "159.70\u2013161.03",
    "role": "RESISTANCE",
-   "width": "0.85%",
+   "width": "0.83%",
    "tier": "<=1%",
    "lower": "159.70 (8/100)",
-   "upper": "161.06 (2/100)",
+   "upper": "161.03 (6/100)",
    "top": "8/100",
    "anchor": "\u2014",
-   "sidx": "35/700 = 5%",
+   "sidx": "33/600 = 6%",
    "bstr": "8/100",
-   "members": "159.70: 8/100, 159.82: 5/100, 159.87: 3/100, 160.13: 8/100, 160.29: 3/100, 161.03: 6/100, 161.06: 2/100"
+   "members": "159.70: 8/100, 159.82: 5/100, 159.87: 3/100, 160.13: 8/100, 160.29: 3/100, 161.03: 6/100"
   },
   {
    "band": "158.88\u2013160.35",
@@ -3424,12 +3436,12 @@
    "width": "0.93%",
    "tier": "<=1%",
    "lower": "158.88 (9/100)",
-   "upper": "160.35 (3/100)",
+   "upper": "160.35 (4/100)",
    "top": "9/100",
    "anchor": "ANCHOR 158.88",
-   "sidx": "32/500 = 6%",
+   "sidx": "36/600 = 6%",
    "bstr": "10/100",
-   "members": "158.88: 9/100, 159.25: 8/100, 159.72: 5/100, 160.09: 7/100, 160.35: 3/100"
+   "members": "158.88: 9/100, 159.25: 8/100, 159.69: 5/100, 160.09: 7/100, 160.35: 3/100, 160.35: 4/100"
   },
   {
    "band": "158.03\u2013159.47",
@@ -4006,14 +4018,41 @@
  ],
  "maFlags": {
   "emas": {
-   "e21": 159.63,
-   "e50": 160.16,
-   "e200": 151.7
+   "e21": 159.9,
+   "e50": 160.25,
+   "e200": 151.81
   },
   "flags": [
    {
     "ma": "21-day",
-    "maValue": 159.63,
+    "maValue": 159.9,
+    "kind": "level",
+    "price": 160.13,
+    "role": "RESISTANCE",
+    "tf": "daily",
+    "rating": 8
+   },
+   {
+    "ma": "21-day",
+    "maValue": 159.9,
+    "kind": "level",
+    "price": 160.09,
+    "role": "SUPPORT",
+    "tf": "daily",
+    "rating": 7
+   },
+   {
+    "ma": "21-day",
+    "maValue": 159.9,
+    "kind": "level",
+    "price": 159.87,
+    "role": "RESISTANCE",
+    "tf": "daily",
+    "rating": 3
+   },
+   {
+    "ma": "21-day",
+    "maValue": 159.9,
     "kind": "level",
     "price": 159.82,
     "role": "RESISTANCE",
@@ -4022,16 +4061,7 @@
    },
    {
     "ma": "21-day",
-    "maValue": 159.63,
-    "kind": "level",
-    "price": 159.72,
-    "role": "SUPPORT",
-    "tf": "daily",
-    "rating": 5
-   },
-   {
-    "ma": "21-day",
-    "maValue": 159.63,
+    "maValue": 159.9,
     "kind": "level",
     "price": 159.7,
     "role": "RESISTANCE",
@@ -4040,16 +4070,24 @@
    },
    {
     "ma": "21-day",
-    "maValue": 159.63,
+    "maValue": 159.9,
     "kind": "level",
-    "price": 159.47,
-    "role": "RESISTANCE",
+    "price": 159.69,
+    "role": "SUPPORT",
     "tf": "daily",
-    "rating": 4
+    "rating": 5
    },
    {
     "ma": "21-day",
-    "maValue": 159.63,
+    "maValue": 159.9,
+    "kind": "band",
+    "band": "159.70\u2013161.03",
+    "role": "RESISTANCE",
+    "bstr": "8/100"
+   },
+   {
+    "ma": "21-day",
+    "maValue": 159.9,
     "kind": "band",
     "band": "158.88\u2013160.35",
     "role": "SUPPORT",
@@ -4057,7 +4095,7 @@
    },
    {
     "ma": "50-day",
-    "maValue": 160.16,
+    "maValue": 160.25,
     "kind": "level",
     "price": 160.35,
     "role": "SUPPORT",
@@ -4066,7 +4104,16 @@
    },
    {
     "ma": "50-day",
-    "maValue": 160.16,
+    "maValue": 160.25,
+    "kind": "level",
+    "price": 160.35,
+    "role": "SUPPORT",
+    "tf": "daily",
+    "rating": 4
+   },
+   {
+    "ma": "50-day",
+    "maValue": 160.25,
     "kind": "level",
     "price": 160.29,
     "role": "RESISTANCE",
@@ -4075,7 +4122,7 @@
    },
    {
     "ma": "50-day",
-    "maValue": 160.16,
+    "maValue": 160.25,
     "kind": "level",
     "price": 160.13,
     "role": "RESISTANCE",
@@ -4084,7 +4131,7 @@
    },
    {
     "ma": "50-day",
-    "maValue": 160.16,
+    "maValue": 160.25,
     "kind": "level",
     "price": 160.09,
     "role": "SUPPORT",
@@ -4093,15 +4140,15 @@
    },
    {
     "ma": "50-day",
-    "maValue": 160.16,
+    "maValue": 160.25,
     "kind": "band",
-    "band": "159.70\u2013161.06",
+    "band": "159.70\u2013161.03",
     "role": "RESISTANCE",
     "bstr": "8/100"
    },
    {
     "ma": "50-day",
-    "maValue": 160.16,
+    "maValue": 160.25,
     "kind": "band",
     "band": "158.88\u2013160.35",
     "role": "SUPPORT",
@@ -4109,7 +4156,16 @@
    },
    {
     "ma": "200-day",
-    "maValue": 151.7,
+    "maValue": 151.81,
+    "kind": "level",
+    "price": 152,
+    "role": "RESISTANCE",
+    "tf": "daily",
+    "rating": 3
+   },
+   {
+    "ma": "200-day",
+    "maValue": 151.81,
     "kind": "level",
     "price": 151.7,
     "role": "SUPPORT",
@@ -4118,42 +4174,134 @@
    },
    {
     "ma": "200-day",
-    "maValue": 151.7,
-    "kind": "level",
-    "price": 151.58,
-    "role": "RESISTANCE",
-    "tf": "daily",
-    "rating": 7
-   },
-   {
-    "ma": "200-day",
-    "maValue": 151.7,
+    "maValue": 151.81,
     "kind": "band",
     "band": "150.78\u2013152.28",
     "role": "RESISTANCE",
     "bstr": "10/100"
-   },
-   {
-    "ma": "200-day",
-    "maValue": 151.7,
-    "kind": "band",
-    "band": "150.36\u2013151.70",
-    "role": "SUPPORT",
-    "bstr": "6/100"
    }
   ]
  },
- "eventCount": 1,
+ "eventCount": 8,
  "events": [
   {
    "eventType": "maMeetsLevel",
-   "date": "2026-12-17",
-   "ma": "50-day",
-   "maValue": 160.16,
+   "date": "2026-12-18",
+   "ma": "21-day",
+   "maValue": 159.9,
+   "kind": "level",
+   "price": 160.13,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 8
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-18",
+   "ma": "21-day",
+   "maValue": 159.9,
+   "kind": "level",
+   "price": 160.09,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 7
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-18",
+   "ma": "21-day",
+   "maValue": 159.9,
+   "kind": "level",
+   "price": 159.87,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 3
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-18",
+   "ma": "21-day",
+   "maValue": 159.9,
+   "kind": "level",
+   "price": 159.69,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 5
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-18",
+   "ma": "21-day",
+   "maValue": 159.9,
    "kind": "band",
-   "band": "159.70\u2013161.06",
+   "band": "159.70\u2013161.03",
    "role": "RESISTANCE",
    "bstr": "8/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-18",
+   "ma": "50-day",
+   "maValue": 160.25,
+   "kind": "level",
+   "price": 160.35,
+   "role": "SUPPORT",
+   "tf": "daily",
+   "rating": 4
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-18",
+   "ma": "50-day",
+   "maValue": 160.25,
+   "kind": "band",
+   "band": "159.70\u2013161.03",
+   "role": "RESISTANCE",
+   "bstr": "8/100"
+  },
+  {
+   "eventType": "maMeetsLevel",
+   "date": "2026-12-18",
+   "ma": "200-day",
+   "maValue": 151.81,
+   "kind": "level",
+   "price": 152,
+   "role": "RESISTANCE",
+   "tf": "daily",
+   "rating": 3
+  }
+ ],
+ "stormCount": 3,
+ "storms": [
+  {
+   "kind": "Resistance storm",
+   "lower": 168.62,
+   "upper": 172.29,
+   "massS": 0,
+   "massR": 67,
+   "bands": 2,
+   "levels": 13,
+   "cat": 1
+  },
+  {
+   "kind": "Volatility storm",
+   "lower": 125.3,
+   "upper": 167.03,
+   "massS": 545,
+   "massR": 598,
+   "bands": 50,
+   "levels": 262,
+   "cat": 5
+  },
+  {
+   "kind": "Volatility storm",
+   "lower": 122.62,
+   "upper": 123.71,
+   "massS": 21,
+   "massR": 6,
+   "bands": 2,
+   "levels": 8,
+   "cat": 1
   }
  ]
 }

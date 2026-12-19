@@ -5,47 +5,119 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Grasshopper Lens API — Standard tier</title>
 <style>
-  body { font-family: system-ui, -apple-system, sans-serif; margin: 2.5rem auto;
-         max-width: 46rem; padding: 0 1rem; color: #1a1a1a; line-height: 1.55; }
-  h1 { font-size: 1.7rem; margin-bottom: 0.25rem; }
-  h2 { font-size: 1.15rem; margin-top: 2.2rem; }
-  .tier { color: #555; margin-top: 0; }
+  :root {
+    --ink: #1a1a1a; --muted: #555; --line: #e2e2e2; --chip: #f0f0f0;
+    --pre: #f6f6f6; --link: #0b5cad; --bg: #ffffff;
+    --new-bg: #eef7ee; --new-line: #cfe3cf;
+    --card-line: #ddd; --accent: #1d7a3a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #e8e8e8; --muted: #a8a8a8; --line: #3a3a3a; --chip: #2c2c2c;
+      --pre: #1e1e1e; --link: #6db3f2; --bg: #141414;
+      --new-bg: #17301b; --new-line: #2e5233;
+      --card-line: #3a3a3a; --accent: #5cc475;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, -apple-system, sans-serif; margin: 0;
+         color: var(--ink); background: var(--bg); line-height: 1.55; }
+  main { margin: 0 auto 2.5rem; max-width: 60rem; padding: 0 1rem; }
+  header.strip {
+    position: sticky; top: 0; z-index: 10;
+    background: var(--bg); border-bottom: 1px solid var(--line);
+    padding: 0.55rem 1rem; display: flex; flex-wrap: wrap;
+    gap: 0.3rem 1.2rem; align-items: baseline; font-size: 0.92rem;
+  }
+  header.strip .prod { font-weight: 700; }
+  header.strip .stamp { color: var(--muted); }
+  header.strip .stamp strong { color: var(--ink); font-weight: 600; }
+  h1 { font-size: 1.7rem; margin: 1.6rem 0 0.25rem; }
+  h2 { font-size: 1.2rem; margin-top: 2.4rem; }
+  h3 { font-size: 1.02rem; margin: 1.2rem 0 0.4rem; }
+  .tier { color: var(--muted); margin-top: 0; }
   table { border-collapse: collapse; margin: 1rem 0; }
   th, td { text-align: left; padding: 0.3rem 1.2rem 0.3rem 0; vertical-align: top; }
-  th { color: #555; font-weight: 600; }
-  code { background: #f0f0f0; padding: 0.1rem 0.35rem; border-radius: 4px; }
-  pre { background: #f6f6f6; border: 1px solid #e2e2e2; border-radius: 6px;
+  th { color: var(--muted); font-weight: 600; }
+  .tw { overflow-x: auto; max-width: 100%; }
+  .tw table { margin: 0.4rem 0; white-space: nowrap; }
+  code { background: var(--chip); padding: 0.1rem 0.35rem; border-radius: 4px;
+         font-size: 0.92em; }
+  .prewrap { position: relative; }
+  pre { background: var(--pre); border: 1px solid var(--line); border-radius: 6px;
         padding: 0.8rem 1rem; overflow-x: auto; font-size: 0.88rem; }
   pre code { background: none; padding: 0; }
-  a { color: #0b5cad; }
-  .new { background: #eef7ee; border: 1px solid #cfe3cf; border-radius: 6px;
-         padding: 0.8rem 1rem; }
+  a { color: var(--link); }
+  .new { background: var(--new-bg); border: 1px solid var(--new-line);
+         border-radius: 6px; padding: 0.8rem 1rem; }
   dt { font-weight: 600; margin-top: 0.9rem; }
   dd { margin: 0.2rem 0 0 0; }
+  button {
+    font: inherit; cursor: pointer; border: 1px solid var(--card-line);
+    background: var(--chip); color: var(--ink); border-radius: 6px;
+    padding: 0.32rem 0.8rem;
+  }
+  button.primary { background: var(--accent); border-color: var(--accent);
+                   color: #fff; font-weight: 600; }
+  button.copy { position: absolute; top: 0.45rem; right: 0.45rem;
+                font-size: 0.8rem; padding: 0.15rem 0.55rem; }
+  input, select {
+    font: inherit; color: var(--ink); background: var(--bg);
+    border: 1px solid var(--card-line); border-radius: 6px;
+    padding: 0.4rem 0.6rem;
+  }
+  input[type="search"] { width: 100%; max-width: 26rem; }
+  .cards { display: grid; gap: 0.7rem; margin-top: 0.8rem;
+           grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+  .card { border: 1px solid var(--card-line); border-radius: 8px;
+          padding: 0.65rem 0.75rem; }
+  .card .sym { font-weight: 700; font-size: 1.05rem; }
+  .card .close { color: var(--muted); font-size: 0.88rem; }
+  .card .sr { font-size: 0.88rem; margin: 0.35rem 0; }
+  .card .counts { color: var(--muted); font-size: 0.82rem; }
+  .card .links { margin-top: 0.45rem; display: flex; gap: 0.9rem;
+                 font-size: 0.88rem; }
+  .trybar { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;
+            margin: 0.8rem 0 0.4rem; }
+  .url { color: var(--muted); font-size: 0.9rem; word-break: break-all; }
+  .sentences li { margin: 0.3rem 0; }
+  .storm { border-left: 3px solid var(--accent); padding: 0.15rem 0 0.15rem 0.7rem;
+           margin: 0.6rem 0; }
+  .muted { color: var(--muted); }
+  .hidden { display: none; }
+  tr.here td { font-weight: 700; border-top: 2px solid var(--accent);
+               border-bottom: 2px solid var(--accent); }
 </style>
 </head>
 <body>
+<header class="strip">
+  <span class="prod">Grasshopper Lens API</span>
+  <span class="stamp">API <strong>v0.0.6</strong></span>
+  <span class="stamp">Lens <strong>v2.2.4</strong></span>
+  <span class="stamp">Data through <strong>December 18, 2026</strong></span>
+</header>
+<main>
 <h1>Grasshopper Lens API</h1>
 <p class="tier">Standard tier — a free, read-only JSON API over the published
 Grasshopper Lens dataset. No account, no API key, nothing to install:
 every answer is a plain web address you can open in a browser.</p>
 
-<table>
-  <tr><th>API version</th><td>0.0.5</td></tr>
-  <tr><th>Lens release</th><td>v2.2.1</td></tr>
-  <tr><th>Data through</th><td>December 17, 2026 (the most recent close in the data)</td></tr>
-</table>
-
 <div class="new">
-<strong>New in API v0.0.5 — “MA meets level” alert events.</strong>
-When a key moving average (a 21, 50 or 200-day average price line) newly
-arrives at a price level, a band, or a storm edge it was not touching at
-the previous close, Lens records an alert event. This release serves
-<strong>524 events across 95 tickers</strong> from the
-December 17, 2026 close — see <a href="api/v1/events.json"><code>api/v1/events.json</code></a>
-for all of them, or the <code>events</code> field inside any single ticker’s answer.
-The underlying price data is unchanged: it is still the December 17, 2026 close.
-The events are what is new, not the data.
+<strong>New in API v0.0.6 — fresher data, storms, and a page
+that does the work for you.</strong>
+<ul>
+  <li><strong>Data catch-up:</strong> the API now serves Lens v2.2.4
+      (dataset <code>data_v160</code>) — every level, band and flag from the
+      December 18, 2026 close, with <strong>483 “MA meets
+      level” alert events across 95 tickers</strong> from that close.</li>
+  <li><strong>Storms:</strong> Lens v2.2.4’s storm structures —
+      <strong>527 storms across 100 tickers</strong> —
+      are now served in every ticker’s answer and all at once at
+      <a href="api/v1/storms.json"><code>api/v1/storms.json</code></a>.</li>
+  <li><strong>This page:</strong> search the ticker catalogue below, run any
+      endpoint in the try-it panel, and read any ticker as plain tables and
+      sentences — no raw JSON unless you ask for it.</li>
+</ul>
 </div>
 
 <h2>Quickstart — your first call in under a minute</h2>
@@ -57,53 +129,106 @@ The events are what is new, not the data.
       you know how fresh the numbers are.</li>
   <li><strong>Ask about one stock.</strong> Open
       <a href="api/v1/levels/SPY.json"><code>api/v1/levels/SPY.json</code></a> —
-      the levels, bands, moving-average flags and alert events for SPY.
-      Swap <code>SPY</code> for any symbol from the
-      <a href="api/v1/tickers.json">ticker catalogue</a> (100 tickers).</li>
+      the levels, bands, moving-average flags, alert events and storms
+      for SPY. Swap <code>SPY</code> for any symbol from the
+      <a href="#catalogue">ticker catalogue</a> (100 tickers).</li>
   <li><strong>Or ask from the command line.</strong> The same addresses
       work with <code>curl</code> — copy, paste, run:</li>
 </ol>
-<pre><code>curl https://david-chern.github.io/grasshopper-lens-api/api/v1/meta.json
+<div class="prewrap"><pre><code>curl https://david-chern.github.io/grasshopper-lens-api/api/v1/meta.json
 curl https://david-chern.github.io/grasshopper-lens-api/api/v1/levels/AAPL.json
-curl https://david-chern.github.io/grasshopper-lens-api/api/v1/events.json</code></pre>
+curl https://david-chern.github.io/grasshopper-lens-api/api/v1/events.json
+curl https://david-chern.github.io/grasshopper-lens-api/api/v1/storms.json</code></pre></div>
 <p>That is the whole trick: an address goes in, JSON (structured text a
 program can read) comes back. If you can open a link, you can use this API.</p>
 
+<h2 id="catalogue">Ticker catalogue — search all 100</h2>
+<p>Type part of a symbol to filter. Each card shows the latest close,
+the nearest support and resistance levels, and how many storms and
+alert events that ticker has. <em>View</em> opens the readable ticker
+page in the try-it panel below; <em>JSON</em> is the raw answer.</p>
+<input type="search" id="catSearch" placeholder="Search tickers — try SPY, AAPL, NVDA…" aria-label="Search tickers">
+<div class="cards" id="catCards"><p class="muted">Loading the catalogue…</p></div>
+<p class="muted" id="catCount"></p>
+
+<h2>Try it — run the API right here</h2>
+<p>Pick an address, run it, and read the answer in plain form. The raw
+JSON is one tap away, and the <code>curl</code> line is yours to copy.
+Everything runs against this site’s own files — the same files your
+own code would fetch.</p>
+<div class="trybar">
+  <select id="tryEndpoint" aria-label="Endpoint">
+    <option value="meta">Meta — what am I looking at?</option>
+    <option value="tickers">Ticker list — the 100 symbols</option>
+    <option value="catalogue">Catalogue — summary of every ticker</option>
+    <option value="levels" selected>One ticker — levels, bands, storms, events</option>
+    <option value="events">All alert events</option>
+    <option value="storms">All storms</option>
+  </select>
+  <input type="text" id="trySymbol" value="SPY" size="8" aria-label="Ticker symbol" placeholder="Symbol">
+  <button class="primary" id="tryRun">Run</button>
+  <button id="tryRawBtn" class="hidden">Show raw JSON</button>
+</div>
+<p class="url" id="tryUrl"></p>
+<div class="prewrap"><pre id="tryCurl"><code></code></pre></div>
+<div id="tryOut"><p class="muted">Press Run — the SPY answer is a good first look.</p></div>
+<pre id="tryRaw" class="hidden"><code></code></pre>
+
 <h2>Endpoints</h2>
-<table>
+<div class="tw"><table>
   <tr><th>Address</th><th>What you get</th></tr>
   <tr><td><a href="index.json"><code>index.json</code></a></td>
       <td>Status + meta in one file (the service’s <code>/healthz</code> and <code>/api/v1/meta</code> combined).</td></tr>
   <tr><td><a href="api/v1/meta.json"><code>api/v1/meta.json</code></a></td>
-      <td>Product, API version, Lens release, data-through date, and the alert-event summary.</td></tr>
+      <td>Product, API version, Lens release, data-through date, and the alert-event and storm summaries.</td></tr>
   <tr><td><a href="api/v1/tickers.json"><code>api/v1/tickers.json</code></a></td>
-      <td>The catalogue: every ticker the API can answer about (100).</td></tr>
+      <td>The catalogue in short form: every ticker symbol the API can answer about (100).</td></tr>
+  <tr><td><a href="api/v1/catalogue.json"><code>api/v1/catalogue.json</code></a></td>
+      <td>Every ticker summarised (new in v0.0.6): close, nearest support and resistance, level / storm / event counts. This is what the searchable catalogue above runs on.</td></tr>
   <tr><td><a href="api/v1/levels/SPY.json"><code>api/v1/levels/SPY.json</code></a></td>
       <td>One ticker in full: <code>levels</code>, <code>bands</code>, <code>maFlags</code>,
-          plus <code>eventCount</code> and <code>events</code> (new in v0.0.5).
-          Replace the symbol with any catalogue ticker.</td></tr>
+          <code>eventCount</code> and <code>events</code>, plus <code>stormCount</code> and
+          <code>storms</code> (new in v0.0.6). Replace the symbol with any catalogue ticker.</td></tr>
   <tr><td><a href="api/v1/events.json"><code>api/v1/events.json</code></a></td>
-      <td>All “MA meets level” alert events at once, grouped by ticker (new in v0.0.5).</td></tr>
-</table>
+      <td>All “MA meets level” alert events at once, grouped by ticker.</td></tr>
+  <tr><td><a href="api/v1/storms.json"><code>api/v1/storms.json</code></a></td>
+      <td>All storms at once, grouped by ticker (new in v0.0.6): kind, span, mass per side, band and level counts, category.</td></tr>
+</table></div>
 
 <h2>What an alert event looks like</h2>
-<p>One real event from the December 17, 2026 close — Apple’s 21-day
-average price line (at 342.19) newly sitting on a resistance level at 342.63:</p>
-<pre><code>{
+<p>One real event from the December 18, 2026 close:</p>
+<div class="prewrap"><pre><code>{
   "eventType": "maMeetsLevel",
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "ma": "21-day",
-  "maValue": 342.19,
+  "maValue": 341.79,
   "kind": "level",
-  "price": 342.63,
+  "price": 341.57,
   "role": "RESISTANCE",
-  "tf": "daily",
-  "rating": 3
-}</code></pre>
-<p>Read it as a sentence: <em>on December 17, 2026, the 21-day moving
-average newly met the daily resistance level at 342.63.</em> An event with
+  "tf": "weekly",
+  "rating": 2
+}</code></pre></div>
+<p>Read it as a sentence: <em>on December 18, 2026, AAPL’s 21-day moving average (at 341.79) newly met the weekly resistance level at 341.57 (rating 2/100).</em> An event with
 <code>"kind": "band"</code> met a band instead of a single price, and
-<code>"kind": "storm edge"</code> met the edge of a volatility storm range.</p>
+<code>"kind": "storm edge"</code> met the edge of a storm range.</p>
+
+<h2>What a storm looks like</h2>
+<p>The biggest storm in the current data — SPY’s, spanning most of its
+trading range:</p>
+<div class="prewrap"><pre><code>{
+  "kind": "Volatility storm",
+  "lower": 639.85,
+  "upper": 781.62,
+  "massS": 498,
+  "massR": 543,
+  "bands": 35,
+  "levels": 205,
+  "cat": 5
+}</code></pre></div>
+<p>Read it as: a volatility storm spanning 639.85–781.62, built from 35 chained bands covering 205 levels, with mass 543 (support 498, resistance 543) — Category 5. A storm’s <code>cat</code> (category) grades
+its mass on a five-step scale: Category 1 under 100, Category 2 from
+100–249, Category 3 from 250–499, Category 4 from 500–999, and
+Category 5 at 1000 and above.</p>
 
 <h2>Field glossary — plain words</h2>
 <dl>
@@ -127,8 +252,19 @@ average newly met the daily resistance level at 342.63.</em> An event with
   <dt>Alert event (“MA meets level”)</dt>
   <dd>An MA flag that is <em>new</em>: the moving average was not on that
       level, band or storm edge at the previous close, and it is now.
-      Events are the “what changed at this close” list — 524 of
-      them across 95 tickers at the December 17, 2026 close.</dd>
+      Events are the “what changed at this close” list — 483 of
+      them across 95 tickers at the December 18, 2026 close.</dd>
+  <dt>Storm</dt>
+  <dd>A structure of two or more bands chained together (bands link when
+      they overlap or sit within a short gap). A chain of support bands is
+      a <em>support storm</em>; of resistance bands, a <em>resistance
+      storm</em>; and when a support structure and a resistance structure
+      overlap, the result is a <em>volatility storm</em> — a wide contested
+      zone. A storm’s strength is its <em>mass</em>: the member bands’
+      strength points, counted per side (<code>massS</code> /
+      <code>massR</code>), graded into categories 1–5. Storms are a
+      research layer: they describe where the crowded zones are, and
+      never change a level’s rating.</dd>
   <dt>Timeframe (<code>tf</code>)</dt>
   <dd>Which chart a level was computed from: <code>daily</code>,
       <code>weekly</code> or <code>monthly</code>. Longer timeframes
@@ -139,7 +275,7 @@ average newly met the daily resistance level at 342.63.</em> An event with
 <ul>
   <li><strong>Freshness is printed, never implied.</strong> Every answer
       carries <code>dataThrough</code>. This release’s data runs through
-      December 17, 2026; if that date matters to you, check
+      December 18, 2026; if that date matters to you, check
       <code>meta.json</code> before quoting numbers.</li>
   <li><strong>Timeframes:</strong> this static site carries every timeframe
       in each per-ticker file; filter on each level’s <code>tf</code> field.
@@ -147,9 +283,286 @@ average newly met the daily resistance level at 342.63.</em> An event with
       <code>?tf=daily|weekly|monthly</code> on the levels address.</li>
   <li><strong>Read-only:</strong> the API only answers questions
       (<code>GET</code>); it never changes data.</li>
-  <li><strong>Versions:</strong> the API version (v0.0.5) and the
-      Lens release (v2.2.1) are separate lines — the API can gain
-      a feature (like events) without the underlying Lens data changing.</li>
+  <li><strong>Versions:</strong> the API version (v0.0.6) and the
+      Lens release (v2.2.4) are separate lines — the API can gain
+      a surface (like storms) without the underlying Lens data changing,
+      and the data can refresh without the API changing.</li>
 </ul>
+</main>
+
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+const fmt = (n) => (typeof n === "number" ? n.toLocaleString("en-US") : n);
+let catalogue = null;      // catalogue.json payload
+let catBySym = {};         // symbol -> catalogue entry
+let lastRaw = null;        // last try-it payload (for the raw view)
+
+/* ---------- copy buttons on every snippet ---------- */
+function addCopyButtons() {
+  document.querySelectorAll(".prewrap").forEach((wrap) => {
+    if (wrap.querySelector("button.copy")) return;
+    const pre = wrap.querySelector("pre");
+    if (!pre) return;
+    const btn = document.createElement("button");
+    btn.className = "copy"; btn.textContent = "Copy"; btn.type = "button";
+    btn.addEventListener("click", async () => {
+      const text = pre.innerText;
+      try { await navigator.clipboard.writeText(text); }
+      catch (e) {
+        const ta = document.createElement("textarea");
+        ta.value = text; document.body.appendChild(ta);
+        ta.select(); document.execCommand("copy"); ta.remove();
+      }
+      btn.textContent = "Copied"; setTimeout(() => btn.textContent = "Copy", 1200);
+    });
+    wrap.appendChild(btn);
+  });
+}
+
+/* ---------- event sentences ---------- */
+function eventSentence(sym, e) {
+  const who = sym ? sym + "’s " : "The ";
+  const ma = "the " + e.ma + " moving average (at " + e.maValue + ")";
+  if (e.kind === "level")
+    return who + ma + " newly met the " + e.tf + " " +
+      e.role.toLowerCase() + " level at " + e.price +
+      " (rating " + e.rating + "/100).";
+  if (e.kind === "band")
+    return who + ma + " newly entered the " + e.role.toLowerCase() +
+      " band " + e.band + " (band strength " + e.bstr + ").";
+  if (e.kind === "storm edge")
+    return who + ma + " newly met the " + e.edge + " edge of the " +
+      (e.storm || "storm") + " range " + e.stormRange +
+      ", at " + e.price + ".";
+  return who + ma + " newly met a " + e.kind + ".";
+}
+
+/* ---------- storms ---------- */
+function stormHtml(s) {
+  const mass = s.kind === "Support storm" ? s.massS
+    : s.kind === "Resistance storm" ? s.massR
+    : Math.max(s.massS, s.massR);
+  return '<div class="storm"><strong>' + esc(s.kind) + "</strong> — " +
+    s.lower + "–" + s.upper + " · Category " + s.cat +
+    " (mass " + fmt(mass) + ": support " + fmt(s.massS) +
+    ", resistance " + fmt(s.massR) + ") · " + s.bands +
+    " bands, " + s.levels + " levels</div>";
+}
+
+/* ---------- catalogue ---------- */
+async function loadCatalogue() {
+  try {
+    const r = await fetch("api/v1/catalogue.json");
+    catalogue = await r.json();
+    catalogue.catalogue.forEach((e) => { catBySym[e.ticker] = e; });
+    renderCatalogue("");
+  } catch (e) {
+    $("catCards").innerHTML = '<p class="muted">The catalogue could not be loaded — ' +
+      'the raw file is <a href="api/v1/catalogue.json">api/v1/catalogue.json</a>.</p>';
+  }
+}
+function srLine(label, lv) {
+  if (!lv) return label + " —";
+  return label + " " + lv.price + ' <span class="muted">(' +
+    lv.ratingRaw + ", " + lv.tf + ")</span>";
+}
+function renderCatalogue(q) {
+  const list = catalogue.catalogue.filter(
+    (e) => e.ticker.includes(q.trim().toUpperCase()));
+  $("catCards").innerHTML = list.map((e) =>
+    '<div class="card"><span class="sym">' + e.ticker + "</span> " +
+    '<span class="close">close ' + e.close + "</span>" +
+    '<div class="sr">' + srLine("R", e.nearestResistance) + "<br>" +
+    srLine("S", e.nearestSupport) + "</div>" +
+    '<div class="counts">' + e.levelCount + " levels · " +
+    e.stormCount + " storms · " + e.eventCount + " events</div>" +
+    '<div class="links"><a href="#" data-view="' + e.ticker + '">View</a>' +
+    '<a href="api/v1/levels/' + e.ticker + '.json">JSON</a></div></div>'
+  ).join("") || '<p class="muted">No ticker matches that search.</p>';
+  $("catCount").textContent = "Showing " + list.length + " of " +
+    catalogue.catalogue.length + " tickers · closes as of the " +
+    catalogue.dataThrough + " close (Lens v" + catalogue.lensRelease + ").";
+  $("catCards").querySelectorAll("[data-view]").forEach((a) =>
+    a.addEventListener("click", (ev) => {
+      ev.preventDefault();
+      $("tryEndpoint").value = "levels";
+      $("trySymbol").value = a.getAttribute("data-view");
+      runTry();
+      $("tryOut").scrollIntoView({ behavior: "smooth", block: "start" });
+    }));
+}
+
+/* ---------- try-it ---------- */
+function tryPath() {
+  const ep = $("tryEndpoint").value;
+  const sym = ($("trySymbol").value || "SPY").trim().toUpperCase();
+  if (ep === "levels") return { path: "api/v1/levels/" + sym + ".json", sym };
+  return { path: "api/v1/" + ep + ".json", sym };
+}
+function renderMeta(d) {
+  return "<h3>" + esc(d.product) + "</h3><dl>" +
+    "<dt>API version</dt><dd>" + d.apiVersion + "</dd>" +
+    "<dt>Lens release</dt><dd>v" + d.lensRelease + "</dd>" +
+    "<dt>Data through</dt><dd>" + d.dataThrough + "</dd>" +
+    "<dt>Alert events</dt><dd>" + d.events.count + " across " +
+    d.events.tickers + " tickers (" + d.events.date + ")</dd>" +
+    "<dt>Storms</dt><dd>" + d.storms.count + " across " +
+    d.storms.tickers + " tickers</dd></dl>";
+}
+function renderTickers(d) {
+  return "<h3>" + d.tickers.length + " tickers</h3><p>" +
+    d.tickers.map((t) => '<a href="api/v1/levels/' + t + '.json">' +
+      t + "</a>").join(" · ") + "</p>";
+}
+function renderCatalogueAnswer(d) {
+  const rows = d.catalogue.map((e) =>
+    "<tr><td><strong>" + e.ticker + "</strong></td><td>" + e.close +
+    "</td><td>" + (e.nearestResistance ? e.nearestResistance.price : "—") +
+    "</td><td>" + (e.nearestSupport ? e.nearestSupport.price : "—") +
+    "</td><td>" + e.levelCount + "</td><td>" + e.stormCount +
+    "</td><td>" + e.eventCount + "</td></tr>").join("");
+  return "<h3>Catalogue — " + d.count + " tickers, data through " +
+    d.dataThrough + '</h3><div class="tw"><table><tr><th>Ticker</th>' +
+    "<th>Close</th><th>Nearest R</th><th>Nearest S</th><th>Levels</th>" +
+    "<th>Storms</th><th>Events</th></tr>" + rows + "</table></div>";
+}
+function renderEvents(d) {
+  let shown = 0; const CAP = 80; let items = "";
+  for (const sym of Object.keys(d.events)) {
+    for (const e of d.events[sym]) {
+      if (shown >= CAP) break;
+      items += "<li>" + esc(eventSentence(sym, e)) + "</li>"; shown++;
+    }
+    if (shown >= CAP) break;
+  }
+  let out = "<h3>" + d.count + " alert events across " + d.tickers +
+    " tickers — " + d.date + '</h3><ul class="sentences">' + items + "</ul>";
+  if (d.count > CAP)
+    out += '<p class="muted">Showing the first ' + CAP + " of " + d.count +
+      ' sentences — the full set is in the raw JSON.</p>';
+  return out;
+}
+function renderStorms(d, sym) {
+  const byKind = {};
+  let total = 0;
+  Object.values(d.storms).forEach((list) => list.forEach((s) => {
+    byKind[s.kind] = (byKind[s.kind] || 0) + 1; total++;
+  }));
+  let html = "<h3>" + total + " storms across " + d.tickers +
+    " tickers — data through " + d.dataThrough + "</h3><p>" +
+    Object.keys(byKind).sort().map((k) => k + ": " + byKind[k]).join(" · ") +
+    "</p>";
+  const want = (sym || "").toUpperCase();
+  if (want && d.storms[want]) {
+    html += "<h3>" + want + " — " + d.storms[want].length + " storms</h3>" +
+      d.storms[want].map(stormHtml).join("");
+  } else {
+    const top = Object.entries(d.storms)
+      .sort((a, b) => b[1].length - a[1].length).slice(0, 8);
+    html += "<p>Tickers with the most storms: " + top.map(([s, l]) =>
+      "<strong>" + s + "</strong> (" + l.length + ")").join(" · ") +
+      '. Type a symbol above and Run to see one ticker’s storms.</p>';
+  }
+  return html;
+}
+function renderLevels(d) {
+  const sym = d.ticker;
+  const cat = catBySym[sym];
+  const close = cat ? cat.close : null;
+  const flags = (d.maFlags && d.maFlags.flags) || [];
+  const lvlFlags = {}, bandFlags = {}, edgeFlags = [];
+  flags.forEach((f) => {
+    if (f.kind === "level") (lvlFlags[f.price] = lvlFlags[f.price] || []).push(f.ma);
+    else if (f.kind === "band") (bandFlags[f.band] = bandFlags[f.band] || []).push(f.ma);
+    else if (f.kind === "storm edge") edgeFlags.push(f);
+  });
+  let html = "<h3>" + sym + " — Lens v" + d.lensRelease +
+    ", data through " + d.dataThrough + "</h3>";
+  if (close !== null)
+    html += "<p>Latest close: <strong>" + close + "</strong> · " +
+      d.count + " levels · " + d.bands.length + " bands · " +
+      d.stormCount + " storms · " + d.eventCount + " new alert events</p>";
+  const sorted = d.levels.slice().sort((a, b) =>
+    Math.abs(a.price - (close || 0)) - Math.abs(b.price - (close || 0)));
+  const shownLv = sorted.slice(0, 40);
+  html += "<h3>Levels nearest the close</h3>" +
+    '<div class="tw"><table><tr><th>Price</th><th>Role</th><th>Rating</th>' +
+    "<th>Timeframe</th><th>MA flags</th></tr>" +
+    shownLv.map((l) => "<tr><td>" + l.price + "</td><td>" + l.role +
+      "</td><td>" + l.ratingRaw + "</td><td>" + l.tf + "</td><td>" +
+      ((lvlFlags[l.price] || []).join(", ") || "—") + "</td></tr>").join("") +
+    "</table></div>";
+  if (d.count > shownLv.length)
+    html += '<p class="muted">Showing the ' + shownLv.length +
+      " levels nearest the close of " + d.count +
+      " — every level is in the raw JSON.</p>";
+  html += "<h3>Bands</h3>" +
+    '<div class="tw"><table><tr><th>Band</th><th>Role</th><th>Strength</th>' +
+    "<th>Width</th><th>MA flags</th></tr>" +
+    d.bands.map((b) => "<tr><td>" + esc(b.band) + "</td><td>" + b.role +
+      "</td><td>" + (b.bstr || "—") + "</td><td>" + (b.width || "—") +
+      "</td><td>" + ((bandFlags[b.band] || []).join(", ") || "—") +
+      "</td></tr>").join("") + "</table></div>";
+  html += "<h3>Storms (" + d.stormCount + ")</h3>" +
+    (d.storms.length ? d.storms.map(stormHtml).join("")
+                      : '<p class="muted">No storms for this ticker.</p>');
+  if (edgeFlags.length)
+    html += '<p class="muted">MA flags on storm edges: ' + edgeFlags.map(
+      (f) => f.ma + " at the " + f.edge + " edge (" + f.price + ")").join("; ") +
+      "</p>";
+  html += "<h3>New alert events (" + d.eventCount + ")</h3>" +
+    (d.events.length
+      ? '<ul class="sentences">' + d.events.map((e) =>
+          "<li>" + esc(eventSentence("", e)) + "</li>").join("") + "</ul>"
+      : '<p class="muted">No new MA-meets-level events at this close.</p>');
+  return html;
+}
+const RENDER = { meta: renderMeta, tickers: renderTickers,
+  catalogue: renderCatalogueAnswer, events: renderEvents,
+  storms: renderStorms, levels: renderLevels };
+async function runTry() {
+  const ep = $("tryEndpoint").value;
+  const { path, sym } = tryPath();
+  $("tryUrl").textContent = "GET " + path;
+  $("tryCurl").querySelector("code").textContent =
+    "curl https://david-chern.github.io/grasshopper-lens-api/" + path;
+  addCopyButtons();
+  $("tryOut").innerHTML = '<p class="muted">Loading…</p>';
+  try {
+    const r = await fetch(path);
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    const d = await r.json();
+    lastRaw = d;
+    $("tryRaw").querySelector("code").textContent =
+      JSON.stringify(d, null, 1);
+    $("tryRawBtn").classList.remove("hidden");
+    $("tryRawBtn").textContent = "Show raw JSON";
+    $("tryRaw").classList.add("hidden");
+    $("tryOut").innerHTML = ep === "storms" ? RENDER.storms(d, sym)
+                                            : RENDER[ep](d);
+  } catch (e) {
+    lastRaw = null;
+    $("tryOut").innerHTML = '<p class="muted">That call failed (' +
+      esc(e.message) + '). Check the symbol against the catalogue — ' +
+      'the raw file is <a href="' + path + '">' + path + "</a>.</p>";
+  }
+}
+$("tryRun").addEventListener("click", runTry);
+$("tryRawBtn").addEventListener("click", () => {
+  const raw = $("tryRaw");
+  const show = raw.classList.toggle("hidden");
+  $("tryRawBtn").textContent = show ? "Show raw JSON" : "Hide raw JSON";
+});
+$("trySymbol").addEventListener("keydown", (e) => {
+  if (e.key === "Enter") runTry();
+});
+$("catSearch").addEventListener("input", (e) => {
+  if (catalogue) renderCatalogue(e.target.value);
+});
+addCopyButtons();
+loadCatalogue().then(() => runTry());
+</script>
 </body>
 </html>

@@ -1,0 +1,2107 @@
+{
+ "lensRelease": "2.2.4",
+ "dataThrough": "2026-12-18",
+ "count": 100,
+ "catalogue": [
+  {
+   "ticker": "AAPL",
+   "close": 337.76,
+   "nearestSupport": {
+    "price": 337.6,
+    "role": "SUPPORT",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "weekly"
+   },
+   "nearestResistance": {
+    "price": 338.15,
+    "role": "SUPPORT",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "weekly"
+   },
+   "levelCount": 328,
+   "stormCount": 3,
+   "eventCount": 5
+  },
+  {
+   "ticker": "ABBV",
+   "close": 285.17,
+   "nearestSupport": {
+    "price": 284.45,
+    "role": "SUPPORT",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "weekly"
+   },
+   "nearestResistance": {
+    "price": 285.18,
+    "role": "SUPPORT",
+    "rating": 9,
+    "ratingRaw": "9/100",
+    "tf": "daily"
+   },
+   "levelCount": 308,
+   "stormCount": 5,
+   "eventCount": 3
+  },
+  {
+   "ticker": "ABT",
+   "close": 104.93,
+   "nearestSupport": {
+    "price": 104.92,
+    "role": "SUPPORT",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 105.05,
+    "role": "SUPPORT",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "levelCount": 338,
+   "stormCount": 3,
+   "eventCount": 0
+  },
+  {
+   "ticker": "ACN",
+   "close": 222.15,
+   "nearestSupport": {
+    "price": 220.62,
+    "role": "SUPPORT",
+    "rating": 4,
+    "ratingRaw": "4/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 223.44,
+    "role": "SUPPORT",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "levelCount": 397,
+   "stormCount": 12,
+   "eventCount": 3
+  },
+  {
+   "ticker": "ADBE",
+   "close": 205.09,
+   "nearestSupport": {
+    "price": 204.34,
+    "role": "SUPPORT",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 205.65,
+    "role": "RESISTANCE",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "daily"
+   },
+   "levelCount": 362,
+   "stormCount": 9,
+   "eventCount": 4
+  },
+  {
+   "ticker": "AMAT",
+   "close": 328.26,
+   "nearestSupport": {
+    "price": 327.51,
+    "role": "RESISTANCE",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 328.56,
+    "role": "RESISTANCE",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "weekly"
+   },
+   "levelCount": 471,
+   "stormCount": 16,
+   "eventCount": 3
+  },
+  {
+   "ticker": "AMD",
+   "close": 512.84,
+   "nearestSupport": {
+    "price": 512.82,
+    "role": "RESISTANCE",
+    "rating": 6,
+    "ratingRaw": "6/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 513.66,
+    "role": "RESISTANCE",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "levelCount": 432,
+   "stormCount": 18,
+   "eventCount": 5
+  },
+  {
+   "ticker": "AMGN",
+   "close": 475.54,
+   "nearestSupport": {
+    "price": 474.82,
+    "role": "SUPPORT",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 475.64,
+    "role": "RESISTANCE",
+    "rating": 10,
+    "ratingRaw": "10/100",
+    "tf": "monthly"
+   },
+   "levelCount": 340,
+   "stormCount": 4,
+   "eventCount": 1
+  },
+  {
+   "ticker": "AMT",
+   "close": 198.26,
+   "nearestSupport": {
+    "price": 197.5,
+    "role": "SUPPORT",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "monthly"
+   },
+   "nearestResistance": {
+    "price": 199.89,
+    "role": "RESISTANCE",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "monthly"
+   },
+   "levelCount": 243,
+   "stormCount": 2,
+   "eventCount": 10
+  },
+  {
+   "ticker": "AMZN",
+   "close": 264.38,
+   "nearestSupport": {
+    "price": 264.36,
+    "role": "RESISTANCE",
+    "rating": 4,
+    "ratingRaw": "4/100",
+    "tf": "weekly"
+   },
+   "nearestResistance": {
+    "price": 264.5,
+    "role": "RESISTANCE",
+    "rating": 8,
+    "ratingRaw": "8/100",
+    "tf": "daily"
+   },
+   "levelCount": 312,
+   "stormCount": 1,
+   "eventCount": 5
+  },
+  {
+   "ticker": "ANET",
+   "close": 226.2,
+   "nearestSupport": {
+    "price": 219.97,
+    "role": "RESISTANCE",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 229.68,
+    "role": "RESISTANCE",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "monthly"
+   },
+   "levelCount": 391,
+   "stormCount": 6,
+   "eventCount": 11
+  },
+  {
+   "ticker": "ANT",
+   "close": 155.07,
+   "nearestSupport": {
+    "price": 139.89,
+    "role": "RESISTANCE",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 155.99,
+    "role": "RESISTANCE",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "monthly"
+   },
+   "levelCount": 51,
+   "stormCount": 1,
+   "eventCount": 0
+  },
+  {
+   "ticker": "AVGO",
+   "close": 391.05,
+   "nearestSupport": {
+    "price": 391.02,
+    "role": "RESISTANCE",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 391.35,
+    "role": "SUPPORT",
+    "rating": 4,
+    "ratingRaw": "4/100",
+    "tf": "daily"
+   },
+   "levelCount": 332,
+   "stormCount": 2,
+   "eventCount": 11
+  },
+  {
+   "ticker": "AXP",
+   "close": 302.22,
+   "nearestSupport": {
+    "price": 301.74,
+    "role": "SUPPORT",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 302.35,
+    "role": "SUPPORT",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "weekly"
+   },
+   "levelCount": 279,
+   "stormCount": 1,
+   "eventCount": 8
+  },
+  {
+   "ticker": "BA",
+   "close": 156.34,
+   "nearestSupport": {
+    "price": 155.56,
+    "role": "SUPPORT",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "monthly"
+   },
+   "nearestResistance": {
+    "price": 156.84,
+    "role": "RESISTANCE",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "weekly"
+   },
+   "levelCount": 347,
+   "stormCount": 7,
+   "eventCount": 6
+  },
+  {
+   "ticker": "BAC",
+   "close": 46.56,
+   "nearestSupport": {
+    "price": 46.4,
+    "role": "SUPPORT",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 46.66,
+    "role": "SUPPORT",
+    "rating": 8,
+    "ratingRaw": "8/100",
+    "tf": "daily"
+   },
+   "levelCount": 304,
+   "stormCount": 5,
+   "eventCount": 4
+  },
+  {
+   "ticker": "BKNG",
+   "close": 153.22,
+   "nearestSupport": {
+    "price": 153.05,
+    "role": "SUPPORT",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 153.27,
+    "role": "RESISTANCE",
+    "rating": 7,
+    "ratingRaw": "7/100",
+    "tf": "daily"
+   },
+   "levelCount": 328,
+   "stormCount": 3,
+   "eventCount": 4
+  },
+  {
+   "ticker": "BLK",
+   "close": 1106.31,
+   "nearestSupport": {
+    "price": 1105.99,
+    "role": "SUPPORT",
+    "rating": 10,
+    "ratingRaw": "10/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 1106.39,
+    "role": "SUPPORT",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "weekly"
+   },
+   "levelCount": 247,
+   "stormCount": 2,
+   "eventCount": 9
+  },
+  {
+   "ticker": "BMY",
+   "close": 54.98,
+   "nearestSupport": {
+    "price": 54.96,
+    "role": "SUPPORT",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "monthly"
+   },
+   "nearestResistance": {
+    "price": 55.04,
+    "role": "RESISTANCE",
+    "rating": 4,
+    "ratingRaw": "4/100",
+    "tf": "monthly"
+   },
+   "levelCount": 292,
+   "stormCount": 5,
+   "eventCount": 8
+  },
+  {
+   "ticker": "BNY",
+   "close": 140.61,
+   "nearestSupport": {
+    "price": 140.31,
+    "role": "SUPPORT",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 140.78,
+    "role": "RESISTANCE",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "daily"
+   },
+   "levelCount": 250,
+   "stormCount": 3,
+   "eventCount": 2
+  },
+  {
+   "ticker": "BRK.B",
+   "close": 576.17,
+   "nearestSupport": {
+    "price": 575.1,
+    "role": "SUPPORT",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 576.8,
+    "role": "SUPPORT",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "levelCount": 229,
+   "stormCount": 3,
+   "eventCount": 3
+  },
+  {
+   "ticker": "C",
+   "close": 110.44,
+   "nearestSupport": {
+    "price": 110.25,
+    "role": "RESISTANCE",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 110.47,
+    "role": "SUPPORT",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "monthly"
+   },
+   "levelCount": 320,
+   "stormCount": 4,
+   "eventCount": 7
+  },
+  {
+   "ticker": "CAT",
+   "close": 571.11,
+   "nearestSupport": {
+    "price": 569.85,
+    "role": "RESISTANCE",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 572,
+    "role": "RESISTANCE",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "levelCount": 405,
+   "stormCount": 10,
+   "eventCount": 3
+  },
+  {
+   "ticker": "CMCSA",
+   "close": 26.62,
+   "nearestSupport": {
+    "price": 26.59,
+    "role": "SUPPORT",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "monthly"
+   },
+   "nearestResistance": {
+    "price": 26.69,
+    "role": "RESISTANCE",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "daily"
+   },
+   "levelCount": 345,
+   "stormCount": 3,
+   "eventCount": 9
+  },
+  {
+   "ticker": "COF",
+   "close": 170.95,
+   "nearestSupport": {
+    "price": 169.59,
+    "role": "SUPPORT",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 172.45,
+    "role": "RESISTANCE",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "levelCount": 319,
+   "stormCount": 3,
+   "eventCount": 10
+  },
+  {
+   "ticker": "COP",
+   "close": 129.81,
+   "nearestSupport": {
+    "price": 129.63,
+    "role": "SUPPORT",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 129.86,
+    "role": "SUPPORT",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "levelCount": 382,
+   "stormCount": 5,
+   "eventCount": 1
+  },
+  {
+   "ticker": "COST",
+   "close": 1041.02,
+   "nearestSupport": {
+    "price": 1039.22,
+    "role": "SUPPORT",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 1042.52,
+    "role": "RESISTANCE",
+    "rating": 6,
+    "ratingRaw": "6/100",
+    "tf": "daily"
+   },
+   "levelCount": 267,
+   "stormCount": 1,
+   "eventCount": 4
+  },
+  {
+   "ticker": "CRM",
+   "close": 157.66,
+   "nearestSupport": {
+    "price": 157.06,
+    "role": "RESISTANCE",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 157.69,
+    "role": "RESISTANCE",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "levelCount": 364,
+   "stormCount": 9,
+   "eventCount": 6
+  },
+  {
+   "ticker": "CSCO",
+   "close": 130.97,
+   "nearestSupport": {
+    "price": 130.37,
+    "role": "RESISTANCE",
+    "rating": 6,
+    "ratingRaw": "6/100",
+    "tf": "monthly"
+   },
+   "nearestResistance": {
+    "price": 132.32,
+    "role": "RESISTANCE",
+    "rating": 6,
+    "ratingRaw": "6/100",
+    "tf": "weekly"
+   },
+   "levelCount": 355,
+   "stormCount": 9,
+   "eventCount": 10
+  },
+  {
+   "ticker": "CVS",
+   "close": 79.01,
+   "nearestSupport": {
+    "price": 78.98,
+    "role": "SUPPORT",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "weekly"
+   },
+   "nearestResistance": {
+    "price": 79.02,
+    "role": "SUPPORT",
+    "rating": 8,
+    "ratingRaw": "8/100",
+    "tf": "daily"
+   },
+   "levelCount": 335,
+   "stormCount": 4,
+   "eventCount": 7
+  },
+  {
+   "ticker": "CVX",
+   "close": 200.57,
+   "nearestSupport": {
+    "price": 200.08,
+    "role": "RESISTANCE",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 200.58,
+    "role": "RESISTANCE",
+    "rating": 6,
+    "ratingRaw": "6/100",
+    "tf": "daily"
+   },
+   "levelCount": 324,
+   "stormCount": 3,
+   "eventCount": 5
+  },
+  {
+   "ticker": "DE",
+   "close": 622.73,
+   "nearestSupport": {
+    "price": 622.35,
+    "role": "SUPPORT",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 623.49,
+    "role": "SUPPORT",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "levelCount": 328,
+   "stormCount": 4,
+   "eventCount": 7
+  },
+  {
+   "ticker": "DELL",
+   "close": 354.25,
+   "nearestSupport": {
+    "price": 353.5,
+    "role": "RESISTANCE",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 354.5,
+    "role": "RESISTANCE",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "levelCount": 496,
+   "stormCount": 30,
+   "eventCount": 1
+  },
+  {
+   "ticker": "DHR",
+   "close": 233.17,
+   "nearestSupport": {
+    "price": 233.1,
+    "role": "SUPPORT",
+    "rating": 7,
+    "ratingRaw": "7/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 233.2,
+    "role": "RESISTANCE",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "levelCount": 316,
+   "stormCount": 2,
+   "eventCount": 10
+  },
+  {
+   "ticker": "DIS",
+   "close": 129.12,
+   "nearestSupport": {
+    "price": 128.72,
+    "role": "RESISTANCE",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "monthly"
+   },
+   "nearestResistance": {
+    "price": 129.38,
+    "role": "SUPPORT",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "daily"
+   },
+   "levelCount": 279,
+   "stormCount": 5,
+   "eventCount": 4
+  },
+  {
+   "ticker": "DUK",
+   "close": 125.48,
+   "nearestSupport": {
+    "price": 125.3,
+    "role": "RESISTANCE",
+    "rating": 8,
+    "ratingRaw": "8/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 125.5,
+    "role": "SUPPORT",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "levelCount": 207,
+   "stormCount": 1,
+   "eventCount": 3
+  },
+  {
+   "ticker": "EMR",
+   "close": 162.52,
+   "nearestSupport": {
+    "price": 162.38,
+    "role": "RESISTANCE",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 162.78,
+    "role": "RESISTANCE",
+    "rating": 7,
+    "ratingRaw": "7/100",
+    "tf": "daily"
+   },
+   "levelCount": 292,
+   "stormCount": 3,
+   "eventCount": 8
+  },
+  {
+   "ticker": "GD",
+   "close": 367.42,
+   "nearestSupport": {
+    "price": 367.01,
+    "role": "RESISTANCE",
+    "rating": 11,
+    "ratingRaw": "11/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 367.46,
+    "role": "SUPPORT",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "monthly"
+   },
+   "levelCount": 246,
+   "stormCount": 2,
+   "eventCount": 2
+  },
+  {
+   "ticker": "GE",
+   "close": 339.44,
+   "nearestSupport": {
+    "price": 338.66,
+    "role": "SUPPORT",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 339.75,
+    "role": "RESISTANCE",
+    "rating": 6,
+    "ratingRaw": "6/100",
+    "tf": "weekly"
+   },
+   "levelCount": 317,
+   "stormCount": 1,
+   "eventCount": 4
+  },
+  {
+   "ticker": "GEV",
+   "close": 817.66,
+   "nearestSupport": {
+    "price": 817.52,
+    "role": "SUPPORT",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 819.85,
+    "role": "SUPPORT",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "weekly"
+   },
+   "levelCount": 401,
+   "stormCount": 10,
+   "eventCount": 0
+  },
+  {
+   "ticker": "GILD",
+   "close": 156.56,
+   "nearestSupport": {
+    "price": 156.26,
+    "role": "RESISTANCE",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 156.9,
+    "role": "RESISTANCE",
+    "rating": 4,
+    "ratingRaw": "4/100",
+    "tf": "daily"
+   },
+   "levelCount": 327,
+   "stormCount": 4,
+   "eventCount": 2
+  },
+  {
+   "ticker": "GOOGL",
+   "close": 282.49,
+   "nearestSupport": {
+    "price": 282.29,
+    "role": "RESISTANCE",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 283.14,
+    "role": "RESISTANCE",
+    "rating": 6,
+    "ratingRaw": "6/100",
+    "tf": "daily"
+   },
+   "levelCount": 337,
+   "stormCount": 4,
+   "eventCount": 3
+  },
+  {
+   "ticker": "GS",
+   "close": 822.92,
+   "nearestSupport": {
+    "price": 822.77,
+    "role": "RESISTANCE",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 824.64,
+    "role": "SUPPORT",
+    "rating": 4,
+    "ratingRaw": "4/100",
+    "tf": "daily"
+   },
+   "levelCount": 316,
+   "stormCount": 3,
+   "eventCount": 2
+  },
+  {
+   "ticker": "HD",
+   "close": 332.2,
+   "nearestSupport": {
+    "price": 332.01,
+    "role": "RESISTANCE",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 332.25,
+    "role": "SUPPORT",
+    "rating": 7,
+    "ratingRaw": "7/100",
+    "tf": "daily"
+   },
+   "levelCount": 297,
+   "stormCount": 3,
+   "eventCount": 9
+  },
+  {
+   "ticker": "IBM",
+   "close": 276.58,
+   "nearestSupport": {
+    "price": 276.48,
+    "role": "RESISTANCE",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 277.6,
+    "role": "RESISTANCE",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "daily"
+   },
+   "levelCount": 335,
+   "stormCount": 4,
+   "eventCount": 5
+  },
+  {
+   "ticker": "INTC",
+   "close": 58.8,
+   "nearestSupport": {
+    "price": 58.39,
+    "role": "SUPPORT",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 58.82,
+    "role": "SUPPORT",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "levelCount": 485,
+   "stormCount": 27,
+   "eventCount": 1
+  },
+  {
+   "ticker": "INTU",
+   "close": 277.76,
+   "nearestSupport": {
+    "price": 277.39,
+    "role": "RESISTANCE",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 278,
+    "role": "RESISTANCE",
+    "rating": 4,
+    "ratingRaw": "4/100",
+    "tf": "daily"
+   },
+   "levelCount": 440,
+   "stormCount": 10,
+   "eventCount": 9
+  },
+  {
+   "ticker": "ISRG",
+   "close": 417.49,
+   "nearestSupport": {
+    "price": 416.51,
+    "role": "RESISTANCE",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "monthly"
+   },
+   "nearestResistance": {
+    "price": 417.74,
+    "role": "SUPPORT",
+    "rating": 8,
+    "ratingRaw": "8/100",
+    "tf": "daily"
+   },
+   "levelCount": 369,
+   "stormCount": 4,
+   "eventCount": 1
+  },
+  {
+   "ticker": "JNJ",
+   "close": 254.11,
+   "nearestSupport": {
+    "price": 254,
+    "role": "SUPPORT",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 254.56,
+    "role": "SUPPORT",
+    "rating": 6,
+    "ratingRaw": "6/100",
+    "tf": "daily"
+   },
+   "levelCount": 298,
+   "stormCount": 3,
+   "eventCount": 6
+  },
+  {
+   "ticker": "JPM",
+   "close": 304.23,
+   "nearestSupport": {
+    "price": 303.84,
+    "role": "SUPPORT",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 304.44,
+    "role": "SUPPORT",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "levelCount": 283,
+   "stormCount": 1,
+   "eventCount": 6
+  },
+  {
+   "ticker": "KO",
+   "close": 93.38,
+   "nearestSupport": {
+    "price": 93.11,
+    "role": "RESISTANCE",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 93.53,
+    "role": "RESISTANCE",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "daily"
+   },
+   "levelCount": 313,
+   "stormCount": 2,
+   "eventCount": 2
+  },
+  {
+   "ticker": "LIN",
+   "close": 494.15,
+   "nearestSupport": {
+    "price": 494.13,
+    "role": "RESISTANCE",
+    "rating": 4,
+    "ratingRaw": "4/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 494.37,
+    "role": "SUPPORT",
+    "rating": 9,
+    "ratingRaw": "9/100",
+    "tf": "daily"
+   },
+   "levelCount": 275,
+   "stormCount": 1,
+   "eventCount": 3
+  },
+  {
+   "ticker": "LLY",
+   "close": 1315,
+   "nearestSupport": {
+    "price": 1311.75,
+    "role": "RESISTANCE",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 1315.25,
+    "role": "SUPPORT",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "levelCount": 364,
+   "stormCount": 4,
+   "eventCount": 3
+  },
+  {
+   "ticker": "LMT",
+   "close": 601.16,
+   "nearestSupport": {
+    "price": 600.61,
+    "role": "SUPPORT",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 601.56,
+    "role": "RESISTANCE",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "daily"
+   },
+   "levelCount": 337,
+   "stormCount": 2,
+   "eventCount": 1
+  },
+  {
+   "ticker": "LOW",
+   "close": 218.2,
+   "nearestSupport": {
+    "price": 218.09,
+    "role": "SUPPORT",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 218.51,
+    "role": "RESISTANCE",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "daily"
+   },
+   "levelCount": 336,
+   "stormCount": 3,
+   "eventCount": 4
+  },
+  {
+   "ticker": "LRCX",
+   "close": 197.18,
+   "nearestSupport": {
+    "price": 197.15,
+    "role": "SUPPORT",
+    "rating": 4,
+    "ratingRaw": "4/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 197.71,
+    "role": "RESISTANCE",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "levelCount": 465,
+   "stormCount": 19,
+   "eventCount": 4
+  },
+  {
+   "ticker": "MA",
+   "close": 654.8,
+   "nearestSupport": {
+    "price": 654.39,
+    "role": "RESISTANCE",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 655,
+    "role": "SUPPORT",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "daily"
+   },
+   "levelCount": 300,
+   "stormCount": 2,
+   "eventCount": 2
+  },
+  {
+   "ticker": "MCD",
+   "close": 282.6,
+   "nearestSupport": {
+    "price": 282.4,
+    "role": "SUPPORT",
+    "rating": 6,
+    "ratingRaw": "6/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 282.71,
+    "role": "RESISTANCE",
+    "rating": 4,
+    "ratingRaw": "4/100",
+    "tf": "daily"
+   },
+   "levelCount": 296,
+   "stormCount": 7,
+   "eventCount": 5
+  },
+  {
+   "ticker": "MDLZ",
+   "close": 63.11,
+   "nearestSupport": {
+    "price": 63.09,
+    "role": "RESISTANCE",
+    "rating": 8,
+    "ratingRaw": "8/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 63.14,
+    "role": "SUPPORT",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "monthly"
+   },
+   "levelCount": 269,
+   "stormCount": 1,
+   "eventCount": 3
+  },
+  {
+   "ticker": "MDT",
+   "close": 93.21,
+   "nearestSupport": {
+    "price": 93.08,
+    "role": "RESISTANCE",
+    "rating": 11,
+    "ratingRaw": "11/100",
+    "tf": "monthly"
+   },
+   "nearestResistance": {
+    "price": 93.25,
+    "role": "SUPPORT",
+    "rating": 4,
+    "ratingRaw": "4/100",
+    "tf": "daily"
+   },
+   "levelCount": 305,
+   "stormCount": 2,
+   "eventCount": 2
+  },
+  {
+   "ticker": "META",
+   "close": 712.46,
+   "nearestSupport": {
+    "price": 711.68,
+    "role": "SUPPORT",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "weekly"
+   },
+   "nearestResistance": {
+    "price": 712.55,
+    "role": "SUPPORT",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "daily"
+   },
+   "levelCount": 302,
+   "stormCount": 3,
+   "eventCount": 10
+  },
+  {
+   "ticker": "MMM",
+   "close": 185.43,
+   "nearestSupport": {
+    "price": 185.35,
+    "role": "SUPPORT",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 186.22,
+    "role": "SUPPORT",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "weekly"
+   },
+   "levelCount": 296,
+   "stormCount": 1,
+   "eventCount": 5
+  },
+  {
+   "ticker": "MO",
+   "close": 76.39,
+   "nearestSupport": {
+    "price": 76.38,
+    "role": "RESISTANCE",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 76.51,
+    "role": "SUPPORT",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "levelCount": 300,
+   "stormCount": 2,
+   "eventCount": 0
+  },
+  {
+   "ticker": "MRK",
+   "close": 136.02,
+   "nearestSupport": {
+    "price": 135.99,
+    "role": "SUPPORT",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 136.22,
+    "role": "RESISTANCE",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "levelCount": 357,
+   "stormCount": 5,
+   "eventCount": 3
+  },
+  {
+   "ticker": "MS",
+   "close": 168.21,
+   "nearestSupport": {
+    "price": 168.14,
+    "role": "RESISTANCE",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 168.33,
+    "role": "RESISTANCE",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "levelCount": 324,
+   "stormCount": 5,
+   "eventCount": 7
+  },
+  {
+   "ticker": "MSFT",
+   "close": 452.15,
+   "nearestSupport": {
+    "price": 450.53,
+    "role": "SUPPORT",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 452.69,
+    "role": "RESISTANCE",
+    "rating": 4,
+    "ratingRaw": "4/100",
+    "tf": "daily"
+   },
+   "levelCount": 344,
+   "stormCount": 2,
+   "eventCount": 5
+  },
+  {
+   "ticker": "MU",
+   "close": 806.37,
+   "nearestSupport": {
+    "price": 806.34,
+    "role": "RESISTANCE",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 811.11,
+    "role": "RESISTANCE",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "levelCount": 484,
+   "stormCount": 22,
+   "eventCount": 1
+  },
+  {
+   "ticker": "NEE",
+   "close": 82.24,
+   "nearestSupport": {
+    "price": 82.22,
+    "role": "SUPPORT",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "weekly"
+   },
+   "nearestResistance": {
+    "price": 82.27,
+    "role": "RESISTANCE",
+    "rating": 4,
+    "ratingRaw": "4/100",
+    "tf": "daily"
+   },
+   "levelCount": 268,
+   "stormCount": 1,
+   "eventCount": 6
+  },
+  {
+   "ticker": "NFLX",
+   "close": 61.53,
+   "nearestSupport": {
+    "price": 61.51,
+    "role": "SUPPORT",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 61.64,
+    "role": "SUPPORT",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "daily"
+   },
+   "levelCount": 400,
+   "stormCount": 7,
+   "eventCount": 5
+  },
+  {
+   "ticker": "NVDA",
+   "close": 141.22,
+   "nearestSupport": {
+    "price": 141.18,
+    "role": "RESISTANCE",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 141.72,
+    "role": "RESISTANCE",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "weekly"
+   },
+   "levelCount": 358,
+   "stormCount": 7,
+   "eventCount": 4
+  },
+  {
+   "ticker": "ORCL",
+   "close": 120.46,
+   "nearestSupport": {
+    "price": 120.26,
+    "role": "RESISTANCE",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 120.9,
+    "role": "RESISTANCE",
+    "rating": 4,
+    "ratingRaw": "4/100",
+    "tf": "daily"
+   },
+   "levelCount": 427,
+   "stormCount": 11,
+   "eventCount": 4
+  },
+  {
+   "ticker": "PANW",
+   "close": 487.45,
+   "nearestSupport": {
+    "price": 481.24,
+    "role": "RESISTANCE",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "weekly"
+   },
+   "nearestResistance": {
+    "price": 503.5,
+    "role": "RESISTANCE",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "monthly"
+   },
+   "levelCount": 452,
+   "stormCount": 15,
+   "eventCount": 6
+  },
+  {
+   "ticker": "PEP",
+   "close": 139.37,
+   "nearestSupport": {
+    "price": 139.33,
+    "role": "SUPPORT",
+    "rating": 7,
+    "ratingRaw": "7/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 139.62,
+    "role": "RESISTANCE",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "daily"
+   },
+   "levelCount": 282,
+   "stormCount": 2,
+   "eventCount": 0
+  },
+  {
+   "ticker": "PFE",
+   "close": 25.79,
+   "nearestSupport": {
+    "price": 25.77,
+    "role": "RESISTANCE",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 25.81,
+    "role": "RESISTANCE",
+    "rating": 7,
+    "ratingRaw": "7/100",
+    "tf": "daily"
+   },
+   "levelCount": 263,
+   "stormCount": 1,
+   "eventCount": 14
+  },
+  {
+   "ticker": "PG",
+   "close": 174.28,
+   "nearestSupport": {
+    "price": 174.04,
+    "role": "RESISTANCE",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 174.56,
+    "role": "RESISTANCE",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "daily"
+   },
+   "levelCount": 238,
+   "stormCount": 1,
+   "eventCount": 6
+  },
+  {
+   "ticker": "PLTR",
+   "close": 204.26,
+   "nearestSupport": {
+    "price": 204.18,
+    "role": "RESISTANCE",
+    "rating": 7,
+    "ratingRaw": "7/100",
+    "tf": "monthly"
+   },
+   "nearestResistance": {
+    "price": 204.44,
+    "role": "RESISTANCE",
+    "rating": 4,
+    "ratingRaw": "4/100",
+    "tf": "daily"
+   },
+   "levelCount": 399,
+   "stormCount": 5,
+   "eventCount": 11
+  },
+  {
+   "ticker": "PM",
+   "close": 180.94,
+   "nearestSupport": {
+    "price": 180.66,
+    "role": "SUPPORT",
+    "rating": 9,
+    "ratingRaw": "9/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 181,
+    "role": "RESISTANCE",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "monthly"
+   },
+   "levelCount": 300,
+   "stormCount": 3,
+   "eventCount": 5
+  },
+  {
+   "ticker": "QCOM",
+   "close": 168.85,
+   "nearestSupport": {
+    "price": 168.84,
+    "role": "SUPPORT",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "weekly"
+   },
+   "nearestResistance": {
+    "price": 168.87,
+    "role": "RESISTANCE",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "weekly"
+   },
+   "levelCount": 383,
+   "stormCount": 7,
+   "eventCount": 8
+  },
+  {
+   "ticker": "QQQ",
+   "close": 677.9,
+   "nearestSupport": {
+    "price": 677.51,
+    "role": "SUPPORT",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 678,
+    "role": "RESISTANCE",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "levelCount": 276,
+   "stormCount": 1,
+   "eventCount": 3
+  },
+  {
+   "ticker": "RTX",
+   "close": 201.7,
+   "nearestSupport": {
+    "price": 201.64,
+    "role": "RESISTANCE",
+    "rating": 7,
+    "ratingRaw": "7/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 201.75,
+    "role": "RESISTANCE",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "weekly"
+   },
+   "levelCount": 277,
+   "stormCount": 2,
+   "eventCount": 6
+  },
+  {
+   "ticker": "SBUX",
+   "close": 104.88,
+   "nearestSupport": {
+    "price": 104.76,
+    "role": "RESISTANCE",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "weekly"
+   },
+   "nearestResistance": {
+    "price": 104.92,
+    "role": "RESISTANCE",
+    "rating": 9,
+    "ratingRaw": "9/100",
+    "tf": "daily"
+   },
+   "levelCount": 278,
+   "stormCount": 2,
+   "eventCount": 3
+  },
+  {
+   "ticker": "SCHW",
+   "close": 92.78,
+   "nearestSupport": {
+    "price": 92.75,
+    "role": "SUPPORT",
+    "rating": 11,
+    "ratingRaw": "11/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 92.86,
+    "role": "RESISTANCE",
+    "rating": 10,
+    "ratingRaw": "10/100",
+    "tf": "daily"
+   },
+   "levelCount": 281,
+   "stormCount": 2,
+   "eventCount": 2
+  },
+  {
+   "ticker": "SNDK",
+   "close": 92.32,
+   "nearestSupport": {
+    "price": 92.25,
+    "role": "RESISTANCE",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 92.41,
+    "role": "RESISTANCE",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "levelCount": 531,
+   "stormCount": 28,
+   "eventCount": 2
+  },
+  {
+   "ticker": "SO",
+   "close": 91.78,
+   "nearestSupport": {
+    "price": 91.73,
+    "role": "SUPPORT",
+    "rating": 6,
+    "ratingRaw": "6/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 91.85,
+    "role": "SUPPORT",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "weekly"
+   },
+   "levelCount": 220,
+   "stormCount": 1,
+   "eventCount": 2
+  },
+  {
+   "ticker": "SPCX",
+   "close": 154,
+   "nearestSupport": {
+    "price": 153.78,
+    "role": "RESISTANCE",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 154.25,
+    "role": "RESISTANCE",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "daily"
+   },
+   "levelCount": 214,
+   "stormCount": 8,
+   "eventCount": 5
+  },
+  {
+   "ticker": "SPY",
+   "close": 727.39,
+   "nearestSupport": {
+    "price": 727.0,
+    "role": "SUPPORT",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 728.45,
+    "role": "RESISTANCE",
+    "rating": 4,
+    "ratingRaw": "4/100",
+    "tf": "daily"
+   },
+   "levelCount": 226,
+   "stormCount": 3,
+   "eventCount": 2
+  },
+  {
+   "ticker": "T",
+   "close": 23.62,
+   "nearestSupport": {
+    "price": 23.6,
+    "role": "RESISTANCE",
+    "rating": 8,
+    "ratingRaw": "8/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 23.64,
+    "role": "RESISTANCE",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "monthly"
+   },
+   "levelCount": 320,
+   "stormCount": 2,
+   "eventCount": 9
+  },
+  {
+   "ticker": "TMO",
+   "close": 712.39,
+   "nearestSupport": {
+    "price": 711.85,
+    "role": "RESISTANCE",
+    "rating": 10,
+    "ratingRaw": "10/100",
+    "tf": "weekly"
+   },
+   "nearestResistance": {
+    "price": 713.33,
+    "role": "RESISTANCE",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "levelCount": 349,
+   "stormCount": 3,
+   "eventCount": 7
+  },
+  {
+   "ticker": "TMUS",
+   "close": 164.96,
+   "nearestSupport": {
+    "price": 164.65,
+    "role": "SUPPORT",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 165.07,
+    "role": "RESISTANCE",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "weekly"
+   },
+   "levelCount": 352,
+   "stormCount": 4,
+   "eventCount": 1
+  },
+  {
+   "ticker": "TSLA",
+   "close": 393.33,
+   "nearestSupport": {
+    "price": 393.01,
+    "role": "RESISTANCE",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 393.95,
+    "role": "RESISTANCE",
+    "rating": 7,
+    "ratingRaw": "7/100",
+    "tf": "daily"
+   },
+   "levelCount": 344,
+   "stormCount": 3,
+   "eventCount": 7
+  },
+  {
+   "ticker": "TSM",
+   "close": 355.06,
+   "nearestSupport": {
+    "price": 354.55,
+    "role": "SUPPORT",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 355.98,
+    "role": "RESISTANCE",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "levelCount": 369,
+   "stormCount": 8,
+   "eventCount": 2
+  },
+  {
+   "ticker": "TXN",
+   "close": 299.9,
+   "nearestSupport": {
+    "price": 299.42,
+    "role": "RESISTANCE",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 300.07,
+    "role": "SUPPORT",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "levelCount": 364,
+   "stormCount": 7,
+   "eventCount": 9
+  },
+  {
+   "ticker": "UBER",
+   "close": 59.83,
+   "nearestSupport": {
+    "price": 59.81,
+    "role": "RESISTANCE",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 60.19,
+    "role": "SUPPORT",
+    "rating": 1,
+    "ratingRaw": "1/100",
+    "tf": "daily"
+   },
+   "levelCount": 318,
+   "stormCount": 4,
+   "eventCount": 7
+  },
+  {
+   "ticker": "UNH",
+   "close": 347.28,
+   "nearestSupport": {
+    "price": 347.27,
+    "role": "SUPPORT",
+    "rating": 4,
+    "ratingRaw": "4/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 347.45,
+    "role": "RESISTANCE",
+    "rating": 5,
+    "ratingRaw": "5/100",
+    "tf": "daily"
+   },
+   "levelCount": 357,
+   "stormCount": 3,
+   "eventCount": 3
+  },
+  {
+   "ticker": "UNP",
+   "close": 281.92,
+   "nearestSupport": {
+    "price": 281.34,
+    "role": "RESISTANCE",
+    "rating": 4,
+    "ratingRaw": "4/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 282.8,
+    "role": "RESISTANCE",
+    "rating": 4,
+    "ratingRaw": "4/100",
+    "tf": "daily"
+   },
+   "levelCount": 301,
+   "stormCount": 3,
+   "eventCount": 6
+  },
+  {
+   "ticker": "V",
+   "close": 428.21,
+   "nearestSupport": {
+    "price": 427.45,
+    "role": "RESISTANCE",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 428.53,
+    "role": "SUPPORT",
+    "rating": 4,
+    "ratingRaw": "4/100",
+    "tf": "daily"
+   },
+   "levelCount": 316,
+   "stormCount": 4,
+   "eventCount": 6
+  },
+  {
+   "ticker": "VZ",
+   "close": 50.11,
+   "nearestSupport": {
+    "price": 50.02,
+    "role": "SUPPORT",
+    "rating": 6,
+    "ratingRaw": "6/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 50.15,
+    "role": "SUPPORT",
+    "rating": 7,
+    "ratingRaw": "7/100",
+    "tf": "daily"
+   },
+   "levelCount": 270,
+   "stormCount": 1,
+   "eventCount": 10
+  },
+  {
+   "ticker": "WFC",
+   "close": 78.4,
+   "nearestSupport": {
+    "price": 78.22,
+    "role": "RESISTANCE",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 78.41,
+    "role": "SUPPORT",
+    "rating": 3,
+    "ratingRaw": "3/100",
+    "tf": "daily"
+   },
+   "levelCount": 265,
+   "stormCount": 2,
+   "eventCount": 3
+  },
+  {
+   "ticker": "WMT",
+   "close": 121.78,
+   "nearestSupport": {
+    "price": 121.62,
+    "role": "RESISTANCE",
+    "rating": 7,
+    "ratingRaw": "7/100",
+    "tf": "monthly"
+   },
+   "nearestResistance": {
+    "price": 121.82,
+    "role": "SUPPORT",
+    "rating": 4,
+    "ratingRaw": "4/100",
+    "tf": "daily"
+   },
+   "levelCount": 296,
+   "stormCount": 2,
+   "eventCount": 5
+  },
+  {
+   "ticker": "XOM",
+   "close": 154.31,
+   "nearestSupport": {
+    "price": 153.89,
+    "role": "RESISTANCE",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "daily"
+   },
+   "nearestResistance": {
+    "price": 154.45,
+    "role": "SUPPORT",
+    "rating": 2,
+    "ratingRaw": "2/100",
+    "tf": "weekly"
+   },
+   "levelCount": 326,
+   "stormCount": 8,
+   "eventCount": 4
+  }
+ ]
+}
