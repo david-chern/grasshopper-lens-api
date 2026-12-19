@@ -41,6 +41,8 @@
   th { color: var(--muted); font-weight: 600; }
   .tw { overflow-x: auto; max-width: 100%; }
   .tw table { margin: 0.4rem 0; white-space: nowrap; }
+  .tw table.eps { white-space: normal; }
+  .tw table.eps td:first-child { white-space: nowrap; }
   code { background: var(--chip); padding: 0.1rem 0.35rem; border-radius: 4px;
          font-size: 0.92em; }
   .prewrap { position: relative; }
@@ -92,7 +94,7 @@
 <body>
 <header class="strip">
   <span class="prod">Grasshopper Lens API</span>
-  <span class="stamp">API <strong>v0.0.6</strong></span>
+  <span class="stamp">API <strong>v0.0.7</strong></span>
   <span class="stamp">Lens <strong>v2.2.4</strong></span>
   <span class="stamp">Data through <strong>December 18, 2026</strong></span>
 </header>
@@ -103,20 +105,23 @@ Grasshopper Lens dataset. No account, no API key, nothing to install:
 every answer is a plain web address you can open in a browser.</p>
 
 <div class="new">
-<strong>New in API v0.0.6 — fresher data, storms, and a page
-that does the work for you.</strong>
+<strong>New in API v0.0.7 — a contract fix: every answer
+is JSON again.</strong>
 <ul>
-  <li><strong>Data catch-up:</strong> the API now serves Lens v2.2.4
-      (dataset <code>data_v160</code>) — every level, band and flag from the
-      December 18, 2026 close, with <strong>483 “MA meets
-      level” alert events across 95 tickers</strong> from that close.</li>
-  <li><strong>Storms:</strong> Lens v2.2.4’s storm structures —
-      <strong>527 storms across 100 tickers</strong> —
-      are now served in every ticker’s answer and all at once at
-      <a href="api/v1/storms.json"><code>api/v1/storms.json</code></a>.</li>
-  <li><strong>This page:</strong> search the ticker catalogue below, run any
-      endpoint in the try-it panel, and read any ticker as plain tables and
-      sentences — no raw JSON unless you ask for it.</li>
+  <li><strong>The fix:</strong> the Python service used to answer any
+      non-<code>GET</code> request (<code>POST</code>, <code>PUT</code>,
+      <code>DELETE</code>, <code>PATCH</code>) with a bare HTTP 501 and
+      an HTML error page — the one crack in this API’s always-JSON
+      contract. It now answers <strong>405</strong> with the same JSON
+      error shape as every other answer: the API is read-only, and now
+      it says so in JSON.</li>
+  <li><strong>Nothing else changed:</strong> same data — Lens
+      v2.2.4 (dataset <code>data_v160</code>) through the
+      December 18, 2026 close, with <strong>483 “MA
+      meets level” alert events across 95 tickers</strong>
+      and <strong>527 storms across 100
+      tickers</strong>. Storms and the searchable catalogue arrived in
+      v0.0.6 and are untouched.</li>
 </ul>
 </div>
 
@@ -175,7 +180,7 @@ own code would fetch.</p>
 <pre id="tryRaw" class="hidden"><code></code></pre>
 
 <h2>Endpoints</h2>
-<div class="tw"><table>
+<div class="tw"><table class="eps">
   <tr><th>Address</th><th>What you get</th></tr>
   <tr><td><a href="index.json"><code>index.json</code></a></td>
       <td>Status + meta in one file (the service’s <code>/healthz</code> and <code>/api/v1/meta</code> combined).</td></tr>
@@ -282,8 +287,11 @@ Category 5 at 1000 and above.</p>
       The Python service form of the API also accepts
       <code>?tf=daily|weekly|monthly</code> on the levels address.</li>
   <li><strong>Read-only:</strong> the API only answers questions
-      (<code>GET</code>); it never changes data.</li>
-  <li><strong>Versions:</strong> the API version (v0.0.6) and the
+      (<code>GET</code>); it never changes data. Ask it to change
+      something (<code>POST</code>, <code>PUT</code>, <code>DELETE</code>,
+      <code>PATCH</code>) and the service answers 405 with a JSON
+      error — every answer this API gives is JSON, errors included.</li>
+  <li><strong>Versions:</strong> the API version (v0.0.7) and the
       Lens release (v2.2.4) are separate lines — the API can gain
       a surface (like storms) without the underlying Lens data changing,
       and the data can refresh without the API changing.</li>
@@ -324,7 +332,7 @@ function addCopyButtons() {
 /* ---------- event sentences ---------- */
 function eventSentence(sym, e) {
   const who = sym ? sym + "’s " : "The ";
-  const ma = "the " + e.ma + " moving average (at " + e.maValue + ")";
+  const ma = e.ma + " moving average (at " + e.maValue + ")";
   if (e.kind === "level")
     return who + ma + " newly met the " + e.tf + " " +
       e.role.toLowerCase() + " level at " + e.price +
@@ -363,6 +371,7 @@ async function loadCatalogue() {
       'the raw file is <a href="api/v1/catalogue.json">api/v1/catalogue.json</a>.</p>';
   }
 }
+function plural(n, one, many) { return n + " " + (n === 1 ? one : many); }
 function srLine(label, lv) {
   if (!lv) return label + " —";
   return label + " " + lv.price + ' <span class="muted">(' +
@@ -376,8 +385,9 @@ function renderCatalogue(q) {
     '<span class="close">close ' + e.close + "</span>" +
     '<div class="sr">' + srLine("R", e.nearestResistance) + "<br>" +
     srLine("S", e.nearestSupport) + "</div>" +
-    '<div class="counts">' + e.levelCount + " levels · " +
-    e.stormCount + " storms · " + e.eventCount + " events</div>" +
+    '<div class="counts">' + plural(e.levelCount, "level", "levels") +
+    " · " + plural(e.stormCount, "storm", "storms") + " · " +
+    plural(e.eventCount, "event", "events") + "</div>" +
     '<div class="links"><a href="#" data-view="' + e.ticker + '">View</a>' +
     '<a href="api/v1/levels/' + e.ticker + '.json">JSON</a></div></div>'
   ).join("") || '<p class="muted">No ticker matches that search.</p>';
@@ -456,7 +466,8 @@ function renderStorms(d, sym) {
     "</p>";
   const want = (sym || "").toUpperCase();
   if (want && d.storms[want]) {
-    html += "<h3>" + want + " — " + d.storms[want].length + " storms</h3>" +
+    html += "<h3>" + want + " — " +
+      plural(d.storms[want].length, "storm", "storms") + "</h3>" +
       d.storms[want].map(stormHtml).join("");
   } else {
     const top = Object.entries(d.storms)
@@ -473,9 +484,13 @@ function renderLevels(d) {
   const close = cat ? cat.close : null;
   const flags = (d.maFlags && d.maFlags.flags) || [];
   const lvlFlags = {}, bandFlags = {}, edgeFlags = [];
+  const pushFlag = (map, key, ma) => {
+    const list = map[key] = map[key] || [];
+    if (!list.includes(ma)) list.push(ma);
+  };
   flags.forEach((f) => {
-    if (f.kind === "level") (lvlFlags[f.price] = lvlFlags[f.price] || []).push(f.ma);
-    else if (f.kind === "band") (bandFlags[f.band] = bandFlags[f.band] || []).push(f.ma);
+    if (f.kind === "level") pushFlag(lvlFlags, f.price, f.ma);
+    else if (f.kind === "band") pushFlag(bandFlags, f.band, f.ma);
     else if (f.kind === "storm edge") edgeFlags.push(f);
   });
   let html = "<h3>" + sym + " — Lens v" + d.lensRelease +
@@ -483,7 +498,8 @@ function renderLevels(d) {
   if (close !== null)
     html += "<p>Latest close: <strong>" + close + "</strong> · " +
       d.count + " levels · " + d.bands.length + " bands · " +
-      d.stormCount + " storms · " + d.eventCount + " new alert events</p>";
+      plural(d.stormCount, "storm", "storms") + " · " +
+      plural(d.eventCount, "new alert event", "new alert events") + "</p>";
   const sorted = d.levels.slice().sort((a, b) =>
     Math.abs(a.price - (close || 0)) - Math.abs(b.price - (close || 0)));
   const shownLv = sorted.slice(0, 40);

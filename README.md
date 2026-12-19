@@ -5,9 +5,20 @@ The API computes nothing: the Lens engine already computed every
 level, band and MA flag and saved one JSON file per ticker in
 `data/`; the API serves those files.
 
-- **API version:** 0.0.6 (its own version line)
+- **API version:** 0.0.7 (its own version line)
 - **Serves:** Lens v2.2.4, dataset `data_v160`
 - **Data through:** 2026-12-18 (the Dec 18, 2026 close)
+- **New in 0.0.7 — the contract fix (fixes/testing only):** the
+  Python service answered any non-`GET` request with
+  `BaseHTTPRequestHandler`'s bare HTML **501**, breaking the
+  always-JSON contract. Every method now routes through
+  `handle()`, so `POST`/`PUT`/`DELETE`/`PATCH` (and `HEAD`/
+  `OPTIONS`) answer **405** with the JSON error body
+  `{"error": "read-only API: GET only"}` — the body `handle()` always
+  had, previously unreachable over HTTP. GET behaviour, data and
+  counts are unchanged; verified by `smoke_test.py` (25/25,
+  including service-vs-static byte parity on all 105 endpoint
+  files). See `V007_BUILD.md`.
 - **Ratings:** the v2.1.9 scale — `rating` is an integer and
   `ratingRaw` reads `"x/100"` (SCALE_MAX = 100 since Lens v2.1.8).
 - **New in 0.0.6 — the experience release:** three parts.
@@ -54,7 +65,7 @@ python3 -m service.app        # from this folder; PORT env var overrides the por
 
 | Path | Answer |
 |---|---|
-| `GET /healthz` | `{"status": "ok", "version": "0.0.6"}` |
+| `GET /healthz` | `{"status": "ok", "version": "0.0.7"}` |
 | `GET /api/v1/meta` | product, apiVersion, lensRelease, dataThrough, plus an `events` summary (type, date, count, tickers) and a `storms` summary (label, date, count, tickers) |
 | `GET /api/v1/tickers` | `{"tickers": [...]}` — 100 symbols |
 | `GET /api/v1/catalogue` | `{lensRelease, dataThrough, count, catalogue}` — per-ticker summary: close, nearest support/resistance, level/storm/event counts (new in 0.0.6) |
@@ -88,11 +99,26 @@ counts, ratings, bands, maFlags, events, storms — is identical
 between the forms (verified at the v0.0.6 staging build: 100 ticker
 files, 32,653 levels total, 483 events across 95 tickers, 527
 storms across 100 tickers, service bytes equal to static bytes on
-every endpoint including all 100 per-ticker files).
+every endpoint including all 100 per-ticker files; re-verified at
+the v0.0.7 build by `smoke_test.py` — parity 105/105 endpoint
+files, plus the combined `index.json`).
 
 ## Publish state (Dec 19, 2026)
 
-**Staged, NOT published: API v0.0.6** (built Dec 19, 2026) —
+**Live: API v0.0.7** (published Dec 19, 2026, on David's tap) —
+the fixes/testing release: non-`GET` methods now answer a JSON
+405 instead of the bare HTML 501 (see "New in 0.0.7" above and
+`V007_BUILD.md`). Data, counts and GET behaviour are identical to
+v0.0.6; the static export was regenerated from the bumped service
+and `smoke_test.py` passes 25/25 (JSON 405s on POST/PUT/DELETE/
+PATCH/HEAD/OPTIONS, GET routes unchanged, byte parity 105/105).
+The release also carries the page-polish fixes found by the
+real-browser pass over the v0.0.6 page: grammatical event
+sentences in the try-it panel, singular/plural catalogue counts,
+de-duplicated MA flags in the levels table, and an endpoints
+table that wraps at phone width.
+
+**Live: API v0.0.6** (published Dec 19, 2026, on David's tap) —
 the experience release: data catch-up to Lens v2.2.4 / `data_v160`
 (through the Dec 18, 2026 close), the storms surface (527 storms
 across 100 tickers, served verbatim from the v2.2.4 enriched
@@ -111,10 +137,11 @@ export bytes on meta, tickers, catalogue, events, storms and all
 100 per-ticker files; `?tf=` filter and unknown-ticker 404 intact;
 the landing page's own scripts were exercised headlessly against
 the staged export (catalogue search, every try-it endpoint, the
-SPY and BRK.B ticker views — 14/14 checks pass). The export is
-staged in both publish clones (`lens-api-publish/gla` and
-`lens-api-publish/ghp`), uncommitted. Publish awaits David's tap;
-the live site still serves v0.0.5.
+SPY and BRK.B ticker views — 14/14 checks pass). Published as
+commit `cc91ddf` on `main` of `david-chern/grasshopper-lens-api`
+and commit `f9365d1` on the `gh-pages` branch of
+`david-chern/otb-trade-desk`, and cold-verified live (meta reports
+0.0.6 / 2.2.4 / 2026-12-18, 483 events, 527 storms).
 
 **Live: API v0.0.5** (published Dec 18, 2026, on David's tap) —
 the "MA meets level" events surface (Lens v2.2.1, 524 events
