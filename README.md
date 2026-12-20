@@ -5,9 +5,28 @@ The API computes nothing: the Lens engine already computed every
 level, band and MA flag and saved one JSON file per ticker in
 `data/`; the API serves those files.
 
-- **API version:** 0.0.8 (its own version line)
+- **API version:** 0.0.9 (its own version line)
 - **Serves:** Lens v2.2.4, dataset `data_v160`
 - **Data through:** 2026-12-18 (the Dec 18, 2026 close)
+- **New in 0.0.9 — Strange's fix pass (fixes/testing only):**
+  every finding from the v0.0.7 developer pass is answered —
+  the storm sentences now name the TOTAL mass the category
+  actually grades; the try-it panel clears its raw JSON on a
+  new run and on error; the always-JSON promise is scoped to
+  the Python service (static addresses are exact and
+  case-sensitive, and an unmatched one returns the host's HTML
+  404); the catalogue's nearest picks are labelled above/below
+  with each level's own role shown; the glossary defines
+  Forming storms, mass, and the per-level history fields; an
+  unknown storms symbol answers explicitly and an emptied
+  symbol field no longer defaults to SPY; prices render at two
+  decimals on the page (raw JSON numbers unchanged); and
+  `build_catalogue.py` now asserts the catalogue stormCounts
+  sum equals the storm-file total at build time (the reported
+  528 could not be reproduced — every v0.0.8 source sums to
+  527 — so the off-by-one class is guarded, not papered over).
+  Data, counts and endpoint bytes are unchanged; verified by
+  `smoke_test.py`, 49/49. See `V009_BUILD.md`.
 - **New in 0.0.8 — older Lens releases, exactly as published
   (feature):** every retained Lens dataset — `data_v152` through
   `data_v160` — is now served under its OWN Lens release and
@@ -94,7 +113,7 @@ python3 -m service.app        # from this folder; PORT env var overrides the por
 
 | Path | Answer |
 |---|---|
-| `GET /healthz` | `{"status": "ok", "version": "0.0.8"}` |
+| `GET /healthz` | `{"status": "ok", "version": "0.0.9"}` |
 | `GET /api/v1/meta` | product, apiVersion, lensRelease, dataThrough, plus an `events` summary (type, date, count, tickers) and a `storms` summary (label, date, count, tickers) |
 | `GET /api/v1/tickers` | `{"tickers": [...]}` — 100 symbols |
 | `GET /api/v1/catalogue` | `{lensRelease, dataThrough, count, catalogue}` — per-ticker summary: close, nearest support/resistance, level/storm/event counts (new in 0.0.6) |
@@ -146,8 +165,10 @@ byte-identical to the v0.0.7 export by tree hash).
 
 ## Publish state (Dec 19, 2026)
 
-**Built, NOT published: API v0.0.8** (built Dec 19, 2026; publish
-awaits David's tap) — the older-Lens feature release: the
+**Published: API v0.0.9** (Dec 19, 2026, on David's release
+call) — Strange's fix pass; see the "New in 0.0.9" entry above
+and `V009_BUILD.md`. Prior: **API v0.0.8** (published Dec 19,
+2026) — the older-Lens feature release: the
 `?dataset=` selector and `/api/v1/versions` index on the service,
 the `history/<dataset>/` tree on the static export, every
 retained dataset (data_v152–data_v160) served under its own Lens

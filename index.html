@@ -94,7 +94,7 @@
 <body>
 <header class="strip">
   <span class="prod">Grasshopper Lens API</span>
-  <span class="stamp">API <strong>v0.0.8</strong></span>
+  <span class="stamp">API <strong>v0.0.9</strong></span>
   <span class="stamp">Lens <strong>v2.2.4</strong></span>
   <span class="stamp">Data through <strong>December 18, 2026</strong></span>
 </header>
@@ -105,7 +105,7 @@ Grasshopper Lens dataset. No account, no API key, nothing to install:
 every answer is a plain web address you can open in a browser.</p>
 
 <div class="new">
-<strong>New in API v0.0.8 — older Lens releases, exactly
+<strong>New in API v0.0.9 — older Lens releases, exactly
 as they were published.</strong>
 <ul>
   <li><strong>The history surface:</strong> every retained Lens
@@ -156,7 +156,11 @@ program can read) comes back. If you can open a link, you can use this API.</p>
 
 <h2 id="catalogue">Ticker catalogue — search all 100</h2>
 <p>Type part of a symbol to filter. Each card shows the latest close,
-the nearest support and resistance levels, and how many storms and
+the nearest level above and below the close — picked by price alone,
+with each level’s own role in parentheses (a level above the close
+can still be a support-role level: it flipped when price broke
+through it, so filtering the raw levels by role will not reproduce
+these two picks) — and how many storms and
 alert events that ticker has. <em>View</em> opens the readable ticker
 page in the try-it panel below; <em>JSON</em> is the raw answer.</p>
 <input type="search" id="catSearch" placeholder="Search tickers — try SPY, AAPL, NVDA…" aria-label="Search tickers">
@@ -299,7 +303,7 @@ trading range:</p>
   "levels": 205,
   "cat": 5
 }</code></pre></div>
-<p>Read it as: a volatility storm spanning 639.85–781.62, built from 35 chained bands covering 205 levels, with mass 543 (support 498, resistance 543) — Category 5. A storm’s <code>cat</code> (category) grades
+<p>Read it as: a volatility storm spanning 639.85–781.62, built from 35 chained bands covering 205 levels, with mass 1041 (support 498, resistance 543) — Category 5. A storm’s <code>cat</code> (category) grades
 its mass on a five-step scale: Category 1 under 100, Category 2 from
 100–249, Category 3 from 250–499, Category 4 from 500–999, and
 Category 5 at 1000 and above.</p>
@@ -334,11 +338,34 @@ Category 5 at 1000 and above.</p>
       a <em>support storm</em>; of resistance bands, a <em>resistance
       storm</em>; and when a support structure and a resistance structure
       overlap, the result is a <em>volatility storm</em> — a wide contested
-      zone. A storm’s strength is its <em>mass</em>: the member bands’
-      strength points, counted per side (<code>massS</code> /
-      <code>massR</code>), graded into categories 1–5. Storms are a
+      zone. A storm’s strength is its <em>mass</em>: each band carries a
+      strength index — the sum of its member levels’ rating points (the
+      numbers in <code>ratingRaw</code>, so a band of levels rated 5, 2
+      and 2 has strength 9) — and the storm’s mass is the sum of its
+      bands’ strength points, counted per side (<code>massS</code> /
+      <code>massR</code>). The category grades the <em>total</em> mass
+      (both sides together): Category 1 under 100, 2 from 100–249, 3
+      from 250–499, 4 from 500–999, 5 at 1000 and above. Storms are a
       research layer: they describe where the crowded zones are, and
       never change a level’s rating.</dd>
+  <dt>Forming storm</dt>
+  <dd>A chained system that mixes support and resistance bands but whose
+      two sides do <em>not</em> overlap anywhere inside it — so it is
+      not (yet) a volatility storm. Forming storms are uncategorised
+      (no category, whatever their mass) and Lens shows them as a
+      watch item: the structure exists, the collision hasn’t happened.</dd>
+  <dt>Level fields (<code>born</code>, <code>brk</code>, <code>prints</code>, <code>first</code>, <code>last</code>)</dt>
+  <dd>The level’s own history, carried on each level object:
+      <code>born</code> — when the level first printed (a date, or a
+      month where only month precision survives); <code>brk</code> —
+      the date price broke through it, empty (<code>""</code>) if it
+      has never broken; <code>prints</code> — how many distinct
+      sessions printed at the level, with <code>first</code> and
+      <code>last</code> the first and most recent of those sessions
+      (present only on levels with recorded prints). Prices in the
+      raw JSON are plain numbers, so <code>226.2</code> and
+      <code>226.20</code> are the same price — this page renders
+      prices at two decimals throughout.</dd>
   <dt>Timeframe (<code>tf</code>)</dt>
   <dd>Which chart a level was computed from: <code>daily</code>,
       <code>weekly</code> or <code>monthly</code>. Longer timeframes
@@ -356,11 +383,19 @@ Category 5 at 1000 and above.</p>
       The Python service form of the API also accepts
       <code>?tf=daily|weekly|monthly</code> on the levels address.</li>
   <li><strong>Read-only:</strong> the API only answers questions
-      (<code>GET</code>); it never changes data. Ask it to change
-      something (<code>POST</code>, <code>PUT</code>, <code>DELETE</code>,
-      <code>PATCH</code>) and the service answers 405 with a JSON
-      error — every answer this API gives is JSON, errors included.</li>
-  <li><strong>Versions:</strong> the API version (v0.0.8) and the
+      (<code>GET</code>); it never changes data. Ask the Python
+      service form to change something (<code>POST</code>,
+      <code>PUT</code>, <code>DELETE</code>, <code>PATCH</code>) and
+      it answers 405 with a JSON error — on the service, every
+      answer is JSON, errors included. This static site is plain
+      files, so its addresses are exact and case-sensitive:
+      ticker symbols are uppercase (<code>SPY.json</code>, never
+      <code>spy.json</code>), and an address that matches no file
+      returns the host’s HTML 404 page, not JSON. The JSON-error
+      promise belongs to the service form; the static form’s
+      promise is that every file it does carry is the service’s
+      own answer, byte for byte.</li>
+  <li><strong>Versions:</strong> the API version (v0.0.9) and the
       Lens release (v2.2.4) are separate lines — the API can gain
       a surface (like storms) without the underlying Lens data changing,
       and the data can refresh without the API changing.</li>
@@ -372,6 +407,10 @@ Category 5 at 1000 and above.</p>
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
 const fmt = (n) => (typeof n === "number" ? n.toLocaleString("en-US") : n);
+// v0.0.9 (LOW 3): prices always render at two decimals — the raw
+// JSON numbers carry no scale (226.2 is 226.20), and printing them
+// raw made neighbouring prices look inconsistent.
+const px = (n) => (typeof n === "number" ? n.toFixed(2) : n);
 let catalogue = null;      // catalogue.json payload
 let catBySym = {};         // symbol -> catalogue entry
 let lastRaw = null;        // last try-it payload (for the raw view)
@@ -401,10 +440,10 @@ function addCopyButtons() {
 /* ---------- event sentences ---------- */
 function eventSentence(sym, e) {
   const who = sym ? sym + "’s " : "The ";
-  const ma = e.ma + " moving average (at " + e.maValue + ")";
+  const ma = e.ma + " moving average (at " + px(e.maValue) + ")";
   if (e.kind === "level")
     return who + ma + " newly met the " + e.tf + " " +
-      e.role.toLowerCase() + " level at " + e.price +
+      e.role.toLowerCase() + " level at " + px(e.price) +
       " (rating " + e.rating + "/100).";
   if (e.kind === "band")
     return who + ma + " newly entered the " + e.role.toLowerCase() +
@@ -412,17 +451,17 @@ function eventSentence(sym, e) {
   if (e.kind === "storm edge")
     return who + ma + " newly met the " + e.edge + " edge of the " +
       (e.storm || "storm") + " range " + e.stormRange +
-      ", at " + e.price + ".";
+      ", at " + px(e.price) + ".";
   return who + ma + " newly met a " + e.kind + ".";
 }
 
 /* ---------- storms ---------- */
 function stormHtml(s) {
-  const mass = s.kind === "Support storm" ? s.massS
-    : s.kind === "Resistance storm" ? s.massR
-    : Math.max(s.massS, s.massR);
+  // v0.0.9 fix (MEDIUM 1): the category grades TOTAL mass
+  // (support + resistance) — show that number as "mass".
+  const mass = s.massS + s.massR;
   return '<div class="storm"><strong>' + esc(s.kind) + "</strong> — " +
-    s.lower + "–" + s.upper + " · Category " + s.cat +
+    px(s.lower) + "–" + px(s.upper) + " · Category " + s.cat +
     " (mass " + fmt(mass) + ": support " + fmt(s.massS) +
     ", resistance " + fmt(s.massR) + ") · " + s.bands +
     " bands, " + s.levels + " levels</div>";
@@ -443,17 +482,21 @@ async function loadCatalogue() {
 function plural(n, one, many) { return n + " " + (n === 1 ? one : many); }
 function srLine(label, lv) {
   if (!lv) return label + " —";
-  return label + " " + lv.price + ' <span class="muted">(' +
-    lv.ratingRaw + ", " + lv.tf + ")</span>";
+  // v0.0.9 (MEDIUM/LOW 5): the pick is by price alone (nearest
+  // above / nearest below); the level's OWN role rides along in
+  // the line, because a level above the close can still be a
+  // support-role level (it flipped when price broke through).
+  return label + " " + px(lv.price) + ' <span class="muted">(' +
+    lv.role.toLowerCase() + ", " + lv.ratingRaw + ", " + lv.tf + ")</span>";
 }
 function renderCatalogue(q) {
   const list = catalogue.catalogue.filter(
     (e) => e.ticker.includes(q.trim().toUpperCase()));
   $("catCards").innerHTML = list.map((e) =>
     '<div class="card"><span class="sym">' + e.ticker + "</span> " +
-    '<span class="close">close ' + e.close + "</span>" +
-    '<div class="sr">' + srLine("R", e.nearestResistance) + "<br>" +
-    srLine("S", e.nearestSupport) + "</div>" +
+    '<span class="close">close ' + px(e.close) + "</span>" +
+    '<div class="sr">' + srLine("Above", e.nearestResistance) + "<br>" +
+    srLine("Below", e.nearestSupport) + "</div>" +
     '<div class="counts">' + plural(e.levelCount, "level", "levels") +
     " · " + plural(e.stormCount, "storm", "storms") + " · " +
     plural(e.eventCount, "event", "events") + "</div>" +
@@ -476,7 +519,11 @@ function renderCatalogue(q) {
 /* ---------- try-it ---------- */
 function tryPath() {
   const ep = $("tryEndpoint").value;
-  const sym = ($("trySymbol").value || "SPY").trim().toUpperCase();
+  // v0.0.9 (LOW 2): an emptied symbol field means NO symbol —
+  // it no longer silently falls back to SPY. The levels address
+  // needs a symbol (runTry says so); the grouped addresses just
+  // run without one.
+  const sym = ($("trySymbol").value || "").trim().toUpperCase();
   if (ep === "levels") return { path: "api/v1/levels/" + sym + ".json", sym };
   return { path: "api/v1/" + ep + ".json", sym };
 }
@@ -497,14 +544,14 @@ function renderTickers(d) {
 }
 function renderCatalogueAnswer(d) {
   const rows = d.catalogue.map((e) =>
-    "<tr><td><strong>" + e.ticker + "</strong></td><td>" + e.close +
-    "</td><td>" + (e.nearestResistance ? e.nearestResistance.price : "—") +
-    "</td><td>" + (e.nearestSupport ? e.nearestSupport.price : "—") +
+    "<tr><td><strong>" + e.ticker + "</strong></td><td>" + px(e.close) +
+    "</td><td>" + (e.nearestResistance ? px(e.nearestResistance.price) : "—") +
+    "</td><td>" + (e.nearestSupport ? px(e.nearestSupport.price) : "—") +
     "</td><td>" + e.levelCount + "</td><td>" + e.stormCount +
     "</td><td>" + e.eventCount + "</td></tr>").join("");
   return "<h3>Catalogue — " + d.count + " tickers, data through " +
     d.dataThrough + '</h3><div class="tw"><table><tr><th>Ticker</th>' +
-    "<th>Close</th><th>Nearest R</th><th>Nearest S</th><th>Levels</th>" +
+    "<th>Close</th><th>Nearest above</th><th>Nearest below</th><th>Levels</th>" +
     "<th>Storms</th><th>Events</th></tr>" + rows + "</table></div>";
 }
 function renderEvents(d) {
@@ -534,7 +581,17 @@ function renderStorms(d, sym) {
     Object.keys(byKind).sort().map((k) => k + ": " + byKind[k]).join(" · ") +
     "</p>";
   const want = (sym || "").toUpperCase();
-  if (want && d.storms[want]) {
+  if (want && !d.storms[want]) {
+    // v0.0.9 (LOW 2): never answer a symbol lookup with silence —
+    // say which case it is: untracked symbol, or tracked with no
+    // storms in the current data.
+    html += catBySym[want]
+      ? "<p><strong>" + esc(want) + "</strong> is tracked, but it has " +
+        "no storms in the current data.</p>"
+      : "<p><strong>" + esc(want) + "</strong> is not one of the " +
+        d.tickers + " tracked tickers — check the symbol against " +
+        "the catalogue.</p>";
+  } else if (want && d.storms[want]) {
     html += "<h3>" + want + " — " +
       plural(d.storms[want].length, "storm", "storms") + "</h3>" +
       d.storms[want].map(stormHtml).join("");
@@ -565,7 +622,7 @@ function renderLevels(d) {
   let html = "<h3>" + sym + " — Lens v" + d.lensRelease +
     ", data through " + d.dataThrough + "</h3>";
   if (close !== null)
-    html += "<p>Latest close: <strong>" + close + "</strong> · " +
+    html += "<p>Latest close: <strong>" + px(close) + "</strong> · " +
       d.count + " levels · " + d.bands.length + " bands · " +
       plural(d.stormCount, "storm", "storms") + " · " +
       plural(d.eventCount, "new alert event", "new alert events") + "</p>";
@@ -575,7 +632,7 @@ function renderLevels(d) {
   html += "<h3>Levels nearest the close</h3>" +
     '<div class="tw"><table><tr><th>Price</th><th>Role</th><th>Rating</th>' +
     "<th>Timeframe</th><th>MA flags</th></tr>" +
-    shownLv.map((l) => "<tr><td>" + l.price + "</td><td>" + l.role +
+    shownLv.map((l) => "<tr><td>" + px(l.price) + "</td><td>" + l.role +
       "</td><td>" + l.ratingRaw + "</td><td>" + l.tf + "</td><td>" +
       ((lvlFlags[l.price] || []).join(", ") || "—") + "</td></tr>").join("") +
     "</table></div>";
@@ -595,7 +652,7 @@ function renderLevels(d) {
                       : '<p class="muted">No storms for this ticker.</p>');
   if (edgeFlags.length)
     html += '<p class="muted">MA flags on storm edges: ' + edgeFlags.map(
-      (f) => f.ma + " at the " + f.edge + " edge (" + f.price + ")").join("; ") +
+      (f) => f.ma + " at the " + f.edge + " edge (" + px(f.price) + ")").join("; ") +
       "</p>";
   html += "<h3>New alert events (" + d.eventCount + ")</h3>" +
     (d.events.length
@@ -610,6 +667,21 @@ const RENDER = { meta: renderMeta, tickers: renderTickers,
 async function runTry() {
   const ep = $("tryEndpoint").value;
   const { path, sym } = tryPath();
+  // v0.0.9 (MEDIUM 3): a new run clears the raw-JSON pane and
+  // hides its button up front — a failed call must never leave
+  // the previous call's JSON sitting under a "Show raw JSON"
+  // button (Strange's AAPL-then-ZZZZ repro).
+  lastRaw = null;
+  $("tryRaw").querySelector("code").textContent = "";
+  $("tryRaw").classList.add("hidden");
+  $("tryRawBtn").classList.add("hidden");
+  if (ep === "levels" && !sym) {
+    $("tryUrl").textContent = "GET —";
+    $("tryOut").innerHTML = '<p class="muted">Type a ticker symbol ' +
+      "first — the levels address is per-ticker, and an empty " +
+      "field no longer stands in for SPY.</p>";
+    return;
+  }
   $("tryUrl").textContent = "GET " + path;
   $("tryCurl").querySelector("code").textContent =
     "curl https://david-chern.github.io/grasshopper-lens-api/" + path;
@@ -629,6 +701,9 @@ async function runTry() {
                                             : RENDER[ep](d);
   } catch (e) {
     lastRaw = null;
+    $("tryRaw").querySelector("code").textContent = "";
+    $("tryRaw").classList.add("hidden");
+    $("tryRawBtn").classList.add("hidden");
     $("tryOut").innerHTML = '<p class="muted">That call failed (' +
       esc(e.message) + '). Check the symbol against the catalogue — ' +
       'the raw file is <a href="' + path + '">' + path + "</a>.</p>";

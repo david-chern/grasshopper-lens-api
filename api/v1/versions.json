@@ -1,6 +1,6 @@
 {
  "product": "Grasshopper Lens API",
- "apiVersion": "0.0.8",
+ "apiVersion": "0.0.9",
  "current": "data_v160",
  "note": "Each dataset is labeled with the Lens release that published it and its own data-through date, from the Lens release records \u2014 see build_history.py. Releases do not map 1:1 to datasets; alsoRodeBy lists the later releases that rode the same dataset.",
  "versions": [
