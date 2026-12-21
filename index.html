@@ -94,7 +94,7 @@
 <body>
 <header class="strip">
   <span class="prod">Grasshopper Lens API</span>
-  <span class="stamp">API <strong>v0.0.9</strong></span>
+  <span class="stamp">API <strong>v0.1.0</strong></span>
   <span class="stamp">Lens <strong>v2.2.4</strong></span>
   <span class="stamp">Data through <strong>December 18, 2026</strong></span>
 </header>
@@ -105,30 +105,43 @@ Grasshopper Lens dataset. No account, no API key, nothing to install:
 every answer is a plain web address you can open in a browser.</p>
 
 <div class="new">
-<strong>New in API v0.0.9 — older Lens releases, exactly
-as they were published.</strong>
+<strong>New in API v0.1.0 — the Premium tier arrives
+(preview), and Standard gets its paperwork.</strong>
 <ul>
-  <li><strong>The history surface:</strong> every retained Lens
-      dataset — back to Lens v2.1.0 (data through the December 10,
-      2026 close) — is now served under its own release and
-      data-through labels, so you can ask for a past release’s levels
-      exactly as that release published them. Start from the
-      <a href="api/v1/versions.json">versions index</a>, or read
-      <a href="#older">Older Lens releases</a> below.</li>
-  <li><strong>Honest by construction:</strong> each older dataset
-      carries only what it genuinely contains — levels and bands for
-      the oldest, MA flags from <code>data_v158</code>, alert events
-      for <code>data_v159</code> (genuinely computed by Lens at the
-      time), storms only in the current dataset. Nothing is
-      back-filled or recomputed.</li>
+  <li><strong>Premium (preview):</strong> a second, key-gated tier
+      that computes answers per query — a cross-ticker screener,
+      nearest levels from any price, per-ticker dataset diffs, the
+      Trade-Rec Engine’s signals feed, and full-universe bulk
+      exports. It answers from its own base address (given with
+      your key), carries a <em>preview</em> label, and is free
+      during the preview with hand-issued keys, team first. See
+      <a href="#tiers">Two tiers</a> below. Standard is unchanged
+      by it: public, keyless, and staying that way.</li>
+  <li><strong>An OpenAPI spec:</strong> the whole contract — both
+      tiers — as one machine-readable document at
+      <a href="api/v1/openapi.json"><code>api/v1/openapi.json</code></a>,
+      so tools can integrate against the API instead of against
+      this page’s prose.</li>
+  <li><strong>CSV exports:</strong> the
+      <a href="api/v1/catalogue.csv">catalogue</a> and every
+      per-ticker levels file (e.g.
+      <a href="api/v1/levels/SPY.csv"><code>api/v1/levels/SPY.csv</code></a>)
+      now also publish as CSV, for spreadsheet users.</li>
+  <li><strong>A universe changelog:</strong>
+      <a href="api/v1/changelog.json"><code>api/v1/changelog.json</code></a>
+      counts what changed between the previous dataset and the
+      current one — new, retired, newly-broken and re-rated
+      levels per ticker.</li>
+  <li><strong>A compact view (service form):</strong>
+      <code>?view=compact</code> on the service’s levels endpoint
+      returns numbers instead of display strings. The default
+      answer is byte-unchanged.</li>
   <li><strong>Nothing about the current data changed:</strong> same
       data — Lens v2.2.4 (dataset <code>data_v160</code>)
       through the December 18, 2026 close, with
       <strong>483 “MA meets level” alert events across
       95 tickers</strong> and <strong>527
-      storms across 100 tickers</strong>. The v0.0.7
-      always-JSON fix (non-<code>GET</code> answers 405 in JSON)
-      stands.</li>
+      storms across 100 tickers</strong>.</li>
 </ul>
 </div>
 
@@ -213,7 +226,61 @@ own code would fetch.</p>
       <td>The versions index (new in v0.0.8): every retained older Lens dataset with its own Lens release, data-through date and surfaces. See <a href="#older">Older Lens releases</a>.</td></tr>
   <tr><td><a href="api/v1/history/data_v152/levels/SPY.json"><code>api/v1/history/data_v152/levels/SPY.json</code></a></td>
       <td>One ticker in one older dataset (new in v0.0.8): the levels exactly as that dataset published them, labeled with its own release. Swap the dataset and symbol as needed; each dataset also has a <code>history/&lt;dataset&gt;/meta.json</code>.</td></tr>
+  <tr><td><a href="api/v1/openapi.json"><code>api/v1/openapi.json</code></a></td>
+      <td>The OpenAPI 3 spec (new in v0.1.0): every endpoint on both tiers, machine-readable.</td></tr>
+  <tr><td><a href="api/v1/changelog.json"><code>api/v1/changelog.json</code></a></td>
+      <td>The universe changelog (new in v0.1.0): per-ticker counts of new, retired, newly-broken and re-rated levels between the previous dataset and the current one, with both datasets’ dates.</td></tr>
+  <tr><td><a href="api/v1/catalogue.csv"><code>api/v1/catalogue.csv</code></a></td>
+      <td>The catalogue as CSV (new in v0.1.0). Every per-ticker levels file also has a <code>.csv</code> twin, e.g. <a href="api/v1/levels/SPY.csv"><code>api/v1/levels/SPY.csv</code></a>.</td></tr>
 </table></div>
+
+<h2 id="tiers">Two tiers — Standard and Premium (preview)</h2>
+<p>Standard is what this page documents: the full published Lens
+dataset, free and public, no key — and it stays that way. Premium
+is a second tier on its <strong>own base address</strong> (given
+with your key): instead of serving files, it <em>computes</em>
+answers per query. That is the whole split — Premium sells new
+capability, never the same data behind a new lock.</p>
+<div class="tw"><table class="eps">
+  <tr><th></th><th>Standard (free)</th><th>Premium (preview)</th></tr>
+  <tr><td><strong>Access</strong></td><td>Public, no key</td><td>API key, hand-issued</td></tr>
+  <tr><td><strong>Form</strong></td><td>Static files on this site</td><td>Computed per query, on its own base address</td></tr>
+  <tr><td><strong>Data</strong></td><td>Full per-ticker levels / bands / storms / events, catalogue, retained datasets</td><td>Everything in Standard, plus the five endpoints below</td></tr>
+  <tr><td><strong>Rate limit</strong></td><td>This host’s own</td><td>60 requests/minute, 5,000/day per key</td></tr>
+  <tr><td><strong>Price</strong></td><td>$0</td><td>$0 during the preview (payments are a later release)</td></tr>
+</table></div>
+<p><strong>What Premium adds:</strong></p>
+<ul>
+  <li><strong>Screener</strong> — one call scans all 100 tickers:
+      “closes within 2% of a support rated 40+, inside a Category 3+
+      storm” is a question, not a 100-file download.</li>
+  <li><strong>Nearest levels from any price</strong> — Standard
+      answers “nearest from the close”; Premium answers from
+      <em>your</em> price: an entry you hold, a strike, a level you
+      converted from futures.</li>
+  <li><strong>Per-ticker dataset diff</strong> — what changed in
+      one ticker’s map between two retained datasets: levels added,
+      retired, broken through, re-rated. History is 8 snapshots
+      deep, and the answer states the actual dates it compared.</li>
+  <li><strong>Engine signals</strong> — the Lens Trade-Rec
+      Engine’s daily recommendations feed: every fired signal with
+      its entry zone, targets and invalidation, plus the full pass
+      list. Every answer carries the paper book’s running grade
+      for the feed in dollars and percent — the record is part of
+      the product, not fine print. The source is a deterministic
+      rules engine and is labeled exactly that; it is not a model
+      and not advice.</li>
+  <li><strong>Bulk exports</strong> — the full universe’s levels or
+      storms as one file, behind the key: one call instead of 100+.</li>
+</ul>
+<p><strong>Preview keys</strong> are hand-issued — team first, while
+the tier shakes down. To ask for one, contact the Grasshopper team
+through the Portal. A key is shown once, stored only as a hash on
+our side, sent as <code>Authorization: Bearer …</code>, and never
+accepted in a query string. Every Premium answer carries the
+dataset id and its data-through date, and the tier’s
+<code>preview</code> label — data here is end-of-day, through the
+last completed close; nothing in either tier is real-time.</p>
 
 <h2 id="older">Older Lens releases</h2>
 <p>The current answers always describe the latest Lens release.
@@ -395,7 +462,7 @@ Category 5 at 1000 and above.</p>
       promise belongs to the service form; the static form’s
       promise is that every file it does carry is the service’s
       own answer, byte for byte.</li>
-  <li><strong>Versions:</strong> the API version (v0.0.9) and the
+  <li><strong>Versions:</strong> the API version (v0.1.0) and the
       Lens release (v2.2.4) are separate lines — the API can gain
       a surface (like storms) without the underlying Lens data changing,
       and the data can refresh without the API changing.</li>

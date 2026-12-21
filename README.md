@@ -5,9 +5,55 @@ The API computes nothing: the Lens engine already computed every
 level, band and MA flag and saved one JSON file per ticker in
 `data/`; the API serves those files.
 
-- **API version:** 0.0.9 (its own version line)
+- **API version:** 0.1.0 (its own version line)
 - **Serves:** Lens v2.2.4, dataset `data_v160`
 - **Data through:** 2026-12-18 (the Dec 18, 2026 close)
+- **New in 0.1.0 — the Premium tier (preview), and Standard gets
+  its paperwork:** Premium is a **tier inside GLA on this same
+  version counter** (David's decision, Dec 21, 2026), not a
+  separate product. It lives on its own base address — a
+  Cloudflare Worker, because a Worker cannot sit in front of
+  GitHub Pages — and it *computes* answers per query behind a
+  hand-issued API key (SHA-256-hashed at rest, never accepted in
+  a query string; preview limits 60/minute and 5,000/day per
+  key). Five endpoints, all carrying `"tier": "premium"` and a
+  `"label": "preview"`: **P1** a cross-ticker screener over all
+  100 tickers' levels/bands/storms; **P2** nearest levels from
+  any price (not just the close); **P3** a per-ticker diff
+  between two retained datasets; **P4** the Lens Trade-Rec
+  Engine's signals feed — every response carries the paper
+  book's running grade for the engine sleeves in a
+  `trackRecord` block (as of the Dec 18, 2026 run: 2 pending /
+  0 resolved in the 10-ticker book, 40 pending / 0 resolved in
+  the 100-ticker book — disclosed, never dressed up; the source
+  is a deterministic rules engine and is labeled exactly that,
+  `"source": "lens-trade-rec-engine"`, not a model); **P5**
+  full-universe bulk exports (levels/storms, JSON + CSV) as one
+  keyed call. Premium sells new capability, never the same data
+  behind a new lock: Standard is **not** retro-gated — it stays
+  public and keyless. Standard's own additions in this release:
+  an **OpenAPI 3 spec** at `/api/v1/openapi.json` describing
+  both tiers; **CSV exports** (`catalogue.csv` and per-ticker
+  `levels/<SYM>.csv`); an additive **`?view=compact`** on the
+  service's levels endpoint (numeric fields instead of display
+  strings; the default answer is byte-unchanged); a **universe
+  changelog** at `/api/v1/changelog` (per-ticker new / retired /
+  newly-broken / re-rated counts between the previous and
+  current datasets); and **tier documentation** on the landing
+  page. The Worker's code, D1 schema, key tooling and deploy
+  runbook live in `worker/`; the publish-time Premium artifacts
+  (compact index, signals payload, bulk exports) are built by
+  `build_premium.py` into `premium-artifacts/` — the R2 sync
+  source, deliberately NOT part of the public static tree.
+  Verified: `smoke_test.py` 59/59 (incl. the v0.0.7 tree-hash
+  pin and 916-file service↔static parity), the Worker harness
+  32/32 with P1/P2/P3 recomputed independently from the raw
+  dataset files, and `regression_gate.py` against the published
+  v0.0.9 tree (906 files byte-identical; 11 version-stamp-only;
+  103 additive). Deploy state: the Standard half publishes with
+  this repo as usual; the Worker awaits a free Cloudflare
+  account (human step — see `worker/README.md`). See
+  `V010_BUILD.md`.
 - **New in 0.0.9 — Strange's fix pass (fixes/testing only):**
   every finding from the v0.0.7 developer pass is answered —
   the storm sentences now name the TOTAL mass the category
@@ -113,11 +159,13 @@ python3 -m service.app        # from this folder; PORT env var overrides the por
 
 | Path | Answer |
 |---|---|
-| `GET /healthz` | `{"status": "ok", "version": "0.0.9"}` |
+| `GET /healthz` | `{"status": "ok", "version": "0.1.0"}` |
 | `GET /api/v1/meta` | product, apiVersion, lensRelease, dataThrough, plus an `events` summary (type, date, count, tickers) and a `storms` summary (label, date, count, tickers) |
 | `GET /api/v1/tickers` | `{"tickers": [...]}` — 100 symbols |
 | `GET /api/v1/catalogue` | `{lensRelease, dataThrough, count, catalogue}` — per-ticker summary: close, nearest support/resistance, level/storm/event counts (new in 0.0.6) |
-| `GET /api/v1/levels/<SYM>` | `{ticker, lensRelease, dataThrough, count, levels, bands, maFlags, eventCount, events, stormCount, storms}`; optional `?tf=daily|weekly|monthly` filters levels by timeframe; unknown ticker → 404 |
+| `GET /api/v1/levels/<SYM>` | `{ticker, lensRelease, dataThrough, count, levels, bands, maFlags, eventCount, events, stormCount, storms}`; optional `?tf=daily|weekly|monthly` filters levels by timeframe; `?view=compact` returns numeric fields instead of display strings (new in 0.1.0, additive — the default answer is byte-unchanged); unknown ticker → 404 |
+| `GET /api/v1/openapi.json` | the OpenAPI 3 spec for both tiers (new in 0.1.0), built by `build_openapi.py` |
+| `GET /api/v1/changelog` | `{from, to, levels, tickersChanged, perTicker, storms}` — per-ticker counts of new / retired / newly-broken / re-rated levels between the previous retained dataset and the current one (new in 0.1.0); storms counts are stated only where a dataset genuinely carries the storms surface |
 | `GET /api/v1/versions` | `{product, apiVersion, current, note, versions}` — the versions index (new in 0.0.8): every retained dataset with its own lensRelease, dataThrough, SPY close, surfaces and notes |
 | `GET /api/v1/meta?dataset=<DS>` | the meta answer for a retained older dataset (new in 0.0.8): that dataset's own lensRelease / dataThrough / surfaces, with events/storms blocks only where the dataset genuinely carries them; unknown dataset → 400 |
 | `GET /api/v1/levels/<SYM>?dataset=<DS>` | one ticker exactly as dataset `<DS>` published it (new in 0.0.8): `{ticker, dataset, lensRelease, dataThrough, referenceClose, surfaces, count, levels, bands, maFlags}` plus `events` / `storms` only where that dataset has them; `?tf=` still applies; unknown dataset → 400, unknown ticker → 404 |
@@ -145,6 +193,19 @@ own answers and the two forms cannot drift.
 | `GET /api/v1/versions` | `static/api/v1/versions.json` |
 | `GET /api/v1/meta?dataset=<DS>` | `static/api/v1/history/<DS>/meta.json` |
 | `GET /api/v1/levels/<SYM>?dataset=<DS>` | `static/api/v1/history/<DS>/levels/<SYM>.json` |
+| `GET /api/v1/openapi.json` | `static/api/v1/openapi.json` |
+| `GET /api/v1/changelog` | `static/api/v1/changelog.json` |
+| — (CSV twin of the catalogue) | `static/api/v1/catalogue.csv` |
+| — (CSV twin of one ticker's levels) | `static/api/v1/levels/<SYM>.csv` |
+
+**The Premium tier is a third form** (new in 0.1.0): a
+Cloudflare Worker on its own base URL serving the key-gated
+computed endpoints (`/api/v1/premium/screen`, `/nearest`,
+`/diff`, `/signals`, `/signals/<SYM>`, `/export/…`). Its code
+and deploy runbook live in `worker/`; its data comes from an R2
+mirror of this export plus the publish-time artifacts in
+`premium-artifacts/`. It is a sibling doorway, not a proxy: it
+cannot break this static site, and this site cannot break it.
 
 **`?tf=` cannot be static.** A file server cannot run queries, so
 the static per-ticker file always carries every timeframe; clients
@@ -163,7 +224,16 @@ combined `index.json`; re-verified at the v0.0.8 build —
 808 history files, and the 104 unversioned default files
 byte-identical to the v0.0.7 export by tree hash).
 
-## Publish state (Dec 19, 2026)
+## Publish state (Dec 21, 2026)
+
+**Built, awaiting David's publish tap: API v0.1.0** (Dec 21,
+2026) — the Premium tier release; see the "New in 0.1.0" entry
+above and `V010_BUILD.md`. The Standard half is committed in
+the publish tree ready to push (Pages serves it on push, as
+usual). The Premium Worker is built and locally verified but
+NOT deployed: it needs a free Cloudflare account (a human
+step) — exact remaining steps in `worker/README.md`. Until
+both halves ship, the live site continues to serve v0.0.9.
 
 **Published: API v0.0.9** (Dec 19, 2026, on David's release
 call) — Strange's fix pass; see the "New in 0.0.9" entry above

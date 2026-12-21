@@ -1,0 +1,786 @@
+{
+ "openapi": "3.0.3",
+ "info": {
+  "title": "Grasshopper Lens API",
+  "version": "0.1.0",
+  "description": "A read-only JSON API over the published Grasshopper Lens dataset: support/resistance levels, bands, moving-average flags, MA-meets-level events and storms for 100 tickers, computed from completed daily closes. Two tiers: Standard (free, public, no key \u2014 the data is meant to be public and stays public) and Premium (preview in v0.1.0: key-gated computed endpoints on a separate base URL). Data is end-of-day only; nothing here is real-time, and every answer names the close it runs through.",
+  "x-lens-release": "2.2.4",
+  "x-dataset": "data_v160",
+  "x-data-through": "2026-12-18"
+ },
+ "servers": [
+  {
+   "url": "https://david-chern.github.io/grasshopper-lens-api",
+   "description": "Standard tier \u2014 static export on GitHub Pages"
+  },
+  {
+   "url": "https://gla-premium.<account>.workers.dev",
+   "description": "Premium preview tier \u2014 Cloudflare Worker (the account subdomain is issued with the key)"
+  }
+ ],
+ "tags": [
+  {
+   "name": "Standard",
+   "description": "Free, keyless, public. Static files; the Python service answers the same bytes."
+  },
+  {
+   "name": "Premium (preview)",
+   "description": "Key-gated computed endpoints. Preview label: hand-issued team keys first, $0 during preview."
+  }
+ ],
+ "paths": {
+  "/api/v1/meta": {
+   "get": {
+    "summary": "What this API is and how fresh the data is",
+    "description": "Product, apiVersion, lensRelease, dataThrough, plus the events and storms summaries. With ?dataset=, the same answer for a retained older dataset, labeled with that dataset's own release and dates.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {}
+      }
+     }
+    },
+    "parameters": [
+     {
+      "name": "dataset",
+      "in": "query",
+      "required": false,
+      "description": "A retained older dataset id (see /api/v1/versions). Defined on /api/v1/meta and /api/v1/levels/{symbol} only; an unknown id is a 400, never silent current data.",
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "tags": [
+     "Standard"
+    ]
+   }
+  },
+  "/api/v1/tickers": {
+   "get": {
+    "summary": "The 100 tracked symbols",
+    "description": "Every ticker the API can answer about.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {}
+      }
+     }
+    },
+    "tags": [
+     "Standard"
+    ]
+   }
+  },
+  "/api/v1/catalogue": {
+   "get": {
+    "summary": "Per-ticker summary for the whole universe",
+    "description": "Close, nearest level above/below, and level/storm/event counts per ticker. Also published as catalogue.csv.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {}
+      }
+     }
+    },
+    "tags": [
+     "Standard"
+    ]
+   }
+  },
+  "/api/v1/levels/{symbol}": {
+   "get": {
+    "summary": "One ticker's full payload",
+    "description": "Levels, bands, maFlags, events and storms for one ticker. ?dataset= serves the ticker exactly as an older retained dataset published it (only the surfaces that dataset genuinely carries). ?view=compact returns numeric fields instead of display strings.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {}
+      }
+     }
+    },
+    "parameters": [
+     {
+      "name": "symbol",
+      "in": "path",
+      "required": true,
+      "description": "One of the 100 tracked tickers, uppercase.",
+      "schema": {
+       "type": "string"
+      }
+     },
+     {
+      "name": "dataset",
+      "in": "query",
+      "required": false,
+      "description": "A retained older dataset id (see /api/v1/versions). Defined on /api/v1/meta and /api/v1/levels/{symbol} only; an unknown id is a 400, never silent current data.",
+      "schema": {
+       "type": "string"
+      }
+     },
+     {
+      "name": "tf",
+      "in": "query",
+      "required": false,
+      "description": "Filter levels to one timeframe (service form only; the static form serves the full file).",
+      "schema": {
+       "type": "string",
+       "enum": [
+        "daily",
+        "weekly",
+        "monthly"
+       ]
+      }
+     },
+     {
+      "name": "view",
+      "in": "query",
+      "required": false,
+      "description": "view=compact returns levels/bands with numeric fields instead of display strings. Default (absent) is the unchanged standard view.",
+      "schema": {
+       "type": "string",
+       "enum": [
+        "compact"
+       ]
+      }
+     }
+    ],
+    "tags": [
+     "Standard"
+    ]
+   }
+  },
+  "/api/v1/events": {
+   "get": {
+    "summary": "All MA-meets-level events, grouped by ticker",
+    "description": "Every 'MA meets level' alert event in the current dataset (483 across 95 tickers at data_v160).",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {}
+      }
+     }
+    },
+    "tags": [
+     "Standard"
+    ]
+   }
+  },
+  "/api/v1/storms": {
+   "get": {
+    "summary": "All storms, grouped by ticker",
+    "description": "Every storm (collision zone) in the current dataset, verbatim from Lens: kind, span, mass per side, category (527 across 100 tickers at data_v160).",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {}
+      }
+     }
+    },
+    "tags": [
+     "Standard"
+    ]
+   }
+  },
+  "/api/v1/versions": {
+   "get": {
+    "summary": "The retained-dataset registry",
+    "description": "Every retained dataset with its own Lens release and data-through labels \u2014 the map for picking a ?dataset= value. History is 8 snapshots deep and says so.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {}
+      }
+     }
+    },
+    "tags": [
+     "Standard"
+    ]
+   }
+  },
+  "/api/v1/changelog": {
+   "get": {
+    "summary": "Universe changelog: previous dataset -> current",
+    "description": "Per-ticker counts of new, retired, newly-broken and re-rated levels between the previous retained dataset and the current one, with both datasets' dates. New in v0.1.0; the free taste of the Premium per-ticker diff.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {}
+      }
+     }
+    },
+    "tags": [
+     "Standard"
+    ]
+   }
+  },
+  "/api/v1/openapi.json": {
+   "get": {
+    "summary": "This OpenAPI document",
+    "description": "The machine-readable contract for both tiers.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {}
+      }
+     }
+    },
+    "tags": [
+     "Standard"
+    ]
+   }
+  },
+  "/api/v1/premium/screen": {
+   "get": {
+    "summary": "P1 \u2014 cross-ticker screener (flagship)",
+    "description": "Scan all 100 tickers' levels, bands and storms in one call. Optional combinable filters: near_support_pct, near_resistance_pct (close within X% of a level of that role), min_rating, tf, in_storm_cat (minimum storm category containing the close), ma_reinforced=true, role, limit, sort (distance|rating). Each match carries the matching level(s), distance from close in %, rating and storm context.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {}
+      }
+     },
+     "401": {
+      "description": "Missing, invalid, revoked key, or a key presented in the query string (never accepted)",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "error": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "error"
+         ]
+        }
+       }
+      }
+     },
+     "429": {
+      "description": "Per-key rate limit exceeded (preview: 60 requests/minute, 5,000/day)",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "error": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "error"
+         ]
+        }
+       }
+      }
+     }
+    },
+    "security": [
+     {
+      "ApiKeyAuth": []
+     }
+    ],
+    "tags": [
+     "Premium (preview)"
+    ]
+   }
+  },
+  "/api/v1/premium/nearest": {
+   "get": {
+    "summary": "P2 \u2014 nearest levels from any price",
+    "description": "For an arbitrary price (not just the last close): the nearest support below and resistance above with distance in %, the band and storm containing the price if any, and the nearest MA-reinforced level on each side. Requires ticker and price.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {}
+      }
+     },
+     "401": {
+      "description": "Missing, invalid, revoked key, or a key presented in the query string (never accepted)",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "error": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "error"
+         ]
+        }
+       }
+      }
+     },
+     "429": {
+      "description": "Per-key rate limit exceeded (preview: 60 requests/minute, 5,000/day)",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "error": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "error"
+         ]
+        }
+       }
+      }
+     }
+    },
+    "security": [
+     {
+      "ApiKeyAuth": []
+     }
+    ],
+    "tags": [
+     "Premium (preview)"
+    ]
+   }
+  },
+  "/api/v1/premium/diff": {
+   "get": {
+    "summary": "P3 \u2014 per-ticker dataset diff",
+    "description": "The set difference between two retained datasets for one ticker: levels added, retired, role-flipped and re-rated; bands formed/dissolved; storms formed/dissolved or re-categorised where both datasets carry storms. Requires ticker and from; to defaults to the current dataset. The response states the actual dates compared \u2014 history is 8 snapshots deep.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {}
+      }
+     },
+     "401": {
+      "description": "Missing, invalid, revoked key, or a key presented in the query string (never accepted)",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "error": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "error"
+         ]
+        }
+       }
+      }
+     },
+     "429": {
+      "description": "Per-key rate limit exceeded (preview: 60 requests/minute, 5,000/day)",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "error": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "error"
+         ]
+        }
+       }
+      }
+     }
+    },
+    "security": [
+     {
+      "ApiKeyAuth": []
+     }
+    ],
+    "tags": [
+     "Premium (preview)"
+    ]
+   }
+  },
+  "/api/v1/premium/signals": {
+   "get": {
+    "summary": "P4 \u2014 engine signals feed (all tickers)",
+    "description": "The latest Lens Trade-Rec Engine run over all 100 tickers: fired recommendations (setup, direction, entry zone, targets, invalidation) plus the full pass list, so the feed cannot be mistaken for cherry-picked. Every response carries the paper book's running grade for the engine sleeves in its trackRecord block, in dollars and percent. source is 'lens-trade-rec-engine' \u2014 a deterministic rules engine, not a model.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {}
+      }
+     },
+     "401": {
+      "description": "Missing, invalid, revoked key, or a key presented in the query string (never accepted)",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "error": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "error"
+         ]
+        }
+       }
+      }
+     },
+     "429": {
+      "description": "Per-key rate limit exceeded (preview: 60 requests/minute, 5,000/day)",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "error": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "error"
+         ]
+        }
+       }
+      }
+     }
+    },
+    "security": [
+     {
+      "ApiKeyAuth": []
+     }
+    ],
+    "tags": [
+     "Premium (preview)"
+    ]
+   }
+  },
+  "/api/v1/premium/signals/{symbol}": {
+   "get": {
+    "summary": "P4 \u2014 engine signals for one ticker",
+    "description": "The same feed as /api/v1/premium/signals, narrowed to one ticker (fired or passed), with the same trackRecord block.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {}
+      }
+     },
+     "401": {
+      "description": "Missing, invalid, revoked key, or a key presented in the query string (never accepted)",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "error": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "error"
+         ]
+        }
+       }
+      }
+     },
+     "429": {
+      "description": "Per-key rate limit exceeded (preview: 60 requests/minute, 5,000/day)",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "error": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "error"
+         ]
+        }
+       }
+      }
+     }
+    },
+    "parameters": [
+     {
+      "name": "symbol",
+      "in": "path",
+      "required": true,
+      "description": "One of the 100 tracked tickers, uppercase.",
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "security": [
+     {
+      "ApiKeyAuth": []
+     }
+    ],
+    "tags": [
+     "Premium (preview)"
+    ]
+   }
+  },
+  "/api/v1/premium/export/levels.json": {
+   "get": {
+    "summary": "P5 \u2014 full-universe levels export (JSON)",
+    "description": "The entire current dataset's levels as one precomputed file \u2014 one keyed call instead of 100+. The docs say plainly that this file is precomputed at publish time; the premium value is the access pattern.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {}
+      }
+     },
+     "401": {
+      "description": "Missing, invalid, revoked key, or a key presented in the query string (never accepted)",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "error": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "error"
+         ]
+        }
+       }
+      }
+     },
+     "429": {
+      "description": "Per-key rate limit exceeded (preview: 60 requests/minute, 5,000/day)",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "error": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "error"
+         ]
+        }
+       }
+      }
+     }
+    },
+    "security": [
+     {
+      "ApiKeyAuth": []
+     }
+    ],
+    "tags": [
+     "Premium (preview)"
+    ]
+   }
+  },
+  "/api/v1/premium/export/levels.csv": {
+   "get": {
+    "summary": "P5 \u2014 full-universe levels export (CSV)",
+    "description": "The same export as levels.json, as CSV.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {}
+      }
+     },
+     "401": {
+      "description": "Missing, invalid, revoked key, or a key presented in the query string (never accepted)",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "error": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "error"
+         ]
+        }
+       }
+      }
+     },
+     "429": {
+      "description": "Per-key rate limit exceeded (preview: 60 requests/minute, 5,000/day)",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "error": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "error"
+         ]
+        }
+       }
+      }
+     }
+    },
+    "security": [
+     {
+      "ApiKeyAuth": []
+     }
+    ],
+    "tags": [
+     "Premium (preview)"
+    ]
+   }
+  },
+  "/api/v1/premium/export/storms.json": {
+   "get": {
+    "summary": "P5 \u2014 full-universe storms export (JSON)",
+    "description": "The entire current dataset's storms as one precomputed file.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {}
+      }
+     },
+     "401": {
+      "description": "Missing, invalid, revoked key, or a key presented in the query string (never accepted)",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "error": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "error"
+         ]
+        }
+       }
+      }
+     },
+     "429": {
+      "description": "Per-key rate limit exceeded (preview: 60 requests/minute, 5,000/day)",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "error": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "error"
+         ]
+        }
+       }
+      }
+     }
+    },
+    "security": [
+     {
+      "ApiKeyAuth": []
+     }
+    ],
+    "tags": [
+     "Premium (preview)"
+    ]
+   }
+  },
+  "/api/v1/premium/export/storms.csv": {
+   "get": {
+    "summary": "P5 \u2014 full-universe storms export (CSV)",
+    "description": "The same export as storms.json, as CSV.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {}
+      }
+     },
+     "401": {
+      "description": "Missing, invalid, revoked key, or a key presented in the query string (never accepted)",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "error": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "error"
+         ]
+        }
+       }
+      }
+     },
+     "429": {
+      "description": "Per-key rate limit exceeded (preview: 60 requests/minute, 5,000/day)",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "error": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "error"
+         ]
+        }
+       }
+      }
+     }
+    },
+    "security": [
+     {
+      "ApiKeyAuth": []
+     }
+    ],
+    "tags": [
+     "Premium (preview)"
+    ]
+   }
+  }
+ },
+ "components": {
+  "securitySchemes": {
+   "ApiKeyAuth": {
+    "type": "apiKey",
+    "in": "header",
+    "name": "Authorization",
+    "description": "Bearer key: 'Authorization: Bearer gla_premium_<32 chars>'. X-API-Key is also accepted. Keys are hand-issued during the preview, SHA-256-hashed at rest, and NEVER accepted in a query string (URLs get logged; headers don't)."
+   }
+  }
+ }
+}

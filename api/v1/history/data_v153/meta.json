@@ -1,6 +1,6 @@
 {
  "product": "Grasshopper Lens API",
- "apiVersion": "0.0.9",
+ "apiVersion": "0.1.0",
  "dataset": "data_v153",
  "lensRelease": "2.1.1",
  "dataThrough": "2026-12-11",
