@@ -8,8 +8,7 @@
   "levels",
   "bands",
   "maFlags",
-  "events",
-  "storms"
+  "events"
  ],
  "count": 335,
  "levels": [
@@ -4937,49 +4936,6 @@
    "role": "SUPPORT",
    "tf": "daily",
    "rating": 4
-  }
- ],
- "stormCount": 4,
- "storms": [
-  {
-   "kind": "Volatility storm",
-   "lower": 104.31,
-   "upper": 108.97,
-   "massS": 29,
-   "massR": 85,
-   "bands": 7,
-   "levels": 29,
-   "cat": 2
-  },
-  {
-   "kind": "Volatility storm",
-   "lower": 99.81,
-   "upper": 103.75,
-   "massS": 36,
-   "massR": 19,
-   "bands": 5,
-   "levels": 20,
-   "cat": 1
-  },
-  {
-   "kind": "Volatility storm",
-   "lower": 70.21,
-   "upper": 99.22,
-   "massS": 495,
-   "massR": 534,
-   "bands": 56,
-   "levels": 263,
-   "cat": 5
-  },
-  {
-   "kind": "Forming storm",
-   "lower": 68.87,
-   "upper": 69.67,
-   "massS": 10,
-   "massR": 11,
-   "bands": 2,
-   "levels": 5,
-   "cat": 1
   }
  ]
 }

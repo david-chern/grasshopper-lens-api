@@ -8,8 +8,7 @@
   "levels",
   "bands",
   "maFlags",
-  "events",
-  "storms"
+  "events"
  ],
  "count": 51,
  "levels": [
@@ -799,18 +798,5 @@
   "flags": []
  },
  "eventCount": 0,
- "events": [],
- "stormCount": 1,
- "storms": [
-  {
-   "kind": "Volatility storm",
-   "lower": 113.73,
-   "upper": 115.5,
-   "massS": 13,
-   "massR": 9,
-   "bands": 3,
-   "levels": 8,
-   "cat": 1
-  }
- ]
+ "events": []
 }

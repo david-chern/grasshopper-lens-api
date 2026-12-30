@@ -8,8 +8,7 @@
   "levels",
   "bands",
   "maFlags",
-  "events",
-  "storms"
+  "events"
  ],
  "count": 263,
  "levels": [
@@ -3934,19 +3933,6 @@
    "band": "27.94\u201328.19",
    "role": "RESISTANCE",
    "bstr": "6/100"
-  }
- ],
- "stormCount": 1,
- "storms": [
-  {
-   "kind": "Volatility storm",
-   "lower": 23.91,
-   "upper": 30.67,
-   "massS": 558,
-   "massR": 629,
-   "bands": 42,
-   "levels": 249,
-   "cat": 5
   }
  ]
 }

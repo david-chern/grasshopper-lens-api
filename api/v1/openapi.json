@@ -2,11 +2,11 @@
  "openapi": "3.0.3",
  "info": {
   "title": "Grasshopper Lens API",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A read-only JSON API over the published Grasshopper Lens dataset: support/resistance levels, bands, moving-average flags, MA-meets-level events and storms for 100 tickers, computed from completed daily closes. Two tiers: Standard (free, public, no key \u2014 the data is meant to be public and stays public) and Premium (preview in v0.1.0: key-gated computed endpoints on a separate base URL). Data is end-of-day only; nothing here is real-time, and every answer names the close it runs through.",
-  "x-lens-release": "2.2.4",
-  "x-dataset": "data_v160",
-  "x-data-through": "2026-12-18"
+  "x-lens-release": "2.4.0",
+  "x-dataset": "data_v167",
+  "x-data-through": "2026-12-28"
  },
  "servers": [
   {
@@ -157,7 +157,7 @@
   "/api/v1/events": {
    "get": {
     "summary": "All MA-meets-level events, grouped by ticker",
-    "description": "Every 'MA meets level' alert event in the current dataset (483 across 95 tickers at data_v160).",
+    "description": "Every 'MA meets level' alert event in the current dataset (137 across 10 tickers at data_v167).",
     "responses": {
      "200": {
       "description": "OK",
@@ -174,7 +174,7 @@
   "/api/v1/storms": {
    "get": {
     "summary": "All storms, grouped by ticker",
-    "description": "Every storm (collision zone) in the current dataset, verbatim from Lens: kind, span, mass per side, category (527 across 100 tickers at data_v160).",
+    "description": "Every storm (collision zone) in the current dataset, verbatim from Lens: kind, span, mass per side, category (582 across 116 tickers at data_v167).",
     "responses": {
      "200": {
       "description": "OK",
@@ -191,7 +191,7 @@
   "/api/v1/versions": {
    "get": {
     "summary": "The retained-dataset registry",
-    "description": "Every retained dataset with its own Lens release and data-through labels \u2014 the map for picking a ?dataset= value. History is 8 snapshots deep and says so.",
+    "description": "Every retained dataset with its own Lens release and data-through labels \u2014 the map for picking a ?dataset= value. History is 9 snapshots deep and says so.",
     "responses": {
      "200": {
       "description": "OK",

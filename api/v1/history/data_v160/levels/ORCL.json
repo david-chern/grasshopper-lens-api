@@ -8,8 +8,7 @@
   "levels",
   "bands",
   "maFlags",
-  "events",
-  "storms"
+  "events"
  ],
  "count": 427,
  "levels": [
@@ -6491,119 +6490,6 @@
    "band": "144.40\u2013145.50",
    "role": "SUPPORT",
    "bstr": "7/100"
-  }
- ],
- "stormCount": 11,
- "storms": [
-  {
-   "kind": "Volatility storm",
-   "lower": 222.62,
-   "upper": 226.29,
-   "massS": 9,
-   "massR": 21,
-   "bands": 3,
-   "levels": 10,
-   "cat": 1
-  },
-  {
-   "kind": "Forming storm",
-   "lower": 216.31,
-   "upper": 220.5,
-   "massS": 10,
-   "massR": 4,
-   "bands": 2,
-   "levels": 7,
-   "cat": 1
-  },
-  {
-   "kind": "Volatility storm",
-   "lower": 206.31,
-   "upper": 208.31,
-   "massS": 4,
-   "massR": 11,
-   "bands": 2,
-   "levels": 6,
-   "cat": 1
-  },
-  {
-   "kind": "Volatility storm",
-   "lower": 175.28,
-   "upper": 205.0,
-   "massS": 124,
-   "massR": 126,
-   "bands": 24,
-   "levels": 81,
-   "cat": 3
-  },
-  {
-   "kind": "Volatility storm",
-   "lower": 167.12,
-   "upper": 174.4,
-   "massS": 22,
-   "massR": 49,
-   "bands": 7,
-   "levels": 21,
-   "cat": 1
-  },
-  {
-   "kind": "Volatility storm",
-   "lower": 138.3,
-   "upper": 166.21,
-   "massS": 222,
-   "massR": 239,
-   "bands": 31,
-   "levels": 135,
-   "cat": 3
-  },
-  {
-   "kind": "Volatility storm",
-   "lower": 117.44,
-   "upper": 137.55,
-   "massS": 146,
-   "massR": 97,
-   "bands": 24,
-   "levels": 85,
-   "cat": 2
-  },
-  {
-   "kind": "Volatility storm",
-   "lower": 111.66,
-   "upper": 112.39,
-   "massS": 5,
-   "massR": 7,
-   "bands": 2,
-   "levels": 5,
-   "cat": 1
-  },
-  {
-   "kind": "Volatility storm",
-   "lower": 107.54,
-   "upper": 108.6,
-   "massS": 4,
-   "massR": 4,
-   "bands": 2,
-   "levels": 4,
-   "cat": 1
-  },
-  {
-   "kind": "Forming storm",
-   "lower": 102.5,
-   "upper": 104.59,
-   "massS": 3,
-   "massR": 10,
-   "bands": 3,
-   "levels": 7,
-   "cat": 1
-  },
-  {
-   "kind": "Support storm",
-   "lower": 96.42,
-   "upper": 97.44,
-   "massS": 16,
-   "massR": 0,
-   "bands": 2,
-   "levels": 6,
-   "cat": 1
   }
  ]
 }

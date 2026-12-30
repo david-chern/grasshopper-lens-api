@@ -1,627 +1,723 @@
 {
  "product": "Grasshopper Lens API",
- "apiVersion": "0.1.0",
+ "apiVersion": "0.1.1",
  "from": {
-  "dataset": "data_v159",
-  "lensRelease": "2.1.9",
-  "dataThrough": "2026-12-17"
- },
- "to": {
   "dataset": "data_v160",
   "lensRelease": "2.2.4",
   "dataThrough": "2026-12-18"
  },
- "levels": {
-  "new": 213,
-  "retired": 160,
-  "newlyBroken": 122,
-  "ratingChanged": 233
+ "to": {
+  "dataset": "data_v167",
+  "lensRelease": "2.4.0",
+  "dataThrough": "2026-12-28"
  },
- "tickersChanged": 100,
+ "levels": {
+  "new": 5568,
+  "retired": 541,
+  "newlyBroken": 266,
+  "ratingChanged": 797
+ },
+ "tickersChanged": 116,
  "perTicker": {
   "AAPL": {
-   "new": 1,
-   "retired": 2,
-   "newlyBroken": 1,
-   "ratingChanged": 6
+   "new": 4,
+   "retired": 8,
+   "newlyBroken": 3,
+   "ratingChanged": 7
   },
   "ABBV": {
-   "new": 1,
-   "retired": 1,
-   "newlyBroken": 0,
-   "ratingChanged": 2
+   "new": 5,
+   "retired": 4,
+   "newlyBroken": 2,
+   "ratingChanged": 11
   },
   "ABT": {
-   "new": 1,
-   "retired": 2,
-   "newlyBroken": 1,
-   "ratingChanged": 3
+   "new": 7,
+   "retired": 9,
+   "newlyBroken": 4,
+   "ratingChanged": 13
   },
   "ACN": {
-   "new": 0,
-   "retired": 1,
-   "newlyBroken": 0,
-   "ratingChanged": 6
-  },
-  "ADBE": {
-   "new": 0,
-   "retired": 0,
-   "newlyBroken": 2,
-   "ratingChanged": 3
-  },
-  "AMAT": {
-   "new": 3,
-   "retired": 3,
-   "newlyBroken": 1,
-   "ratingChanged": 3
-  },
-  "AMD": {
-   "new": 2,
-   "retired": 1,
-   "newlyBroken": 1,
-   "ratingChanged": 2
-  },
-  "AMGN": {
-   "new": 3,
-   "retired": 3,
-   "newlyBroken": 0,
-   "ratingChanged": 1
-  },
-  "AMT": {
-   "new": 3,
-   "retired": 0,
-   "newlyBroken": 2,
-   "ratingChanged": 2
-  },
-  "AMZN": {
-   "new": 3,
-   "retired": 3,
-   "newlyBroken": 7,
-   "ratingChanged": 3
-  },
-  "ANET": {
-   "new": 3,
-   "retired": 1,
-   "newlyBroken": 1,
-   "ratingChanged": 1
-  },
-  "ANT": {
-   "new": 3,
-   "retired": 1,
-   "newlyBroken": 1,
-   "ratingChanged": 0
-  },
-  "AVGO": {
-   "new": 3,
-   "retired": 2,
-   "newlyBroken": 1,
-   "ratingChanged": 1
-  },
-  "AXP": {
-   "new": 1,
-   "retired": 0,
-   "newlyBroken": 2,
-   "ratingChanged": 4
-  },
-  "BA": {
-   "new": 3,
-   "retired": 1,
-   "newlyBroken": 2,
-   "ratingChanged": 1
-  },
-  "BAC": {
-   "new": 0,
-   "retired": 1,
+   "new": 11,
+   "retired": 6,
    "newlyBroken": 1,
    "ratingChanged": 5
   },
-  "BKNG": {
-   "new": 2,
-   "retired": 2,
+  "ADBE": {
+   "new": 15,
+   "retired": 6,
    "newlyBroken": 1,
-   "ratingChanged": 2
+   "ratingChanged": 4
   },
-  "BLK": {
+  "AMAT": {
+   "new": 13,
+   "retired": 6,
+   "newlyBroken": 4,
+   "ratingChanged": 8
+  },
+  "AMD": {
    "new": 5,
    "retired": 3,
    "newlyBroken": 0,
-   "ratingChanged": 0
+   "ratingChanged": 12
   },
-  "BMY": {
-   "new": 2,
-   "retired": 2,
-   "newlyBroken": 2,
-   "ratingChanged": 3
-  },
-  "BNY": {
-   "new": 2,
-   "retired": 1,
-   "newlyBroken": 2,
-   "ratingChanged": 2
-  },
-  "BRK.B": {
-   "new": 4,
-   "retired": 4,
-   "newlyBroken": 1,
-   "ratingChanged": 1
-  },
-  "C": {
-   "new": 2,
-   "retired": 1,
-   "newlyBroken": 1,
-   "ratingChanged": 2
-  },
-  "CAT": {
-   "new": 3,
-   "retired": 3,
-   "newlyBroken": 1,
-   "ratingChanged": 3
-  },
-  "CMCSA": {
-   "new": 4,
-   "retired": 4,
-   "newlyBroken": 3,
-   "ratingChanged": 3
-  },
-  "COF": {
-   "new": 2,
-   "retired": 1,
-   "newlyBroken": 1,
-   "ratingChanged": 1
-  },
-  "COP": {
-   "new": 3,
-   "retired": 4,
-   "newlyBroken": 1,
-   "ratingChanged": 0
-  },
-  "COST": {
-   "new": 2,
-   "retired": 1,
-   "newlyBroken": 1,
-   "ratingChanged": 1
-  },
-  "CRM": {
-   "new": 1,
-   "retired": 0,
+  "AMGN": {
+   "new": 8,
+   "retired": 7,
    "newlyBroken": 0,
    "ratingChanged": 4
   },
-  "CSCO": {
-   "new": 3,
+  "AMT": {
+   "new": 10,
+   "retired": 4,
+   "newlyBroken": 3,
+   "ratingChanged": 6
+  },
+  "AMZN": {
+   "new": 10,
+   "retired": 7,
+   "newlyBroken": 11,
+   "ratingChanged": 8
+  },
+  "ANET": {
+   "new": 16,
+   "retired": 4,
+   "newlyBroken": 1,
+   "ratingChanged": 0
+  },
+  "ANT": {
+   "new": 14,
    "retired": 1,
-   "newlyBroken": 5,
+   "newlyBroken": 1,
    "ratingChanged": 1
   },
-  "CVS": {
-   "new": 2,
+  "AVGO": {
+   "new": 13,
+   "retired": 7,
+   "newlyBroken": 1,
+   "ratingChanged": 7
+  },
+  "AXP": {
+   "new": 1,
+   "retired": 4,
+   "newlyBroken": 0,
+   "ratingChanged": 14
+  },
+  "BA": {
+   "new": 7,
+   "retired": 3,
+   "newlyBroken": 3,
+   "ratingChanged": 5
+  },
+  "BAC": {
+   "new": 7,
+   "retired": 8,
+   "newlyBroken": 3,
+   "ratingChanged": 5
+  },
+  "BKNG": {
+   "new": 7,
+   "retired": 5,
+   "newlyBroken": 0,
+   "ratingChanged": 5
+  },
+  "BLK": {
+   "new": 8,
+   "retired": 6,
+   "newlyBroken": 2,
+   "ratingChanged": 9
+  },
+  "BMY": {
+   "new": 6,
+   "retired": 4,
+   "newlyBroken": 3,
+   "ratingChanged": 9
+  },
+  "BNY": {
+   "new": 6,
+   "retired": 5,
+   "newlyBroken": 2,
+   "ratingChanged": 9
+  },
+  "BRK.B": {
+   "new": 7,
+   "retired": 4,
+   "newlyBroken": 6,
+   "ratingChanged": 9
+  },
+  "C": {
+   "new": 9,
+   "retired": 7,
+   "newlyBroken": 1,
+   "ratingChanged": 7
+  },
+  "CAT": {
+   "new": 8,
+   "retired": 8,
+   "newlyBroken": 4,
+   "ratingChanged": 9
+  },
+  "CMCSA": {
+   "new": 7,
+   "retired": 6,
+   "newlyBroken": 11,
+   "ratingChanged": 12
+  },
+  "COF": {
+   "new": 7,
    "retired": 1,
    "newlyBroken": 0,
-   "ratingChanged": 1
+   "ratingChanged": 5
   },
-  "CVX": {
-   "new": 2,
-   "retired": 1,
+  "COP": {
+   "new": 5,
+   "retired": 4,
+   "newlyBroken": 3,
+   "ratingChanged": 9
+  },
+  "COST": {
+   "new": 12,
+   "retired": 7,
+   "newlyBroken": 3,
+   "ratingChanged": 9
+  },
+  "CRM": {
+   "new": 12,
+   "retired": 6,
+   "newlyBroken": 4,
+   "ratingChanged": 8
+  },
+  "CSCO": {
+   "new": 13,
+   "retired": 3,
    "newlyBroken": 1,
    "ratingChanged": 2
   },
+  "CVS": {
+   "new": 6,
+   "retired": 4,
+   "newlyBroken": 1,
+   "ratingChanged": 8
+  },
+  "CVX": {
+   "new": 8,
+   "retired": 7,
+   "newlyBroken": 2,
+   "ratingChanged": 16
+  },
   "DE": {
-   "new": 1,
-   "retired": 1,
-   "newlyBroken": 0,
-   "ratingChanged": 3
+   "new": 5,
+   "retired": 7,
+   "newlyBroken": 1,
+   "ratingChanged": 7
   },
   "DELL": {
-   "new": 1,
-   "retired": 1,
-   "newlyBroken": 1,
-   "ratingChanged": 1
+   "new": 12,
+   "retired": 5,
+   "newlyBroken": 2,
+   "ratingChanged": 4
   },
   "DHR": {
-   "new": 1,
-   "retired": 0,
-   "newlyBroken": 0,
+   "new": 11,
+   "retired": 7,
+   "newlyBroken": 10,
    "ratingChanged": 4
   },
   "DIS": {
-   "new": 1,
-   "retired": 0,
-   "newlyBroken": 2,
-   "ratingChanged": 3
+   "new": 16,
+   "retired": 3,
+   "newlyBroken": 4,
+   "ratingChanged": 1
   },
   "DUK": {
-   "new": 2,
-   "retired": 2,
-   "newlyBroken": 0,
-   "ratingChanged": 2
+   "new": 6,
+   "retired": 8,
+   "newlyBroken": 1,
+   "ratingChanged": 7
   },
   "EMR": {
-   "new": 3,
-   "retired": 2,
-   "newlyBroken": 1,
-   "ratingChanged": 2
+   "new": 2,
+   "retired": 5,
+   "newlyBroken": 0,
+   "ratingChanged": 11
+  },
+  "EWJ": {
+   "new": 262,
+   "retired": 0,
+   "newlyBroken": 0,
+   "ratingChanged": 0
   },
   "GD": {
-   "new": 1,
-   "retired": 1,
-   "newlyBroken": 0,
-   "ratingChanged": 2
+   "new": 10,
+   "retired": 9,
+   "newlyBroken": 6,
+   "ratingChanged": 11
   },
   "GE": {
-   "new": 0,
-   "retired": 0,
-   "newlyBroken": 1,
-   "ratingChanged": 4
+   "new": 9,
+   "retired": 6,
+   "newlyBroken": 8,
+   "ratingChanged": 8
   },
   "GEV": {
-   "new": 1,
-   "retired": 1,
-   "newlyBroken": 2,
+   "new": 9,
+   "retired": 5,
+   "newlyBroken": 0,
    "ratingChanged": 5
   },
   "GILD": {
-   "new": 2,
-   "retired": 2,
+   "new": 12,
+   "retired": 3,
    "newlyBroken": 2,
-   "ratingChanged": 3
+   "ratingChanged": 6
+  },
+  "GLD": {
+   "new": 327,
+   "retired": 0,
+   "newlyBroken": 0,
+   "ratingChanged": 0
   },
   "GOOGL": {
-   "new": 1,
-   "retired": 1,
+   "new": 7,
+   "retired": 5,
    "newlyBroken": 2,
-   "ratingChanged": 2
+   "ratingChanged": 7
   },
   "GS": {
-   "new": 1,
-   "retired": 3,
-   "newlyBroken": 1,
-   "ratingChanged": 3
+   "new": 10,
+   "retired": 6,
+   "newlyBroken": 0,
+   "ratingChanged": 7
   },
   "HD": {
-   "new": 3,
-   "retired": 3,
-   "newlyBroken": 1,
+   "new": 4,
+   "retired": 5,
+   "newlyBroken": 0,
+   "ratingChanged": 5
+  },
+  "IBIT": {
+   "new": 400,
+   "retired": 0,
+   "newlyBroken": 0,
    "ratingChanged": 0
   },
   "IBM": {
-   "new": 3,
-   "retired": 1,
-   "newlyBroken": 1,
+   "new": 7,
+   "retired": 6,
+   "newlyBroken": 3,
    "ratingChanged": 3
   },
   "INTC": {
-   "new": 3,
-   "retired": 3,
-   "newlyBroken": 0,
-   "ratingChanged": 1
-  },
-  "INTU": {
-   "new": 4,
-   "retired": 3,
-   "newlyBroken": 1,
-   "ratingChanged": 1
-  },
-  "ISRG": {
-   "new": 3,
-   "retired": 0,
-   "newlyBroken": 2,
-   "ratingChanged": 0
-  },
-  "JNJ": {
-   "new": 1,
-   "retired": 1,
-   "newlyBroken": 0,
-   "ratingChanged": 4
-  },
-  "JPM": {
-   "new": 3,
-   "retired": 3,
-   "newlyBroken": 0,
-   "ratingChanged": 5
-  },
-  "KO": {
-   "new": 0,
-   "retired": 0,
+   "new": 11,
+   "retired": 5,
    "newlyBroken": 1,
    "ratingChanged": 6
   },
-  "LIN": {
-   "new": 2,
-   "retired": 2,
+  "INTU": {
+   "new": 9,
+   "retired": 8,
+   "newlyBroken": 3,
+   "ratingChanged": 4
+  },
+  "ISRG": {
+   "new": 5,
+   "retired": 7,
+   "newlyBroken": 9,
+   "ratingChanged": 10
+  },
+  "ITB": {
+   "new": 298,
+   "retired": 0,
    "newlyBroken": 0,
-   "ratingChanged": 1
+   "ratingChanged": 0
+  },
+  "IWM": {
+   "new": 278,
+   "retired": 0,
+   "newlyBroken": 0,
+   "ratingChanged": 0
+  },
+  "JNJ": {
+   "new": 6,
+   "retired": 4,
+   "newlyBroken": 1,
+   "ratingChanged": 11
+  },
+  "JPM": {
+   "new": 6,
+   "retired": 6,
+   "newlyBroken": 3,
+   "ratingChanged": 8
+  },
+  "KO": {
+   "new": 8,
+   "retired": 5,
+   "newlyBroken": 3,
+   "ratingChanged": 8
+  },
+  "LIN": {
+   "new": 6,
+   "retired": 6,
+   "newlyBroken": 2,
+   "ratingChanged": 9
   },
   "LLY": {
-   "new": 3,
-   "retired": 1,
-   "newlyBroken": 2,
-   "ratingChanged": 1
+   "new": 11,
+   "retired": 3,
+   "newlyBroken": 3,
+   "ratingChanged": 10
   },
   "LMT": {
-   "new": 2,
-   "retired": 1,
-   "newlyBroken": 1,
-   "ratingChanged": 0
+   "new": 10,
+   "retired": 7,
+   "newlyBroken": 4,
+   "ratingChanged": 15
   },
   "LOW": {
-   "new": 2,
-   "retired": 3,
+   "new": 8,
+   "retired": 6,
    "newlyBroken": 1,
-   "ratingChanged": 0
+   "ratingChanged": 4
   },
   "LRCX": {
-   "new": 3,
-   "retired": 1,
-   "newlyBroken": 0,
+   "new": 9,
+   "retired": 7,
+   "newlyBroken": 4,
    "ratingChanged": 9
   },
   "MA": {
-   "new": 2,
-   "retired": 2,
-   "newlyBroken": 1,
-   "ratingChanged": 2
+   "new": 11,
+   "retired": 5,
+   "newlyBroken": 8,
+   "ratingChanged": 4
   },
   "MCD": {
-   "new": 1,
-   "retired": 1,
-   "newlyBroken": 0,
-   "ratingChanged": 3
+   "new": 5,
+   "retired": 6,
+   "newlyBroken": 2,
+   "ratingChanged": 14
   },
   "MDLZ": {
-   "new": 0,
-   "retired": 0,
-   "newlyBroken": 0,
-   "ratingChanged": 3
+   "new": 6,
+   "retired": 5,
+   "newlyBroken": 1,
+   "ratingChanged": 11
   },
   "MDT": {
-   "new": 1,
-   "retired": 2,
+   "new": 7,
+   "retired": 8,
    "newlyBroken": 1,
+   "ratingChanged": 7
+  },
+  "MELI": {
+   "new": 352,
+   "retired": 0,
+   "newlyBroken": 0,
    "ratingChanged": 0
   },
   "META": {
-   "new": 3,
-   "retired": 1,
-   "newlyBroken": 1,
-   "ratingChanged": 1
+   "new": 6,
+   "retired": 5,
+   "newlyBroken": 3,
+   "ratingChanged": 7
   },
   "MMM": {
-   "new": 3,
-   "retired": 2,
-   "newlyBroken": 1,
-   "ratingChanged": 1
+   "new": 8,
+   "retired": 4,
+   "newlyBroken": 2,
+   "ratingChanged": 7
   },
   "MO": {
-   "new": 2,
-   "retired": 2,
-   "newlyBroken": 2,
-   "ratingChanged": 1
+   "new": 8,
+   "retired": 6,
+   "newlyBroken": 1,
+   "ratingChanged": 8
   },
   "MRK": {
-   "new": 2,
-   "retired": 1,
-   "newlyBroken": 0,
-   "ratingChanged": 4
+   "new": 9,
+   "retired": 5,
+   "newlyBroken": 1,
+   "ratingChanged": 12
   },
   "MS": {
    "new": 3,
-   "retired": 2,
-   "newlyBroken": 0,
-   "ratingChanged": 5
+   "retired": 3,
+   "newlyBroken": 1,
+   "ratingChanged": 8
   },
   "MSFT": {
-   "new": 3,
-   "retired": 1,
-   "newlyBroken": 1,
-   "ratingChanged": 0
-  },
-  "MU": {
-   "new": 2,
-   "retired": 1,
-   "newlyBroken": 1,
-   "ratingChanged": 15
-  },
-  "NEE": {
-   "new": 3,
-   "retired": 3,
-   "newlyBroken": 0,
+   "new": 9,
+   "retired": 5,
+   "newlyBroken": 2,
    "ratingChanged": 3
   },
-  "NFLX": {
-   "new": 1,
-   "retired": 1,
+  "MU": {
+   "new": 13,
+   "retired": 7,
+   "newlyBroken": 2,
+   "ratingChanged": 14
+  },
+  "MUB": {
+   "new": 135,
+   "retired": 0,
    "newlyBroken": 0,
-   "ratingChanged": 4
+   "ratingChanged": 0
+  },
+  "NEE": {
+   "new": 7,
+   "retired": 6,
+   "newlyBroken": 2,
+   "ratingChanged": 10
+  },
+  "NFLX": {
+   "new": 11,
+   "retired": 4,
+   "newlyBroken": 12,
+   "ratingChanged": 6
   },
   "NVDA": {
-   "new": 3,
-   "retired": 1,
+   "new": 13,
+   "retired": 5,
    "newlyBroken": 2,
-   "ratingChanged": 0
+   "ratingChanged": 6
   },
   "ORCL": {
-   "new": 3,
-   "retired": 1,
-   "newlyBroken": 0,
-   "ratingChanged": 1
+   "new": 13,
+   "retired": 6,
+   "newlyBroken": 2,
+   "ratingChanged": 7
   },
   "PANW": {
-   "new": 4,
-   "retired": 1,
-   "newlyBroken": 4,
-   "ratingChanged": 0
+   "new": 10,
+   "retired": 4,
+   "newlyBroken": 0,
+   "ratingChanged": 2
   },
   "PEP": {
-   "new": 2,
-   "retired": 3,
-   "newlyBroken": 0,
-   "ratingChanged": 5
+   "new": 5,
+   "retired": 5,
+   "newlyBroken": 4,
+   "ratingChanged": 7
   },
   "PFE": {
    "new": 4,
    "retired": 3,
-   "newlyBroken": 0,
-   "ratingChanged": 2
+   "newlyBroken": 1,
+   "ratingChanged": 15
   },
   "PG": {
-   "new": 3,
-   "retired": 2,
-   "newlyBroken": 2,
-   "ratingChanged": 2
+   "new": 15,
+   "retired": 10,
+   "newlyBroken": 1,
+   "ratingChanged": 5
   },
   "PLTR": {
-   "new": 3,
-   "retired": 1,
-   "newlyBroken": 10,
-   "ratingChanged": 0
+   "new": 9,
+   "retired": 4,
+   "newlyBroken": 1,
+   "ratingChanged": 5
   },
   "PM": {
-   "new": 1,
-   "retired": 0,
-   "newlyBroken": 1,
-   "ratingChanged": 2
+   "new": 4,
+   "retired": 4,
+   "newlyBroken": 3,
+   "ratingChanged": 13
   },
   "QCOM": {
-   "new": 1,
-   "retired": 2,
-   "newlyBroken": 1,
-   "ratingChanged": 1
+   "new": 5,
+   "retired": 4,
+   "newlyBroken": 0,
+   "ratingChanged": 14
   },
   "QQQ": {
-   "new": 2,
-   "retired": 1,
+   "new": 6,
+   "retired": 4,
    "newlyBroken": 1,
-   "ratingChanged": 0
+   "ratingChanged": 5
   },
   "RTX": {
-   "new": 1,
-   "retired": 2,
-   "newlyBroken": 0,
-   "ratingChanged": 1
+   "new": 9,
+   "retired": 7,
+   "newlyBroken": 5,
+   "ratingChanged": 14
   },
   "SBUX": {
    "new": 3,
-   "retired": 2,
+   "retired": 6,
    "newlyBroken": 1,
-   "ratingChanged": 3
+   "ratingChanged": 6
+  },
+  "SCHD": {
+   "new": 269,
+   "retired": 0,
+   "newlyBroken": 0,
+   "ratingChanged": 0
   },
   "SCHW": {
-   "new": 1,
+   "new": 4,
+   "retired": 6,
+   "newlyBroken": 7,
+   "ratingChanged": 10
+  },
+  "SLV": {
+   "new": 448,
    "retired": 0,
    "newlyBroken": 0,
-   "ratingChanged": 1
+   "ratingChanged": 0
   },
   "SNDK": {
-   "new": 1,
-   "retired": 0,
-   "newlyBroken": 1,
-   "ratingChanged": 8
+   "new": 13,
+   "retired": 7,
+   "newlyBroken": 0,
+   "ratingChanged": 10
   },
   "SO": {
-   "new": 2,
-   "retired": 1,
+   "new": 3,
+   "retired": 5,
+   "newlyBroken": 2,
+   "ratingChanged": 11
+  },
+  "SOFI": {
+   "new": 404,
+   "retired": 0,
    "newlyBroken": 0,
-   "ratingChanged": 1
+   "ratingChanged": 0
   },
   "SPCX": {
-   "new": 2,
-   "retired": 3,
-   "newlyBroken": 0,
-   "ratingChanged": 3
+   "new": 6,
+   "retired": 6,
+   "newlyBroken": 1,
+   "ratingChanged": 11
   },
   "SPY": {
-   "new": 2,
-   "retired": 2,
-   "newlyBroken": 1,
-   "ratingChanged": 0
+   "new": 3,
+   "retired": 1,
+   "newlyBroken": 2,
+   "ratingChanged": 6
   },
   "T": {
-   "new": 5,
-   "retired": 3,
-   "newlyBroken": 9,
-   "ratingChanged": 1
+   "new": 6,
+   "retired": 5,
+   "newlyBroken": 4,
+   "ratingChanged": 9
   },
-  "TMO": {
-   "new": 4,
-   "retired": 3,
-   "newlyBroken": 0,
-   "ratingChanged": 3
-  },
-  "TMUS": {
-   "new": 3,
-   "retired": 2,
-   "newlyBroken": 2,
-   "ratingChanged": 1
-  },
-  "TSLA": {
-   "new": 0,
-   "retired": 1,
-   "newlyBroken": 1,
-   "ratingChanged": 2
-  },
-  "TSM": {
-   "new": 0,
+  "TLT": {
+   "new": 205,
    "retired": 0,
    "newlyBroken": 0,
-   "ratingChanged": 4
-  },
-  "TXN": {
-   "new": 4,
-   "retired": 5,
-   "newlyBroken": 5,
    "ratingChanged": 0
   },
-  "UBER": {
-   "new": 2,
-   "retired": 0,
+  "TMO": {
+   "new": 10,
+   "retired": 7,
+   "newlyBroken": 4,
+   "ratingChanged": 4
+  },
+  "TMUS": {
+   "new": 7,
+   "retired": 8,
+   "newlyBroken": 5,
+   "ratingChanged": 12
+  },
+  "TSLA": {
+   "new": 9,
+   "retired": 8,
+   "newlyBroken": 0,
+   "ratingChanged": 9
+  },
+  "TSM": {
+   "new": 10,
+   "retired": 7,
    "newlyBroken": 1,
-   "ratingChanged": 1
+   "ratingChanged": 16
+  },
+  "TXN": {
+   "new": 6,
+   "retired": 4,
+   "newlyBroken": 0,
+   "ratingChanged": 5
+  },
+  "UBER": {
+   "new": 6,
+   "retired": 2,
+   "newlyBroken": 3,
+   "ratingChanged": 8
   },
   "UNH": {
-   "new": 2,
-   "retired": 2,
-   "newlyBroken": 0,
-   "ratingChanged": 2
+   "new": 7,
+   "retired": 4,
+   "newlyBroken": 3,
+   "ratingChanged": 5
   },
   "UNP": {
-   "new": 0,
-   "retired": 0,
-   "newlyBroken": 0,
-   "ratingChanged": 3
+   "new": 9,
+   "retired": 7,
+   "newlyBroken": 3,
+   "ratingChanged": 11
   },
   "V": {
-   "new": 2,
-   "retired": 2,
-   "newlyBroken": 0,
-   "ratingChanged": 2
+   "new": 11,
+   "retired": 3,
+   "newlyBroken": 8,
+   "ratingChanged": 6
   },
   "VZ": {
-   "new": 3,
-   "retired": 4,
+   "new": 10,
+   "retired": 5,
    "newlyBroken": 5,
-   "ratingChanged": 2
+   "ratingChanged": 8
   },
   "WFC": {
-   "new": 3,
-   "retired": 2,
+   "new": 8,
+   "retired": 4,
    "newlyBroken": 1,
-   "ratingChanged": 2
+   "ratingChanged": 5
   },
   "WMT": {
-   "new": 2,
-   "retired": 2,
+   "new": 5,
+   "retired": 5,
+   "newlyBroken": 2,
+   "ratingChanged": 11
+  },
+  "XBI": {
+   "new": 306,
+   "retired": 0,
    "newlyBroken": 0,
-   "ratingChanged": 2
+   "ratingChanged": 0
+  },
+  "XLE": {
+   "new": 335,
+   "retired": 0,
+   "newlyBroken": 0,
+   "ratingChanged": 0
+  },
+  "XLF": {
+   "new": 232,
+   "retired": 0,
+   "newlyBroken": 0,
+   "ratingChanged": 0
+  },
+  "XLU": {
+   "new": 214,
+   "retired": 0,
+   "newlyBroken": 0,
+   "ratingChanged": 0
+  },
+  "XLV": {
+   "new": 287,
+   "retired": 0,
+   "newlyBroken": 0,
+   "ratingChanged": 0
   },
   "XOM": {
-   "new": 3,
-   "retired": 3,
-   "newlyBroken": 1,
-   "ratingChanged": 2
+   "new": 8,
+   "retired": 8,
+   "newlyBroken": 2,
+   "ratingChanged": 14
   }
  },
  "storms": {
-  "current": 527,
+  "current": 582,
   "previous": null,
   "note": "the previous dataset carries no storms surface, so no storm delta is claimed"
  }

@@ -1,10 +1,10 @@
 {
  "label": "Storms",
- "lensRelease": "2.2.4",
- "dataThrough": "2026-12-18",
- "date": "2026-12-18",
- "count": 527,
- "tickers": 100,
+ "lensRelease": "2.4.0",
+ "dataThrough": "2026-12-28",
+ "date": "2026-12-28",
+ "count": 582,
+ "tickers": 116,
  "storms": {
   "AAPL": [
    {
@@ -12,9 +12,9 @@
     "lower": 299.7,
     "upper": 357.12,
     "massS": 293,
-    "massR": 379,
+    "massR": 377,
     "bands": 30,
-    "levels": 169,
+    "levels": 165,
     "cat": 4
    },
    {
@@ -43,11 +43,11 @@
     "kind": "Volatility storm",
     "lower": 277.6,
     "upper": 297.25,
-    "massS": 114,
-    "massR": 112,
+    "massS": 123,
+    "massR": 130,
     "bands": 11,
-    "levels": 48,
-    "cat": 2
+    "levels": 51,
+    "cat": 3
    },
    {
     "kind": "Volatility storm",
@@ -63,10 +63,10 @@
     "kind": "Volatility storm",
     "lower": 241.2,
     "upper": 269.39,
-    "massS": 167,
-    "massR": 217,
+    "massS": 162,
+    "massR": 212,
     "bands": 18,
-    "levels": 93,
+    "levels": 91,
     "cat": 3
    },
    {
@@ -103,12 +103,22 @@
    },
    {
     "kind": "Volatility storm",
-    "lower": 92.49,
+    "lower": 115.03,
     "upper": 117.34,
-    "massS": 378,
-    "massR": 418,
-    "bands": 42,
-    "levels": 211,
+    "massS": 5,
+    "massR": 44,
+    "bands": 3,
+    "levels": 15,
+    "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 92.49,
+    "upper": 114.43,
+    "massS": 382,
+    "massR": 378,
+    "bands": 38,
+    "levels": 194,
     "cat": 4
    },
    {
@@ -135,22 +145,22 @@
    },
    {
     "kind": "Volatility storm",
-    "lower": 223.44,
+    "lower": 220.09,
     "upper": 252.0,
-    "massS": 112,
-    "massR": 84,
-    "bands": 18,
-    "levels": 70,
+    "massS": 128,
+    "massR": 105,
+    "bands": 20,
+    "levels": 80,
     "cat": 2
    },
    {
     "kind": "Volatility storm",
     "lower": 215.16,
-    "upper": 216.66,
-    "massS": 13,
-    "massR": 25,
-    "bands": 2,
-    "levels": 6,
+    "upper": 218.88,
+    "massS": 20,
+    "massR": 38,
+    "bands": 4,
+    "levels": 12,
     "cat": 1
    },
    {
@@ -227,10 +237,10 @@
     "kind": "Volatility storm",
     "lower": 129.25,
     "upper": 129.96,
-    "massS": 6,
+    "massS": 2,
     "massR": 7,
     "bands": 2,
-    "levels": 6,
+    "levels": 4,
     "cat": 1
    },
    {
@@ -248,9 +258,9 @@
    {
     "kind": "Volatility storm",
     "lower": 347.8,
-    "upper": 359.67,
+    "upper": 359.57,
     "massS": 24,
-    "massR": 49,
+    "massR": 52,
     "bands": 5,
     "levels": 19,
     "cat": 1
@@ -309,30 +319,20 @@
     "kind": "Volatility storm",
     "lower": 216.15,
     "upper": 280.38,
-    "massS": 393,
-    "massR": 388,
+    "massS": 392,
+    "massR": 384,
     "bands": 43,
-    "levels": 209,
+    "levels": 207,
     "cat": 4
    },
    {
     "kind": "Volatility storm",
-    "lower": 209.54,
+    "lower": 199.25,
     "upper": 214.49,
-    "massS": 18,
-    "massR": 10,
-    "bands": 4,
-    "levels": 14,
-    "cat": 1
-   },
-   {
-    "kind": "Volatility storm",
-    "lower": 201.85,
-    "upper": 208.42,
-    "massS": 16,
-    "massR": 18,
-    "bands": 5,
-    "levels": 13,
+    "massS": 47,
+    "massR": 44,
+    "bands": 11,
+    "levels": 41,
     "cat": 1
    }
   ],
@@ -340,11 +340,11 @@
    {
     "kind": "Forming storm",
     "lower": 620.68,
-    "upper": 629.98,
+    "upper": 629.0,
     "massS": 4,
-    "massR": 11,
-    "bands": 3,
-    "levels": 6,
+    "massR": 7,
+    "bands": 2,
+    "levels": 4,
     "cat": 1
    },
    {
@@ -352,9 +352,9 @@
     "lower": 609.22,
     "upper": 614.13,
     "massS": 4,
-    "massR": 7,
+    "massR": 5,
     "bands": 2,
-    "levels": 6,
+    "levels": 5,
     "cat": 1
    },
    {
@@ -391,10 +391,10 @@
     "kind": "Volatility storm",
     "lower": 456.78,
     "upper": 539.5,
-    "massS": 110,
+    "massS": 103,
     "massR": 118,
     "bands": 26,
-    "levels": 86,
+    "levels": 84,
     "cat": 2
    },
    {
@@ -449,23 +449,23 @@
    },
    {
     "kind": "Volatility storm",
-    "lower": 307.62,
+    "lower": 357.86,
     "upper": 370.07,
-    "massS": 142,
-    "massR": 143,
-    "bands": 27,
-    "levels": 108,
-    "cat": 3
+    "massS": 27,
+    "massR": 22,
+    "bands": 6,
+    "levels": 18,
+    "cat": 1
    },
    {
     "kind": "Volatility storm",
     "lower": 300.62,
-    "upper": 304.35,
-    "massS": 10,
-    "massR": 6,
-    "bands": 2,
-    "levels": 6,
-    "cat": 1
+    "upper": 356.0,
+    "massS": 126,
+    "massR": 139,
+    "bands": 25,
+    "levels": 104,
+    "cat": 3
    },
    {
     "kind": "Resistance storm",
@@ -491,7 +491,7 @@
     "kind": "Forming storm",
     "lower": 252.22,
     "upper": 253.58,
-    "massS": 5,
+    "massS": 6,
     "massR": 10,
     "bands": 2,
     "levels": 4,
@@ -544,9 +544,9 @@
     "lower": 567.0,
     "upper": 579.18,
     "massS": 3,
-    "massR": 20,
+    "massR": 17,
     "bands": 3,
-    "levels": 12,
+    "levels": 11,
     "cat": 1
    },
    {
@@ -564,17 +564,17 @@
     "lower": 512.82,
     "upper": 551.87,
     "massS": 37,
-    "massR": 101,
+    "massR": 103,
     "bands": 11,
     "levels": 46,
     "cat": 2
    },
    {
     "kind": "Volatility storm",
-    "lower": 491.12,
+    "lower": 490.21,
     "upper": 510.21,
-    "massS": 73,
-    "massR": 39,
+    "massS": 72,
+    "massR": 43,
     "bands": 7,
     "levels": 32,
     "cat": 2
@@ -583,10 +583,10 @@
     "kind": "Volatility storm",
     "lower": 446.5,
     "upper": 487.0,
-    "massS": 114,
-    "massR": 63,
+    "massS": 120,
+    "massR": 67,
     "bands": 16,
-    "levels": 57,
+    "levels": 60,
     "cat": 2
    },
    {
@@ -683,22 +683,12 @@
   "AMGN": [
    {
     "kind": "Volatility storm",
-    "lower": 474.4,
-    "upper": 488.53,
-    "massS": 5,
-    "massR": 88,
-    "bands": 4,
-    "levels": 21,
-    "cat": 1
-   },
-   {
-    "kind": "Volatility storm",
     "lower": 394.5,
-    "upper": 471.83,
-    "massS": 175,
-    "massR": 166,
-    "bands": 27,
-    "levels": 114,
+    "upper": 488.53,
+    "massS": 194,
+    "massR": 262,
+    "bands": 31,
+    "levels": 138,
     "cat": 3
    },
    {
@@ -715,32 +705,32 @@
     "kind": "Volatility storm",
     "lower": 312.38,
     "upper": 383.2,
-    "massS": 370,
-    "massR": 351,
+    "massS": 367,
+    "massR": 345,
     "bands": 34,
-    "levels": 171,
+    "levels": 169,
     "cat": 4
    }
   ],
   "AMT": [
    {
-    "kind": "Forming storm",
-    "lower": 201.01,
-    "upper": 202.71,
-    "massS": 11,
-    "massR": 10,
-    "bands": 2,
-    "levels": 4,
+    "kind": "Volatility storm",
+    "lower": 199.28,
+    "upper": 204.29,
+    "massS": 18,
+    "massR": 27,
+    "bands": 5,
+    "levels": 13,
     "cat": 1
    },
    {
     "kind": "Volatility storm",
     "lower": 162.4,
     "upper": 197.5,
-    "massS": 527,
-    "massR": 568,
+    "massS": 529,
+    "massR": 564,
     "bands": 32,
-    "levels": 220,
+    "levels": 218,
     "cat": 5
    }
   ],
@@ -749,14 +739,24 @@
     "kind": "Volatility storm",
     "lower": 199.14,
     "upper": 281.07,
-    "massS": 564,
-    "massR": 625,
-    "bands": 58,
-    "levels": 302,
+    "massS": 568,
+    "massR": 634,
+    "bands": 57,
+    "levels": 304,
     "cat": 5
    }
   ],
   "ANET": [
+   {
+    "kind": "Volatility storm",
+    "lower": 229.68,
+    "upper": 232.5,
+    "massS": 4,
+    "massR": 12,
+    "bands": 2,
+    "levels": 6,
+    "cat": 1
+   },
    {
     "kind": "Resistance storm",
     "lower": 214.89,
@@ -772,7 +772,7 @@
     "lower": 182.43,
     "upper": 210.18,
     "massS": 148,
-    "massR": 202,
+    "massR": 201,
     "bands": 24,
     "levels": 107,
     "cat": 3
@@ -791,10 +791,10 @@
     "kind": "Volatility storm",
     "lower": 147.31,
     "upper": 173.85,
-    "massS": 177,
+    "massS": 167,
     "massR": 117,
     "bands": 24,
-    "levels": 88,
+    "levels": 86,
     "cat": 3
    },
    {
@@ -835,10 +835,10 @@
     "kind": "Volatility storm",
     "lower": 304.29,
     "upper": 435.31,
-    "massS": 525,
-    "massR": 593,
+    "massS": 530,
+    "massR": 603,
     "bands": 59,
-    "levels": 291,
+    "levels": 297,
     "cat": 5
    },
    {
@@ -857,10 +857,10 @@
     "kind": "Volatility storm",
     "lower": 286.0,
     "upper": 387.49,
-    "massS": 580,
-    "massR": 639,
-    "bands": 48,
-    "levels": 274,
+    "massS": 588,
+    "massR": 645,
+    "bands": 47,
+    "levels": 271,
     "cat": 5
    }
   ],
@@ -869,10 +869,10 @@
     "kind": "Volatility storm",
     "lower": 199.49,
     "upper": 249.78,
-    "massS": 354,
-    "massR": 446,
+    "massS": 350,
+    "massR": 445,
     "bands": 39,
-    "levels": 207,
+    "levels": 205,
     "cat": 4
    },
    {
@@ -917,19 +917,19 @@
    },
    {
     "kind": "Volatility storm",
-    "lower": 160.51,
+    "lower": 158.92,
     "upper": 162.43,
-    "massS": 8,
-    "massR": 4,
-    "bands": 2,
-    "levels": 5,
+    "massS": 26,
+    "massR": 19,
+    "bands": 3,
+    "levels": 15,
     "cat": 1
    },
    {
     "kind": "Forming storm",
     "lower": 156.84,
     "upper": 157.31,
-    "massS": 4,
+    "massS": 6,
     "massR": 5,
     "bands": 2,
     "levels": 4,
@@ -942,30 +942,20 @@
     "lower": 60.7,
     "upper": 64.55,
     "massS": 87,
-    "massR": 133,
+    "massR": 123,
     "bands": 11,
-    "levels": 53,
+    "levels": 51,
     "cat": 2
    },
    {
     "kind": "Volatility storm",
-    "lower": 46.66,
-    "upper": 60.37,
-    "massS": 434,
-    "massR": 510,
-    "bands": 43,
-    "levels": 224,
-    "cat": 4
-   },
-   {
-    "kind": "Forming storm",
     "lower": 45.63,
-    "upper": 46.4,
-    "massS": 20,
-    "massR": 4,
-    "bands": 2,
-    "levels": 6,
-    "cat": 1
+    "upper": 60.37,
+    "massS": 462,
+    "massR": 520,
+    "bands": 46,
+    "levels": 231,
+    "cat": 4
    },
    {
     "kind": "Volatility storm",
@@ -1013,10 +1003,10 @@
     "kind": "Volatility storm",
     "lower": 146.04,
     "upper": 189.09,
-    "massS": 442,
-    "massR": 402,
-    "bands": 44,
-    "levels": 208,
+    "massS": 448,
+    "massR": 406,
+    "bands": 45,
+    "levels": 210,
     "cat": 4
    }
   ],
@@ -1035,10 +1025,10 @@
     "kind": "Volatility storm",
     "lower": 940.53,
     "upper": 1195.19,
-    "massS": 506,
-    "massR": 562,
-    "bands": 41,
-    "levels": 224,
+    "massS": 511,
+    "massR": 568,
+    "bands": 42,
+    "levels": 226,
     "cat": 5
    }
   ],
@@ -1057,11 +1047,11 @@
     "kind": "Volatility storm",
     "lower": 51.34,
     "upper": 64.39,
-    "massS": 521,
-    "massR": 470,
+    "massS": 527,
+    "massR": 479,
     "bands": 40,
-    "levels": 219,
-    "cat": 4
+    "levels": 221,
+    "cat": 5
    },
    {
     "kind": "Forming storm",
@@ -1099,17 +1089,17 @@
     "kind": "Volatility storm",
     "lower": 136.48,
     "upper": 165.69,
-    "massS": 342,
-    "massR": 393,
+    "massS": 337,
+    "massR": 403,
     "bands": 32,
-    "levels": 164,
+    "levels": 165,
     "cat": 4
    },
    {
     "kind": "Volatility storm",
     "lower": 9.88,
     "upper": 10.44,
-    "massS": 137,
+    "massS": 139,
     "massR": 184,
     "bands": 11,
     "levels": 53,
@@ -1131,11 +1121,11 @@
     "kind": "Volatility storm",
     "lower": 571.34,
     "upper": 592.0,
-    "massS": 27,
-    "massR": 69,
+    "massS": 34,
+    "massR": 83,
     "bands": 6,
-    "levels": 26,
-    "cat": 1
+    "levels": 30,
+    "cat": 2
    },
    {
     "kind": "Volatility storm",
@@ -1151,10 +1141,10 @@
     "kind": "Volatility storm",
     "lower": 462.1,
     "upper": 533.55,
-    "massS": 421,
-    "massR": 432,
+    "massS": 417,
+    "massR": 430,
     "bands": 24,
-    "levels": 158,
+    "levels": 157,
     "cat": 4
    }
   ],
@@ -1164,19 +1154,19 @@
     "lower": 143.56,
     "upper": 146.54,
     "massS": 3,
-    "massR": 32,
+    "massR": 29,
     "bands": 3,
-    "levels": 12,
+    "levels": 11,
     "cat": 1
    },
    {
     "kind": "Volatility storm",
     "lower": 101.46,
     "upper": 141.9,
-    "massS": 569,
-    "massR": 567,
-    "bands": 57,
-    "levels": 277,
+    "massS": 575,
+    "massR": 575,
+    "bands": 58,
+    "levels": 280,
     "cat": 5
    },
    {
@@ -1206,29 +1196,29 @@
     "lower": 946.83,
     "upper": 1004.87,
     "massS": 21,
-    "massR": 38,
+    "massR": 34,
     "bands": 9,
-    "levels": 24,
+    "levels": 22,
     "cat": 1
    },
    {
     "kind": "Volatility storm",
     "lower": 887.91,
     "upper": 938.18,
-    "massS": 44,
+    "massS": 42,
     "massR": 95,
     "bands": 9,
-    "levels": 39,
+    "levels": 38,
     "cat": 2
    },
    {
     "kind": "Volatility storm",
     "lower": 781.49,
     "upper": 881.95,
-    "massS": 192,
+    "massS": 190,
     "massR": 175,
     "bands": 22,
-    "levels": 102,
+    "levels": 101,
     "cat": 3
    },
    {
@@ -1285,10 +1275,10 @@
     "kind": "Volatility storm",
     "lower": 544.65,
     "upper": 633.23,
-    "massS": 128,
-    "massR": 158,
+    "massS": 139,
+    "massR": 168,
     "bands": 25,
-    "levels": 100,
+    "levels": 104,
     "cat": 3
    },
    {
@@ -1327,10 +1317,10 @@
     "kind": "Volatility storm",
     "lower": 20.48,
     "upper": 29.52,
-    "massS": 517,
-    "massR": 500,
+    "massS": 531,
+    "massR": 499,
     "bands": 61,
-    "levels": 274,
+    "levels": 275,
     "cat": 5
    }
   ],
@@ -1347,22 +1337,22 @@
    },
    {
     "kind": "Volatility storm",
-    "lower": 172.45,
+    "lower": 170.68,
     "upper": 250.0,
-    "massS": 602,
-    "massR": 627,
-    "bands": 61,
-    "levels": 298,
+    "massS": 598,
+    "massR": 636,
+    "bands": 62,
+    "levels": 302,
     "cat": 5
    },
    {
     "kind": "Volatility storm",
     "lower": 168.1,
     "upper": 169.59,
-    "massS": 14,
+    "massS": 26,
     "massR": 4,
     "bands": 2,
-    "levels": 6,
+    "levels": 7,
     "cat": 1
    }
   ],
@@ -1391,10 +1381,10 @@
     "kind": "Volatility storm",
     "lower": 101.52,
     "upper": 144.27,
-    "massS": 463,
-    "massR": 511,
-    "bands": 59,
-    "levels": 277,
+    "massS": 470,
+    "massR": 516,
+    "bands": 60,
+    "levels": 278,
     "cat": 4
    },
    {
@@ -1423,10 +1413,10 @@
     "kind": "Volatility storm",
     "lower": 844.06,
     "upper": 1123.67,
-    "massS": 562,
-    "massR": 620,
+    "massS": 573,
+    "massR": 624,
     "bands": 47,
-    "levels": 266,
+    "levels": 271,
     "cat": 5
    }
   ],
@@ -1466,9 +1456,9 @@
     "lower": 165.71,
     "upper": 211.34,
     "massS": 289,
-    "massR": 318,
+    "massR": 312,
     "bands": 40,
-    "levels": 158,
+    "levels": 157,
     "cat": 4
    },
    {
@@ -1483,32 +1473,22 @@
    },
    {
     "kind": "Volatility storm",
-    "lower": 161.4,
-    "upper": 162.37,
-    "massS": 19,
-    "massR": 3,
-    "bands": 2,
-    "levels": 7,
-    "cat": 1
-   },
-   {
-    "kind": "Volatility storm",
     "lower": 159.55,
-    "upper": 160.5,
-    "massS": 5,
-    "massR": 7,
-    "bands": 2,
-    "levels": 5,
-    "cat": 1
-   },
-   {
-    "kind": "Volatility storm",
-    "lower": 153.53,
-    "upper": 158.46,
-    "massS": 27,
+    "upper": 162.37,
+    "massS": 21,
     "massR": 16,
     "bands": 4,
-    "levels": 14,
+    "levels": 13,
+    "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 152.72,
+    "upper": 158.46,
+    "massS": 36,
+    "massR": 22,
+    "bands": 6,
+    "levels": 21,
     "cat": 1
    },
    {
@@ -1524,6 +1504,26 @@
   ],
   "CSCO": [
    {
+    "kind": "Resistance storm",
+    "lower": 132.32,
+    "upper": 133.97,
+    "massS": 0,
+    "massR": 21,
+    "bands": 2,
+    "levels": 5,
+    "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 128.22,
+    "upper": 131.66,
+    "massS": 10,
+    "massR": 19,
+    "bands": 4,
+    "levels": 13,
+    "cat": 1
+   },
+   {
     "kind": "Volatility storm",
     "lower": 124.14,
     "upper": 124.92,
@@ -1537,17 +1537,17 @@
     "kind": "Volatility storm",
     "lower": 103.14,
     "upper": 123.16,
-    "massS": 286,
+    "massS": 280,
     "massR": 276,
     "bands": 30,
-    "levels": 146,
+    "levels": 145,
     "cat": 4
    },
    {
     "kind": "Volatility storm",
     "lower": 98.5,
     "upper": 101.41,
-    "massS": 13,
+    "massS": 14,
     "massR": 17,
     "bands": 4,
     "levels": 13,
@@ -1620,29 +1620,29 @@
     "lower": 104.31,
     "upper": 108.97,
     "massS": 29,
-    "massR": 85,
+    "massR": 78,
     "bands": 7,
-    "levels": 29,
+    "levels": 28,
     "cat": 2
    },
    {
     "kind": "Volatility storm",
     "lower": 99.81,
     "upper": 103.75,
-    "massS": 36,
+    "massS": 33,
     "massR": 19,
     "bands": 5,
-    "levels": 20,
+    "levels": 19,
     "cat": 1
    },
    {
     "kind": "Volatility storm",
     "lower": 70.21,
     "upper": 99.22,
-    "massS": 495,
-    "massR": 534,
+    "massS": 507,
+    "massR": 544,
     "bands": 56,
-    "levels": 263,
+    "levels": 267,
     "cat": 5
    },
    {
@@ -1661,27 +1661,27 @@
     "kind": "Volatility storm",
     "lower": 173.75,
     "upper": 229.04,
-    "massS": 430,
-    "massR": 471,
+    "massS": 437,
+    "massR": 475,
     "bands": 46,
-    "levels": 224,
+    "levels": 226,
     "cat": 4
    },
    {
     "kind": "Volatility storm",
     "lower": 162.7,
     "upper": 172.77,
-    "massS": 60,
+    "massS": 58,
     "massR": 59,
     "bands": 10,
-    "levels": 36,
+    "levels": 35,
     "cat": 2
    },
    {
     "kind": "Volatility storm",
     "lower": 145.47,
     "upper": 161.77,
-    "massS": 100,
+    "massS": 106,
     "massR": 83,
     "bands": 13,
     "levels": 49,
@@ -1693,10 +1693,10 @@
     "kind": "Volatility storm",
     "lower": 545.32,
     "upper": 708.2,
-    "massS": 429,
-    "massR": 476,
+    "massS": 433,
+    "massR": 472,
     "bands": 42,
-    "levels": 226,
+    "levels": 224,
     "cat": 4
    },
    {
@@ -1796,9 +1796,9 @@
     "lower": 446.91,
     "upper": 464.81,
     "massS": 26,
-    "massR": 37,
+    "massR": 33,
     "bands": 7,
-    "levels": 25,
+    "levels": 24,
     "cat": 1
    },
    {
@@ -1825,10 +1825,10 @@
     "kind": "Volatility storm",
     "lower": 390.11,
     "upper": 396.52,
-    "massS": 39,
+    "massS": 33,
     "massR": 4,
     "bands": 3,
-    "levels": 10,
+    "levels": 9,
     "cat": 1
    },
    {
@@ -1842,43 +1842,43 @@
     "cat": 1
    },
    {
-    "kind": "Support storm",
-    "lower": 364.17,
+    "kind": "Forming storm",
+    "lower": 360.9,
     "upper": 369.66,
-    "massS": 18,
-    "massR": 0,
-    "bands": 2,
-    "levels": 6,
+    "massS": 15,
+    "massR": 8,
+    "bands": 3,
+    "levels": 9,
     "cat": 1
    },
    {
     "kind": "Forming storm",
-    "lower": 350.36,
-    "upper": 362.17,
-    "massS": 12,
-    "massR": 17,
+    "lower": 349.49,
+    "upper": 358.88,
+    "massS": 17,
+    "massR": 15,
     "bands": 4,
-    "levels": 13,
+    "levels": 14,
     "cat": 1
    },
    {
     "kind": "Volatility storm",
     "lower": 344.39,
     "upper": 347.06,
-    "massS": 2,
+    "massS": 7,
     "massR": 2,
     "bands": 2,
-    "levels": 4,
+    "levels": 5,
     "cat": 1
    },
    {
     "kind": "Volatility storm",
     "lower": 333.5,
     "upper": 337.0,
-    "massS": 7,
+    "massS": 11,
     "massR": 9,
     "bands": 2,
-    "levels": 6,
+    "levels": 7,
     "cat": 1
    },
    {
@@ -2037,10 +2037,10 @@
     "kind": "Volatility storm",
     "lower": 169.88,
     "upper": 242.8,
-    "massS": 605,
-    "massR": 633,
-    "bands": 58,
-    "levels": 299,
+    "massS": 611,
+    "massR": 640,
+    "bands": 59,
+    "levels": 304,
     "cat": 5
    },
    {
@@ -2058,31 +2058,21 @@
    {
     "kind": "Volatility storm",
     "lower": 130.95,
-    "upper": 131.9,
-    "massS": 9,
-    "massR": 10,
-    "bands": 2,
-    "levels": 6,
+    "upper": 136.63,
+    "massS": 18,
+    "massR": 48,
+    "bands": 7,
+    "levels": 23,
     "cat": 1
    },
    {
     "kind": "Volatility storm",
-    "lower": 128.72,
-    "upper": 129.91,
-    "massS": 6,
-    "massR": 12,
-    "bands": 2,
-    "levels": 5,
-    "cat": 1
-   },
-   {
-    "kind": "Forming storm",
     "lower": 126.28,
-    "upper": 127.48,
-    "massS": 7,
-    "massR": 15,
-    "bands": 2,
-    "levels": 6,
+    "upper": 129.91,
+    "massS": 18,
+    "massR": 27,
+    "bands": 5,
+    "levels": 14,
     "cat": 1
    },
    {
@@ -2099,10 +2089,10 @@
     "kind": "Volatility storm",
     "lower": 94.19,
     "upper": 118.59,
-    "massS": 478,
-    "massR": 479,
+    "massS": 473,
+    "massR": 477,
     "bands": 38,
-    "levels": 227,
+    "levels": 226,
     "cat": 4
    }
   ],
@@ -2111,10 +2101,10 @@
     "kind": "Volatility storm",
     "lower": 112.07,
     "upper": 134.49,
-    "massS": 537,
-    "massR": 590,
+    "massS": 536,
+    "massR": 594,
     "bands": 31,
-    "levels": 203,
+    "levels": 201,
     "cat": 5
    }
   ],
@@ -2133,10 +2123,10 @@
     "kind": "Volatility storm",
     "lower": 125.3,
     "upper": 167.03,
-    "massS": 545,
-    "massR": 598,
+    "massS": 548,
+    "massR": 597,
     "bands": 50,
-    "levels": 262,
+    "levels": 259,
     "cat": 5
    },
    {
@@ -2150,15 +2140,27 @@
     "cat": 1
    }
   ],
+  "EWJ": [
+   {
+    "kind": "Volatility storm",
+    "lower": 79.47,
+    "upper": 99.98,
+    "massS": 531,
+    "massR": 586,
+    "bands": 40,
+    "levels": 245,
+    "cat": 5
+   }
+  ],
   "GD": [
    {
     "kind": "Volatility storm",
     "lower": 322.0,
     "upper": 400.0,
-    "massS": 511,
-    "massR": 580,
+    "massS": 514,
+    "massR": 586,
     "bands": 36,
-    "levels": 222,
+    "levels": 223,
     "cat": 5
    },
    {
@@ -2177,10 +2179,10 @@
     "kind": "Volatility storm",
     "lower": 275.8,
     "upper": 380.29,
-    "massS": 531,
-    "massR": 595,
+    "massS": 536,
+    "massR": 599,
     "bands": 54,
-    "levels": 290,
+    "levels": 293,
     "cat": 5
    }
   ],
@@ -2199,20 +2201,20 @@
     "kind": "Volatility storm",
     "lower": 853.34,
     "upper": 1125.43,
-    "massS": 342,
-    "massR": 382,
+    "massS": 334,
+    "massR": 378,
     "bands": 46,
-    "levels": 201,
+    "levels": 198,
     "cat": 4
    },
    {
     "kind": "Volatility storm",
     "lower": 770.0,
     "upper": 846.0,
-    "massS": 87,
-    "massR": 86,
-    "bands": 15,
-    "levels": 52,
+    "massS": 100,
+    "massR": 98,
+    "bands": 16,
+    "levels": 59,
     "cat": 2
    },
    {
@@ -2302,30 +2304,72 @@
     "lower": 165.7,
     "upper": 176.58,
     "massS": 69,
-    "massR": 79,
+    "massR": 83,
     "bands": 10,
     "levels": 41,
     "cat": 2
    },
    {
     "kind": "Volatility storm",
-    "lower": 155.37,
-    "upper": 160.83,
-    "massS": 16,
-    "massR": 53,
-    "bands": 5,
-    "levels": 20,
+    "lower": 162.96,
+    "upper": 164.8,
+    "massS": 11,
+    "massR": 6,
+    "bands": 2,
+    "levels": 9,
+    "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 158.53,
+    "upper": 162.01,
+    "massS": 7,
+    "massR": 18,
+    "bands": 3,
+    "levels": 11,
     "cat": 1
    },
    {
     "kind": "Volatility storm",
     "lower": 116.88,
-    "upper": 154.32,
-    "massS": 470,
-    "massR": 515,
-    "bands": 46,
-    "levels": 242,
+    "upper": 157.65,
+    "massS": 484,
+    "massR": 552,
+    "bands": 49,
+    "levels": 256,
+    "cat": 5
+   }
+  ],
+  "GLD": [
+   {
+    "kind": "Volatility storm",
+    "lower": 448.0,
+    "upper": 483.9,
+    "massS": 54,
+    "massR": 69,
+    "bands": 13,
+    "levels": 45,
+    "cat": 2
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 351.4,
+    "upper": 445.53,
+    "massS": 429,
+    "massR": 425,
+    "bands": 40,
+    "levels": 218,
     "cat": 4
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 328.35,
+    "upper": 343.27,
+    "massS": 48,
+    "massR": 30,
+    "bands": 7,
+    "levels": 30,
+    "cat": 1
    }
   ],
   "GOOGL": [
@@ -2334,29 +2378,29 @@
     "lower": 372.33,
     "upper": 399.85,
     "massS": 40,
-    "massR": 90,
+    "massR": 86,
     "bands": 9,
-    "levels": 36,
+    "levels": 35,
     "cat": 2
    },
    {
     "kind": "Volatility storm",
     "lower": 293.69,
     "upper": 369.48,
-    "massS": 438,
-    "massR": 469,
+    "massS": 435,
+    "massR": 475,
     "bands": 40,
-    "levels": 216,
+    "levels": 215,
     "cat": 4
    },
    {
     "kind": "Volatility storm",
     "lower": 273.62,
     "upper": 292.15,
-    "massS": 68,
-    "massR": 52,
+    "massS": 83,
+    "massR": 59,
     "bands": 12,
-    "levels": 41,
+    "levels": 45,
     "cat": 2
    },
    {
@@ -2375,10 +2419,10 @@
     "kind": "Volatility storm",
     "lower": 996.97,
     "upper": 1106.66,
-    "massS": 141,
-    "massR": 179,
+    "massS": 133,
+    "massR": 173,
     "bands": 18,
-    "levels": 90,
+    "levels": 88,
     "cat": 3
    },
    {
@@ -2395,10 +2439,10 @@
     "kind": "Volatility storm",
     "lower": 766.54,
     "upper": 859.77,
-    "massS": 169,
-    "massR": 110,
+    "massS": 177,
+    "massR": 120,
     "bands": 18,
-    "levels": 77,
+    "levels": 83,
     "cat": 3
    }
   ],
@@ -2417,10 +2461,10 @@
     "kind": "Volatility storm",
     "lower": 306.0,
     "upper": 363.65,
-    "massS": 428,
-    "massR": 430,
+    "massS": 432,
+    "massR": 434,
     "bands": 30,
-    "levels": 192,
+    "levels": 191,
     "cat": 4
    },
    {
@@ -2434,26 +2478,88 @@
     "cat": 2
    }
   ],
-  "IBM": [
+  "IBIT": [
    {
     "kind": "Volatility storm",
-    "lower": 286.91,
-    "upper": 316.64,
-    "massS": 130,
-    "massR": 181,
-    "bands": 15,
-    "levels": 77,
-    "cat": 3
+    "lower": 61.08,
+    "upper": 61.58,
+    "massS": 8,
+    "massR": 11,
+    "bands": 2,
+    "levels": 4,
+    "cat": 1
    },
    {
     "kind": "Volatility storm",
-    "lower": 276.48,
-    "upper": 285.1,
-    "massS": 19,
-    "massR": 32,
-    "bands": 5,
-    "levels": 20,
+    "lower": 34.02,
+    "upper": 54.08,
+    "massS": 513,
+    "massR": 513,
+    "bands": 76,
+    "levels": 328,
+    "cat": 5
+   },
+   {
+    "kind": "Forming storm",
+    "lower": 32.84,
+    "upper": 33.67,
+    "massS": 38,
+    "massR": 2,
+    "bands": 3,
+    "levels": 10,
     "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 27.09,
+    "upper": 27.32,
+    "massS": 6,
+    "massR": 3,
+    "bands": 2,
+    "levels": 4,
+    "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 26.6,
+    "upper": 26.82,
+    "massS": 7,
+    "massR": 10,
+    "bands": 2,
+    "levels": 5,
+    "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 25.69,
+    "upper": 26.27,
+    "massS": 16,
+    "massR": 4,
+    "bands": 4,
+    "levels": 9,
+    "cat": 1
+   },
+   {
+    "kind": "Support storm",
+    "lower": 24.96,
+    "upper": 25.4,
+    "massS": 7,
+    "massR": 0,
+    "bands": 2,
+    "levels": 5,
+    "cat": 1
+   }
+  ],
+  "IBM": [
+   {
+    "kind": "Volatility storm",
+    "lower": 276.48,
+    "upper": 316.64,
+    "massS": 160,
+    "massR": 218,
+    "bands": 20,
+    "levels": 99,
+    "cat": 3
    },
    {
     "kind": "Volatility storm",
@@ -2482,7 +2588,7 @@
     "lower": 124.73,
     "upper": 128.7,
     "massS": 9,
-    "massR": 33,
+    "massR": 32,
     "bands": 4,
     "levels": 14,
     "cat": 1
@@ -2522,29 +2628,29 @@
     "lower": 105.97,
     "upper": 109.61,
     "massS": 17,
-    "massR": 40,
+    "massR": 37,
     "bands": 5,
-    "levels": 19,
+    "levels": 18,
     "cat": 1
    },
    {
     "kind": "Volatility storm",
     "lower": 97.67,
     "upper": 105.24,
-    "massS": 58,
+    "massS": 56,
     "massR": 47,
     "bands": 12,
-    "levels": 46,
+    "levels": 45,
     "cat": 2
    },
    {
     "kind": "Volatility storm",
     "lower": 86.94,
     "upper": 96.92,
-    "massS": 78,
+    "massS": 74,
     "massR": 71,
     "bands": 17,
-    "levels": 58,
+    "levels": 57,
     "cat": 2
    },
    {
@@ -2589,32 +2695,22 @@
    },
    {
     "kind": "Volatility storm",
-    "lower": 58.38,
-    "upper": 60.2,
-    "massS": 9,
-    "massR": 26,
-    "bands": 5,
-    "levels": 16,
-    "cat": 1
-   },
-   {
-    "kind": "Volatility storm",
-    "lower": 55.8,
-    "upper": 57.68,
-    "massS": 15,
-    "massR": 22,
-    "bands": 6,
-    "levels": 18,
+    "lower": 58.18,
+    "upper": 60.95,
+    "massS": 13,
+    "massR": 36,
+    "bands": 7,
+    "levels": 24,
     "cat": 1
    },
    {
     "kind": "Volatility storm",
     "lower": 54.08,
-    "upper": 55.22,
-    "massS": 15,
-    "massR": 21,
-    "bands": 4,
-    "levels": 11,
+    "upper": 57.61,
+    "massS": 41,
+    "massR": 44,
+    "bands": 10,
+    "levels": 32,
     "cat": 1
    },
    {
@@ -2731,7 +2827,7 @@
     "kind": "Volatility storm",
     "lower": 35.67,
     "upper": 36.49,
-    "massS": 17,
+    "massS": 18,
     "massR": 10,
     "bands": 3,
     "levels": 9,
@@ -2834,19 +2930,19 @@
     "lower": 298.45,
     "upper": 351.59,
     "massS": 190,
-    "massR": 153,
+    "massR": 151,
     "bands": 28,
-    "levels": 115,
+    "levels": 114,
     "cat": 3
    },
    {
     "kind": "Volatility storm",
     "lower": 262.32,
     "upper": 296.7,
-    "massS": 162,
-    "massR": 125,
+    "massS": 169,
+    "massR": 136,
     "bands": 21,
-    "levels": 89,
+    "levels": 91,
     "cat": 3
    }
   ],
@@ -2865,10 +2961,10 @@
     "kind": "Volatility storm",
     "lower": 387.29,
     "upper": 506.52,
-    "massS": 444,
-    "massR": 435,
+    "massS": 452,
+    "massR": 440,
     "bands": 47,
-    "levels": 228,
+    "levels": 227,
     "cat": 4
    },
    {
@@ -2885,10 +2981,54 @@
     "kind": "Volatility storm",
     "lower": 340.55,
     "upper": 351.94,
-    "massS": 40,
+    "massS": 35,
     "massR": 4,
     "bands": 4,
-    "levels": 15,
+    "levels": 14,
+    "cat": 1
+   }
+  ],
+  "ITB": [
+   {
+    "kind": "Volatility storm",
+    "lower": 82.08,
+    "upper": 112.82,
+    "massS": 559,
+    "massR": 595,
+    "bands": 54,
+    "levels": 290,
+    "cat": 5
+   }
+  ],
+  "IWM": [
+   {
+    "kind": "Volatility storm",
+    "lower": 242.24,
+    "upper": 305.18,
+    "massS": 515,
+    "massR": 598,
+    "bands": 39,
+    "levels": 246,
+    "cat": 5
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 235.08,
+    "upper": 240.38,
+    "massS": 18,
+    "massR": 22,
+    "bands": 4,
+    "levels": 11,
+    "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 228.9,
+    "upper": 232.43,
+    "massS": 18,
+    "massR": 11,
+    "bands": 3,
+    "levels": 8,
     "cat": 1
    }
   ],
@@ -2897,10 +3037,10 @@
     "kind": "Volatility storm",
     "lower": 218.1,
     "upper": 283.25,
-    "massS": 488,
-    "massR": 560,
+    "massS": 485,
+    "massR": 564,
     "bands": 45,
-    "levels": 226,
+    "levels": 228,
     "cat": 5
    },
    {
@@ -2929,8 +3069,8 @@
     "kind": "Volatility storm",
     "lower": 279.1,
     "upper": 363.57,
-    "massS": 621,
-    "massR": 652,
+    "massS": 619,
+    "massR": 657,
     "bands": 44,
     "levels": 267,
     "cat": 5
@@ -2941,10 +3081,10 @@
     "kind": "Volatility storm",
     "lower": 74.07,
     "upper": 100.56,
-    "massS": 468,
-    "massR": 546,
+    "massS": 477,
+    "massR": 548,
     "bands": 50,
-    "levels": 247,
+    "levels": 250,
     "cat": 5
    },
    {
@@ -2963,8 +3103,8 @@
     "kind": "Volatility storm",
     "lower": 404.27,
     "upper": 544.11,
-    "massS": 591,
-    "massR": 657,
+    "massS": 601,
+    "massR": 650,
     "bands": 48,
     "levels": 261,
     "cat": 5
@@ -2975,11 +3115,21 @@
     "kind": "Volatility storm",
     "lower": 1307.92,
     "upper": 1460.0,
-    "massS": 74,
-    "massR": 132,
-    "bands": 14,
-    "levels": 56,
+    "massS": 81,
+    "massR": 149,
+    "bands": 15,
+    "levels": 64,
     "cat": 2
+   },
+   {
+    "kind": "Forming storm",
+    "lower": 1292.65,
+    "upper": 1299.43,
+    "massS": 3,
+    "massR": 15,
+    "bands": 2,
+    "levels": 6,
+    "cat": 1
    },
    {
     "kind": "Volatility storm",
@@ -2995,10 +3145,10 @@
     "kind": "Volatility storm",
     "lower": 957.69,
     "upper": 1251.25,
-    "massS": 399,
-    "massR": 483,
+    "massS": 393,
+    "massR": 480,
     "bands": 44,
-    "levels": 214,
+    "levels": 213,
     "cat": 4
    },
    {
@@ -3017,10 +3167,10 @@
     "kind": "Volatility storm",
     "lower": 465.0,
     "upper": 663.55,
-    "massS": 523,
-    "massR": 562,
+    "massS": 534,
+    "massR": 573,
     "bands": 61,
-    "levels": 296,
+    "levels": 299,
     "cat": 5
    },
    {
@@ -3049,10 +3199,10 @@
     "kind": "Volatility storm",
     "lower": 191.31,
     "upper": 263.61,
-    "massS": 517,
-    "massR": 513,
+    "massS": 519,
+    "massR": 515,
     "bands": 54,
-    "levels": 262,
+    "levels": 264,
     "cat": 5
    },
    {
@@ -3080,11 +3230,11 @@
    {
     "kind": "Volatility storm",
     "lower": 364.81,
-    "upper": 369.95,
+    "upper": 368.77,
     "massS": 6,
-    "massR": 9,
-    "bands": 3,
-    "levels": 6,
+    "massR": 6,
+    "bands": 2,
+    "levels": 4,
     "cat": 1
    },
    {
@@ -3101,20 +3251,20 @@
     "kind": "Volatility storm",
     "lower": 305.36,
     "upper": 338.88,
-    "massS": 91,
+    "massS": 88,
     "massR": 132,
     "bands": 17,
-    "levels": 76,
+    "levels": 75,
     "cat": 2
    },
    {
     "kind": "Volatility storm",
     "lower": 283.14,
     "upper": 303.83,
-    "massS": 72,
+    "massS": 70,
     "massR": 41,
     "bands": 11,
-    "levels": 43,
+    "levels": 42,
     "cat": 2
    },
    {
@@ -3191,30 +3341,30 @@
     "kind": "Volatility storm",
     "lower": 194.08,
     "upper": 195.36,
-    "massS": 18,
-    "massR": 4,
+    "massS": 17,
+    "massR": 7,
     "bands": 2,
-    "levels": 7,
+    "levels": 8,
     "cat": 1
    },
    {
     "kind": "Volatility storm",
     "lower": 181.77,
-    "upper": 185.5,
+    "upper": 186.75,
     "massS": 20,
-    "massR": 5,
-    "bands": 3,
-    "levels": 11,
+    "massR": 11,
+    "bands": 4,
+    "levels": 14,
     "cat": 1
    },
    {
     "kind": "Volatility storm",
     "lower": 173.58,
-    "upper": 177.8,
-    "massS": 23,
-    "massR": 17,
-    "bands": 4,
-    "levels": 14,
+    "upper": 180.72,
+    "massS": 36,
+    "massR": 29,
+    "bands": 6,
+    "levels": 19,
     "cat": 1
    },
    {
@@ -3263,20 +3413,20 @@
     "kind": "Volatility storm",
     "lower": 629.0,
     "upper": 681.99,
-    "massS": 80,
-    "massR": 113,
-    "bands": 13,
-    "levels": 51,
+    "massS": 89,
+    "massR": 120,
+    "bands": 14,
+    "levels": 58,
     "cat": 2
    },
    {
     "kind": "Volatility storm",
     "lower": 477.68,
     "upper": 625.08,
-    "massS": 526,
-    "massR": 543,
+    "massS": 521,
+    "massR": 538,
     "bands": 45,
-    "levels": 245,
+    "levels": 242,
     "cat": 5
    }
   ],
@@ -3305,9 +3455,9 @@
     "kind": "Volatility storm",
     "lower": 259.85,
     "upper": 292.51,
-    "massS": 282,
-    "massR": 283,
-    "bands": 20,
+    "massS": 286,
+    "massR": 290,
+    "bands": 21,
     "levels": 124,
     "cat": 4
    },
@@ -3357,10 +3507,10 @@
     "kind": "Volatility storm",
     "lower": 53.44,
     "upper": 69.12,
-    "massS": 565,
-    "massR": 630,
+    "massS": 577,
+    "massR": 634,
     "bands": 44,
-    "levels": 258,
+    "levels": 259,
     "cat": 5
    }
   ],
@@ -3369,10 +3519,10 @@
     "kind": "Volatility storm",
     "lower": 78.14,
     "upper": 104.49,
-    "massS": 568,
-    "massR": 576,
+    "massS": 575,
+    "massR": 577,
     "bands": 49,
-    "levels": 271,
+    "levels": 270,
     "cat": 5
    },
    {
@@ -3386,14 +3536,66 @@
     "cat": 1
    }
   ],
+  "MELI": [
+   {
+    "kind": "Volatility storm",
+    "lower": 2332.73,
+    "upper": 2345.0,
+    "massS": 9,
+    "massR": 11,
+    "bands": 2,
+    "levels": 5,
+    "cat": 1
+   },
+   {
+    "kind": "Forming storm",
+    "lower": 2266.35,
+    "upper": 2302.46,
+    "massS": 5,
+    "massR": 5,
+    "bands": 2,
+    "levels": 4,
+    "cat": 1
+   },
+   {
+    "kind": "Forming storm",
+    "lower": 2184.9,
+    "upper": 2226.68,
+    "massS": 6,
+    "massR": 20,
+    "bands": 3,
+    "levels": 11,
+    "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 1452.28,
+    "upper": 2138.0,
+    "massS": 623,
+    "massR": 580,
+    "bands": 65,
+    "levels": 295,
+    "cat": 5
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 1402.42,
+    "upper": 1438.5,
+    "massS": 18,
+    "massR": 5,
+    "bands": 4,
+    "levels": 12,
+    "cat": 1
+   }
+  ],
   "META": [
    {
     "kind": "Volatility storm",
     "lower": 702.71,
-    "upper": 763.9,
-    "massS": 55,
-    "massR": 105,
-    "bands": 12,
+    "upper": 753.0,
+    "massS": 65,
+    "massR": 99,
+    "bands": 11,
     "levels": 48,
     "cat": 2
    },
@@ -3401,10 +3603,10 @@
     "kind": "Volatility storm",
     "lower": 549.99,
     "upper": 696.5,
-    "massS": 485,
-    "massR": 483,
+    "massS": 480,
+    "massR": 477,
     "bands": 42,
-    "levels": 228,
+    "levels": 225,
     "cat": 4
    },
    {
@@ -3423,10 +3625,10 @@
     "kind": "Volatility storm",
     "lower": 140.78,
     "upper": 194.77,
-    "massS": 545,
-    "massR": 624,
-    "bands": 54,
-    "levels": 288,
+    "massS": 554,
+    "massR": 632,
+    "bands": 55,
+    "levels": 292,
     "cat": 5
    }
   ],
@@ -3434,12 +3636,12 @@
    {
     "kind": "Volatility storm",
     "lower": 60.88,
-    "upper": 80.31,
-    "massS": 451,
-    "massR": 552,
-    "bands": 46,
-    "levels": 244,
-    "cat": 5
+    "upper": 79.33,
+    "massS": 458,
+    "massR": 513,
+    "bands": 45,
+    "levels": 240,
+    "cat": 4
    },
    {
     "kind": "Volatility storm",
@@ -3457,27 +3659,27 @@
     "kind": "Volatility storm",
     "lower": 132.53,
     "upper": 155.19,
-    "massS": 211,
-    "massR": 260,
-    "bands": 24,
-    "levels": 114,
+    "massS": 222,
+    "massR": 272,
+    "bands": 25,
+    "levels": 120,
     "cat": 3
    },
    {
     "kind": "Volatility storm",
     "lower": 117.96,
     "upper": 131.74,
-    "massS": 138,
-    "massR": 223,
+    "massS": 135,
+    "massR": 216,
     "bands": 18,
-    "levels": 90,
+    "levels": 88,
     "cat": 3
    },
    {
     "kind": "Volatility storm",
     "lower": 104.2,
     "upper": 117.26,
-    "massS": 191,
+    "massS": 193,
     "massR": 173,
     "bands": 20,
     "levels": 91,
@@ -3487,7 +3689,7 @@
     "kind": "Volatility storm",
     "lower": 99.67,
     "upper": 103.09,
-    "massS": 11,
+    "massS": 17,
     "massR": 30,
     "bands": 5,
     "levels": 20,
@@ -3497,7 +3699,7 @@
     "kind": "Volatility storm",
     "lower": 95.15,
     "upper": 99.14,
-    "massS": 34,
+    "massS": 35,
     "massR": 9,
     "bands": 6,
     "levels": 17,
@@ -3509,17 +3711,17 @@
     "kind": "Volatility storm",
     "lower": 210.24,
     "upper": 228.07,
-    "massS": 105,
-    "massR": 157,
+    "massS": 103,
+    "massR": 154,
     "bands": 14,
-    "levels": 66,
+    "levels": 64,
     "cat": 3
    },
    {
     "kind": "Volatility storm",
     "lower": 199.87,
     "upper": 209.13,
-    "massS": 80,
+    "massS": 77,
     "massR": 37,
     "bands": 7,
     "levels": 32,
@@ -3549,32 +3751,22 @@
     "kind": "Volatility storm",
     "lower": 156.25,
     "upper": 172.53,
-    "massS": 151,
-    "massR": 119,
+    "massS": 159,
+    "massR": 129,
     "bands": 17,
-    "levels": 72,
+    "levels": 74,
     "cat": 3
    }
   ],
   "MSFT": [
    {
-    "kind": "Resistance storm",
-    "lower": 551.15,
-    "upper": 559.15,
-    "massS": 0,
-    "massR": 30,
-    "bands": 2,
-    "levels": 7,
-    "cat": 1
-   },
-   {
     "kind": "Volatility storm",
     "lower": 359.9,
-    "upper": 548.28,
-    "massS": 582,
-    "massR": 599,
-    "bands": 69,
-    "levels": 330,
+    "upper": 559.15,
+    "massS": 591,
+    "massR": 632,
+    "bands": 71,
+    "levels": 341,
     "cat": 5
    }
   ],
@@ -3583,10 +3775,10 @@
     "kind": "Volatility storm",
     "lower": 871.49,
     "upper": 1083.5,
-    "massS": 175,
-    "massR": 203,
+    "massS": 173,
+    "massR": 197,
     "bands": 34,
-    "levels": 132,
+    "levels": 130,
     "cat": 3
    },
    {
@@ -3613,50 +3805,30 @@
     "kind": "Volatility storm",
     "lower": 804.0,
     "upper": 820.29,
-    "massS": 14,
-    "massR": 11,
+    "massS": 10,
+    "massR": 14,
     "bands": 4,
-    "levels": 10,
+    "levels": 11,
     "cat": 1
    },
    {
     "kind": "Volatility storm",
     "lower": 774.8,
     "upper": 782.0,
-    "massS": 6,
-    "massR": 10,
-    "bands": 2,
-    "levels": 7,
-    "cat": 1
-   },
-   {
-    "kind": "Volatility storm",
-    "lower": 757.0,
-    "upper": 770.1,
-    "massS": 11,
-    "massR": 17,
-    "bands": 2,
-    "levels": 10,
-    "cat": 1
-   },
-   {
-    "kind": "Volatility storm",
-    "lower": 732.2,
-    "upper": 749.59,
-    "massS": 13,
-    "massR": 20,
-    "bands": 4,
-    "levels": 13,
-    "cat": 1
-   },
-   {
-    "kind": "Forming storm",
-    "lower": 712.92,
-    "upper": 726.99,
-    "massS": 5,
-    "massR": 11,
+    "massS": 7,
+    "massR": 13,
     "bands": 2,
     "levels": 8,
+    "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 712.92,
+    "upper": 770.1,
+    "massS": 45,
+    "massR": 51,
+    "bands": 11,
+    "levels": 37,
     "cat": 1
    },
    {
@@ -3773,7 +3945,7 @@
     "kind": "Forming storm",
     "lower": 249.23,
     "upper": 251.75,
-    "massS": 5,
+    "massS": 7,
     "massR": 5,
     "bands": 2,
     "levels": 4,
@@ -3800,15 +3972,27 @@
     "cat": 1
    }
   ],
+  "MUB": [
+   {
+    "kind": "Volatility storm",
+    "lower": 100.07,
+    "upper": 109.0,
+    "massS": 433,
+    "massR": 463,
+    "bands": 16,
+    "levels": 135,
+    "cat": 4
+   }
+  ],
   "NEE": [
    {
     "kind": "Volatility storm",
     "lower": 73.42,
     "upper": 98.03,
-    "massS": 567,
-    "massR": 635,
+    "massS": 574,
+    "massR": 634,
     "bands": 45,
-    "levels": 255,
+    "levels": 256,
     "cat": 5
    }
   ],
@@ -3847,30 +4031,20 @@
     "kind": "Volatility storm",
     "lower": 66.54,
     "upper": 98.94,
-    "massS": 467,
-    "massR": 445,
+    "massS": 465,
+    "massR": 439,
     "bands": 66,
-    "levels": 274,
+    "levels": 271,
     "cat": 4
    },
    {
     "kind": "Volatility storm",
-    "lower": 63.47,
-    "upper": 64.67,
-    "massS": 10,
-    "massR": 10,
-    "bands": 3,
-    "levels": 10,
-    "cat": 1
-   },
-   {
-    "kind": "Volatility storm",
     "lower": 58.52,
-    "upper": 63.05,
-    "massS": 62,
-    "massR": 63,
-    "bands": 11,
-    "levels": 44,
+    "upper": 65.75,
+    "massS": 93,
+    "massR": 89,
+    "bands": 18,
+    "levels": 69,
     "cat": 2
    },
    {
@@ -3889,11 +4063,11 @@
     "kind": "Volatility storm",
     "lower": 172.93,
     "upper": 240.1,
-    "massS": 423,
-    "massR": 582,
+    "massS": 416,
+    "massR": 575,
     "bands": 55,
-    "levels": 269,
-    "cat": 5
+    "levels": 265,
+    "cat": 4
    },
    {
     "kind": "Volatility storm",
@@ -3927,22 +4101,32 @@
    },
    {
     "kind": "Forming storm",
-    "lower": 141.17,
-    "upper": 141.72,
+    "lower": 145.39,
+    "upper": 146.1,
     "massS": 5,
-    "massR": 5,
+    "massR": 3,
     "bands": 2,
     "levels": 5,
     "cat": 1
    },
    {
     "kind": "Forming storm",
-    "lower": 134.39,
-    "upper": 135.4,
-    "massS": 6,
+    "lower": 139.88,
+    "upper": 142.29,
+    "massS": 8,
+    "massR": 10,
+    "bands": 2,
+    "levels": 9,
+    "cat": 1
+   },
+   {
+    "kind": "Forming storm",
+    "lower": 133.61,
+    "upper": 134.57,
+    "massS": 8,
     "massR": 4,
     "bands": 2,
-    "levels": 4,
+    "levels": 6,
     "cat": 1
    },
    {
@@ -4012,20 +4196,30 @@
     "lower": 138.3,
     "upper": 166.21,
     "massS": 222,
-    "massR": 239,
+    "massR": 236,
     "bands": 31,
-    "levels": 135,
+    "levels": 134,
     "cat": 3
    },
    {
     "kind": "Volatility storm",
     "lower": 117.44,
     "upper": 137.55,
-    "massS": 146,
-    "massR": 97,
-    "bands": 24,
-    "levels": 85,
-    "cat": 2
+    "massS": 143,
+    "massR": 114,
+    "bands": 25,
+    "levels": 92,
+    "cat": 3
+   },
+   {
+    "kind": "Support storm",
+    "lower": 114.5,
+    "upper": 116.8,
+    "massS": 46,
+    "massR": 0,
+    "bands": 2,
+    "levels": 9,
+    "cat": 1
    },
    {
     "kind": "Volatility storm",
@@ -4070,6 +4264,16 @@
   ],
   "PANW": [
    {
+    "kind": "Forming storm",
+    "lower": 479.33,
+    "upper": 483.59,
+    "massS": 5,
+    "massR": 8,
+    "bands": 2,
+    "levels": 4,
+    "cat": 1
+   },
+   {
     "kind": "Volatility storm",
     "lower": 448.12,
     "upper": 455.07,
@@ -4104,9 +4308,9 @@
     "lower": 366.23,
     "upper": 411.85,
     "massS": 56,
-    "massR": 185,
+    "massR": 179,
     "bands": 17,
-    "levels": 73,
+    "levels": 72,
     "cat": 2
    },
    {
@@ -4123,10 +4327,10 @@
     "kind": "Support storm",
     "lower": 308.54,
     "upper": 316.25,
-    "massS": 48,
+    "massS": 42,
     "massR": 0,
     "bands": 3,
-    "levels": 14,
+    "levels": 12,
     "cat": 1
    },
    {
@@ -4225,8 +4429,8 @@
     "kind": "Volatility storm",
     "lower": 131.19,
     "upper": 171.48,
-    "massS": 526,
-    "massR": 547,
+    "massS": 530,
+    "massR": 550,
     "bands": 44,
     "levels": 246,
     "cat": 5
@@ -4247,10 +4451,10 @@
     "kind": "Volatility storm",
     "lower": 23.91,
     "upper": 30.67,
-    "massS": 558,
-    "massR": 629,
+    "massS": 568,
+    "massR": 635,
     "bands": 42,
-    "levels": 249,
+    "levels": 250,
     "cat": 5
    }
   ],
@@ -4258,11 +4462,11 @@
    {
     "kind": "Volatility storm",
     "lower": 137.62,
-    "upper": 176.5,
-    "massS": 511,
-    "massR": 547,
-    "bands": 43,
-    "levels": 232,
+    "upper": 178.24,
+    "massS": 519,
+    "massR": 573,
+    "bands": 44,
+    "levels": 242,
     "cat": 5
    }
   ],
@@ -4270,11 +4474,11 @@
    {
     "kind": "Volatility storm",
     "lower": 159.55,
-    "upper": 204.44,
-    "massS": 263,
-    "massR": 354,
-    "bands": 41,
-    "levels": 188,
+    "upper": 209.58,
+    "massS": 276,
+    "massR": 387,
+    "bands": 45,
+    "levels": 199,
     "cat": 4
    },
    {
@@ -4291,10 +4495,10 @@
     "kind": "Volatility storm",
     "lower": 124.81,
     "upper": 154.85,
-    "massS": 274,
-    "massR": 205,
+    "massS": 271,
+    "massR": 203,
     "bands": 35,
-    "levels": 150,
+    "levels": 148,
     "cat": 3
    },
    {
@@ -4333,8 +4537,8 @@
     "kind": "Volatility storm",
     "lower": 148.21,
     "upper": 203.71,
-    "massS": 565,
-    "massR": 600,
+    "massS": 573,
+    "massR": 603,
     "bands": 53,
     "levels": 276,
     "cat": 5
@@ -4395,10 +4599,10 @@
     "kind": "Volatility storm",
     "lower": 147.88,
     "upper": 200.1,
-    "massS": 448,
-    "massR": 443,
+    "massS": 452,
+    "massR": 448,
     "bands": 49,
-    "levels": 238,
+    "levels": 239,
     "cat": 4
    },
    {
@@ -4426,11 +4630,11 @@
    {
     "kind": "Volatility storm",
     "lower": 568.05,
-    "upper": 758.3,
-    "massS": 528,
-    "massR": 542,
-    "bands": 49,
-    "levels": 252,
+    "upper": 762.86,
+    "massS": 534,
+    "massR": 557,
+    "bands": 51,
+    "levels": 257,
     "cat": 5
    }
   ],
@@ -4449,10 +4653,10 @@
     "kind": "Volatility storm",
     "lower": 166.74,
     "upper": 215.9,
-    "massS": 516,
-    "massR": 545,
-    "bands": 44,
-    "levels": 235,
+    "massS": 524,
+    "massR": 555,
+    "bands": 45,
+    "levels": 238,
     "cat": 5
    }
   ],
@@ -4461,10 +4665,10 @@
     "kind": "Volatility storm",
     "lower": 88.62,
     "upper": 112.12,
-    "massS": 446,
-    "massR": 622,
+    "massS": 450,
+    "massR": 605,
     "bands": 39,
-    "levels": 224,
+    "levels": 221,
     "cat": 5
    },
    {
@@ -4478,15 +4682,37 @@
     "cat": 2
    }
   ],
+  "SCHD": [
+   {
+    "kind": "Volatility storm",
+    "lower": 29.79,
+    "upper": 36.38,
+    "massS": 440,
+    "massR": 499,
+    "bands": 33,
+    "levels": 194,
+    "cat": 4
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 26.6,
+    "upper": 29.39,
+    "massS": 104,
+    "massR": 153,
+    "bands": 15,
+    "levels": 64,
+    "cat": 3
+   }
+  ],
   "SCHW": [
    {
     "kind": "Volatility storm",
     "lower": 86.7,
     "upper": 112.51,
-    "massS": 578,
-    "massR": 632,
+    "massS": 579,
+    "massR": 636,
     "bands": 45,
-    "levels": 259,
+    "levels": 257,
     "cat": 5
    },
    {
@@ -4497,6 +4723,128 @@
     "massR": 11,
     "bands": 2,
     "levels": 5,
+    "cat": 1
+   }
+  ],
+  "SLV": [
+   {
+    "kind": "Volatility storm",
+    "lower": 84.33,
+    "upper": 84.78,
+    "massS": 2,
+    "massR": 7,
+    "bands": 2,
+    "levels": 4,
+    "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 79.88,
+    "upper": 81.89,
+    "massS": 12,
+    "massR": 16,
+    "bands": 4,
+    "levels": 11,
+    "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 77.91,
+    "upper": 78.62,
+    "massS": 8,
+    "massR": 12,
+    "bands": 2,
+    "levels": 5,
+    "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 73.72,
+    "upper": 76.28,
+    "massS": 14,
+    "massR": 29,
+    "bands": 5,
+    "levels": 19,
+    "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 52.2,
+    "upper": 73.01,
+    "massS": 330,
+    "massR": 340,
+    "bands": 56,
+    "levels": 231,
+    "cat": 4
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 50.01,
+    "upper": 51.94,
+    "massS": 64,
+    "massR": 22,
+    "bands": 6,
+    "levels": 21,
+    "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 48.98,
+    "upper": 49.61,
+    "massS": 8,
+    "massR": 13,
+    "bands": 2,
+    "levels": 7,
+    "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 44.58,
+    "upper": 48.45,
+    "massS": 37,
+    "massR": 39,
+    "bands": 13,
+    "levels": 39,
+    "cat": 1
+   },
+   {
+    "kind": "Forming storm",
+    "lower": 42.47,
+    "upper": 42.91,
+    "massS": 4,
+    "massR": 12,
+    "bands": 2,
+    "levels": 6,
+    "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 39.12,
+    "upper": 39.91,
+    "massS": 5,
+    "massR": 14,
+    "bands": 3,
+    "levels": 7,
+    "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 37.31,
+    "upper": 38.92,
+    "massS": 30,
+    "massR": 16,
+    "bands": 7,
+    "levels": 25,
+    "cat": 1
+   },
+   {
+    "kind": "Support storm",
+    "lower": 36.43,
+    "upper": 37.02,
+    "massS": 28,
+    "massR": 0,
+    "bands": 2,
+    "levels": 6,
     "cat": 1
    }
   ],
@@ -4516,9 +4864,9 @@
     "lower": 242.25,
     "upper": 244.07,
     "massS": 2,
-    "massR": 4,
+    "massR": 2,
     "bands": 2,
-    "levels": 5,
+    "levels": 4,
     "cat": 1
    },
    {
@@ -4555,10 +4903,10 @@
     "kind": "Volatility storm",
     "lower": 179.45,
     "upper": 186.21,
-    "massS": 30,
+    "massS": 28,
     "massR": 18,
     "bands": 6,
-    "levels": 18,
+    "levels": 17,
     "cat": 1
    },
    {
@@ -4585,10 +4933,10 @@
     "kind": "Volatility storm",
     "lower": 159.39,
     "upper": 167.98,
-    "massS": 38,
+    "massS": 36,
     "massR": 15,
     "bands": 8,
-    "levels": 24,
+    "levels": 23,
     "cat": 1
    },
    {
@@ -4653,43 +5001,23 @@
    },
    {
     "kind": "Volatility storm",
-    "lower": 92.0,
+    "lower": 91.51,
     "upper": 94.77,
     "massS": 10,
-    "massR": 18,
-    "bands": 4,
-    "levels": 13,
-    "cat": 1
-   },
-   {
-    "kind": "Volatility storm",
-    "lower": 88.88,
-    "upper": 90.62,
-    "massS": 3,
-    "massR": 19,
-    "bands": 3,
-    "levels": 8,
-    "cat": 1
-   },
-   {
-    "kind": "Volatility storm",
-    "lower": 86.5,
-    "upper": 88.41,
-    "massS": 18,
-    "massR": 4,
-    "bands": 3,
-    "levels": 7,
+    "massR": 21,
+    "bands": 5,
+    "levels": 14,
     "cat": 1
    },
    {
     "kind": "Volatility storm",
     "lower": 81.96,
-    "upper": 86.01,
-    "massS": 29,
-    "massR": 37,
-    "bands": 7,
-    "levels": 23,
-    "cat": 1
+    "upper": 90.62,
+    "massS": 63,
+    "massR": 68,
+    "bands": 14,
+    "levels": 47,
+    "cat": 2
    },
    {
     "kind": "Forming storm",
@@ -4755,7 +5083,7 @@
     "kind": "Volatility storm",
     "lower": 29.25,
     "upper": 29.5,
-    "massS": 5,
+    "massS": 7,
     "massR": 2,
     "bands": 2,
     "levels": 5,
@@ -4765,7 +5093,7 @@
     "kind": "Volatility storm",
     "lower": 26.69,
     "upper": 27.12,
-    "massS": 8,
+    "massS": 10,
     "massR": 7,
     "bands": 2,
     "levels": 6,
@@ -4787,11 +5115,93 @@
     "kind": "Volatility storm",
     "lower": 82.78,
     "upper": 99.58,
-    "massS": 510,
-    "massR": 628,
+    "massS": 513,
+    "massR": 630,
     "bands": 32,
-    "levels": 213,
+    "levels": 211,
     "cat": 5
+   }
+  ],
+  "SOFI": [
+   {
+    "kind": "Volatility storm",
+    "lower": 28.31,
+    "upper": 28.57,
+    "massS": 4,
+    "massR": 6,
+    "bands": 2,
+    "levels": 5,
+    "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 25.56,
+    "upper": 27.68,
+    "massS": 67,
+    "massR": 66,
+    "bands": 12,
+    "levels": 41,
+    "cat": 2
+   },
+   {
+    "kind": "Forming storm",
+    "lower": 25.11,
+    "upper": 25.21,
+    "massS": 9,
+    "massR": 8,
+    "bands": 2,
+    "levels": 5,
+    "cat": 1
+   },
+   {
+    "kind": "Support storm",
+    "lower": 24.57,
+    "upper": 24.95,
+    "massS": 10,
+    "massR": 0,
+    "bands": 2,
+    "levels": 4,
+    "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 20.01,
+    "upper": 20.14,
+    "massS": 5,
+    "massR": 7,
+    "bands": 2,
+    "levels": 5,
+    "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 14.88,
+    "upper": 19.32,
+    "massS": 416,
+    "massR": 438,
+    "bands": 45,
+    "levels": 215,
+    "cat": 4
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 14.06,
+    "upper": 14.78,
+    "massS": 23,
+    "massR": 19,
+    "bands": 7,
+    "levels": 20,
+    "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 12.76,
+    "upper": 13.6,
+    "massS": 36,
+    "massR": 34,
+    "bands": 9,
+    "levels": 28,
+    "cat": 1
    }
   ],
   "SPCX": [
@@ -4810,19 +5220,29 @@
     "lower": 165.5,
     "upper": 167.9,
     "massS": 0,
-    "massR": 18,
+    "massR": 15,
     "bands": 2,
-    "levels": 8,
+    "levels": 7,
+    "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 156.76,
+    "upper": 161.98,
+    "massS": 9,
+    "massR": 36,
+    "bands": 5,
+    "levels": 16,
     "cat": 1
    },
    {
     "kind": "Volatility storm",
     "lower": 139.34,
-    "upper": 161.98,
-    "massS": 163,
-    "massR": 195,
-    "bands": 25,
-    "levels": 104,
+    "upper": 155.88,
+    "massS": 162,
+    "massR": 163,
+    "bands": 20,
+    "levels": 90,
     "cat": 3
    },
    {
@@ -4881,10 +5301,10 @@
     "kind": "Volatility storm",
     "lower": 639.85,
     "upper": 781.62,
-    "massS": 498,
-    "massR": 543,
-    "bands": 35,
-    "levels": 205,
+    "massS": 502,
+    "massR": 548,
+    "bands": 36,
+    "levels": 207,
     "cat": 5
    },
    {
@@ -4923,32 +5343,54 @@
     "kind": "Volatility storm",
     "lower": 20.73,
     "upper": 26.45,
-    "massS": 476,
-    "massR": 480,
-    "bands": 43,
-    "levels": 236,
+    "massS": 482,
+    "massR": 485,
+    "bands": 44,
+    "levels": 238,
     "cat": 4
+   }
+  ],
+  "TLT": [
+   {
+    "kind": "Volatility storm",
+    "lower": 76.43,
+    "upper": 91.04,
+    "massS": 542,
+    "massR": 517,
+    "bands": 31,
+    "levels": 201,
+    "cat": 5
    }
   ],
   "TMO": [
    {
+    "kind": "Forming storm",
+    "lower": 721.96,
+    "upper": 729.68,
+    "massS": 3,
+    "massR": 38,
+    "bands": 3,
+    "levels": 9,
+    "cat": 1
+   },
+   {
     "kind": "Volatility storm",
     "lower": 554.2,
-    "upper": 717.64,
-    "massS": 369,
+    "upper": 717.7,
+    "massS": 379,
     "massR": 413,
     "bands": 40,
-    "levels": 193,
+    "levels": 196,
     "cat": 4
    },
    {
     "kind": "Volatility storm",
     "lower": 450.25,
     "upper": 548.8,
-    "massS": 256,
-    "massR": 215,
+    "massS": 250,
+    "massR": 210,
     "bands": 31,
-    "levels": 130,
+    "levels": 126,
     "cat": 3
    },
    {
@@ -4977,10 +5419,10 @@
     "kind": "Volatility storm",
     "lower": 154.82,
     "upper": 220.97,
-    "massS": 569,
-    "massR": 604,
+    "massS": 574,
+    "massR": 619,
     "bands": 61,
-    "levels": 306,
+    "levels": 305,
     "cat": 5
    },
    {
@@ -5019,10 +5461,10 @@
     "kind": "Volatility storm",
     "lower": 322.96,
     "upper": 458.87,
-    "massS": 490,
-    "massR": 560,
+    "massS": 494,
+    "massR": 562,
     "bands": 58,
-    "levels": 300,
+    "levels": 301,
     "cat": 5
    },
    {
@@ -5052,29 +5494,29 @@
     "lower": 460.03,
     "upper": 468.51,
     "massS": 2,
-    "massR": 27,
+    "massR": 25,
     "bands": 3,
-    "levels": 10,
+    "levels": 9,
     "cat": 1
    },
    {
     "kind": "Volatility storm",
     "lower": 384.7,
     "upper": 456.1,
-    "massS": 297,
-    "massR": 287,
+    "massS": 291,
+    "massR": 283,
     "bands": 30,
-    "levels": 149,
+    "levels": 146,
     "cat": 4
    },
    {
     "kind": "Volatility storm",
     "lower": 316.14,
     "upper": 382.16,
-    "massS": 210,
-    "massR": 190,
-    "bands": 31,
-    "levels": 122,
+    "massS": 224,
+    "massR": 203,
+    "bands": 32,
+    "levels": 130,
     "cat": 3
    },
    {
@@ -5091,7 +5533,7 @@
     "kind": "Volatility storm",
     "lower": 284.55,
     "upper": 304.28,
-    "massS": 26,
+    "massS": 36,
     "massR": 60,
     "bands": 11,
     "levels": 33,
@@ -5123,10 +5565,10 @@
     "kind": "Volatility storm",
     "lower": 255.18,
     "upper": 319.0,
-    "massS": 356,
-    "massR": 359,
+    "massS": 357,
+    "massR": 361,
     "bands": 35,
-    "levels": 179,
+    "levels": 181,
     "cat": 4
    },
    {
@@ -5215,20 +5657,20 @@
     "kind": "Volatility storm",
     "lower": 63.29,
     "upper": 86.45,
-    "massS": 595,
+    "massS": 590,
     "massR": 542,
     "bands": 52,
-    "levels": 268,
+    "levels": 266,
     "cat": 5
    },
    {
     "kind": "Volatility storm",
     "lower": 59.79,
-    "upper": 62.41,
-    "massS": 23,
-    "massR": 13,
+    "upper": 61.8,
+    "massS": 35,
+    "massR": 23,
     "bands": 6,
-    "levels": 15,
+    "levels": 20,
     "cat": 1
    }
   ],
@@ -5237,10 +5679,10 @@
     "kind": "Volatility storm",
     "lower": 307.88,
     "upper": 437.47,
-    "massS": 485,
-    "massR": 544,
+    "massS": 491,
+    "massR": 551,
     "bands": 56,
-    "levels": 265,
+    "levels": 268,
     "cat": 5
    },
    {
@@ -5269,17 +5711,17 @@
     "kind": "Volatility storm",
     "lower": 282.8,
     "upper": 311.17,
-    "massS": 200,
-    "massR": 225,
+    "massS": 203,
+    "massR": 229,
     "bands": 17,
-    "levels": 102,
+    "levels": 104,
     "cat": 3
    },
    {
     "kind": "Volatility storm",
     "lower": 258.13,
     "upper": 281.34,
-    "massS": 186,
+    "massS": 187,
     "massR": 191,
     "bands": 15,
     "levels": 80,
@@ -5298,13 +5740,23 @@
   ],
   "V": [
    {
+    "kind": "Forming storm",
+    "lower": 445.95,
+    "upper": 448.63,
+    "massS": 3,
+    "massR": 18,
+    "bands": 2,
+    "levels": 6,
+    "cat": 1
+   },
+   {
     "kind": "Volatility storm",
     "lower": 407.53,
-    "upper": 438.12,
-    "massS": 71,
-    "massR": 110,
-    "bands": 12,
-    "levels": 50,
+    "upper": 442.23,
+    "massS": 75,
+    "massR": 129,
+    "bands": 14,
+    "levels": 58,
     "cat": 2
    },
    {
@@ -5321,10 +5773,10 @@
     "kind": "Volatility storm",
     "lower": 343.83,
     "upper": 386.84,
-    "massS": 209,
-    "massR": 288,
+    "massS": 205,
+    "massR": 283,
     "bands": 21,
-    "levels": 118,
+    "levels": 116,
     "cat": 3
    },
    {
@@ -5343,10 +5795,10 @@
     "kind": "Volatility storm",
     "lower": 38.39,
     "upper": 51.68,
-    "massS": 574,
-    "massR": 627,
-    "bands": 50,
-    "levels": 267,
+    "massS": 577,
+    "massR": 635,
+    "bands": 51,
+    "levels": 272,
     "cat": 5
    }
   ],
@@ -5356,9 +5808,9 @@
     "lower": 73.89,
     "upper": 96.16,
     "massS": 526,
-    "massR": 607,
-    "bands": 46,
-    "levels": 249,
+    "massR": 615,
+    "bands": 47,
+    "levels": 253,
     "cat": 5
    },
    {
@@ -5377,8 +5829,8 @@
     "kind": "Volatility storm",
     "lower": 100.89,
     "upper": 135.16,
-    "massS": 536,
-    "massR": 631,
+    "massS": 539,
+    "massR": 640,
     "bands": 49,
     "levels": 280,
     "cat": 5
@@ -5392,6 +5844,136 @@
     "bands": 2,
     "levels": 5,
     "cat": 1
+   }
+  ],
+  "XBI": [
+   {
+    "kind": "Volatility storm",
+    "lower": 143.25,
+    "upper": 168.06,
+    "massS": 294,
+    "massR": 293,
+    "bands": 26,
+    "levels": 146,
+    "cat": 4
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 117.11,
+    "upper": 139.87,
+    "massS": 268,
+    "massR": 292,
+    "bands": 29,
+    "levels": 130,
+    "cat": 4
+   }
+  ],
+  "XLE": [
+   {
+    "kind": "Volatility storm",
+    "lower": 54.15,
+    "upper": 70.15,
+    "massS": 433,
+    "massR": 480,
+    "bands": 42,
+    "levels": 225,
+    "cat": 4
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 52.36,
+    "upper": 53.87,
+    "massS": 47,
+    "massR": 19,
+    "bands": 5,
+    "levels": 20,
+    "cat": 1
+   },
+   {
+    "kind": "Forming storm",
+    "lower": 51.44,
+    "upper": 51.82,
+    "massS": 4,
+    "massR": 12,
+    "bands": 2,
+    "levels": 4,
+    "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 49.56,
+    "upper": 50.14,
+    "massS": 11,
+    "massR": 9,
+    "bands": 2,
+    "levels": 8,
+    "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 47.8,
+    "upper": 48.65,
+    "massS": 3,
+    "massR": 12,
+    "bands": 3,
+    "levels": 6,
+    "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 43.77,
+    "upper": 47.5,
+    "massS": 83,
+    "massR": 115,
+    "bands": 13,
+    "levels": 55,
+    "cat": 2
+   }
+  ],
+  "XLF": [
+   {
+    "kind": "Volatility storm",
+    "lower": 48.44,
+    "upper": 59.2,
+    "massS": 529,
+    "massR": 610,
+    "bands": 34,
+    "levels": 223,
+    "cat": 5
+   }
+  ],
+  "XLU": [
+   {
+    "kind": "Volatility storm",
+    "lower": 39.05,
+    "upper": 47.8,
+    "massS": 507,
+    "massR": 559,
+    "bands": 33,
+    "levels": 211,
+    "cat": 5
+   }
+  ],
+  "XLV": [
+   {
+    "kind": "Resistance storm",
+    "lower": 189.2,
+    "upper": 192.32,
+    "massS": 0,
+    "massR": 37,
+    "bands": 2,
+    "levels": 9,
+    "cat": 1
+   },
+   {
+    "kind": "Volatility storm",
+    "lower": 141.97,
+    "upper": 187.99,
+    "massS": 576,
+    "massR": 576,
+    "bands": 50,
+    "levels": 266,
+    "cat": 5
    }
   ],
   "XOM": [
@@ -5429,10 +6011,10 @@
     "kind": "Volatility storm",
     "lower": 143.79,
     "upper": 172.65,
-    "massS": 366,
-    "massR": 381,
+    "massS": 378,
+    "massR": 383,
     "bands": 31,
-    "levels": 180,
+    "levels": 182,
     "cat": 4
    },
    {
@@ -5449,10 +6031,10 @@
     "kind": "Volatility storm",
     "lower": 133.72,
     "upper": 140.49,
-    "massS": 70,
+    "massS": 66,
     "massR": 44,
     "bands": 8,
-    "levels": 32,
+    "levels": 30,
     "cat": 2
    },
    {
@@ -5469,7 +6051,7 @@
     "kind": "Volatility storm",
     "lower": 114.19,
     "upper": 123.62,
-    "massS": 66,
+    "massS": 70,
     "massR": 112,
     "bands": 12,
     "levels": 49,

@@ -1,0 +1,27 @@
+{
+ "product": "Grasshopper Lens API",
+ "apiVersion": "0.1.1",
+ "dataset": "data_v167",
+ "lensRelease": "2.4.0",
+ "dataThrough": "2026-12-28",
+ "surfaces": [
+  "levels",
+  "bands",
+  "maFlags",
+  "events",
+  "storms"
+ ],
+ "events": {
+  "type": "maMeetsLevel",
+  "label": "MA meets level",
+  "date": "2026-12-28",
+  "count": 137,
+  "tickers": 10
+ },
+ "storms": {
+  "label": "Storms",
+  "date": "2026-12-28",
+  "count": 582,
+  "tickers": 116
+ }
+}

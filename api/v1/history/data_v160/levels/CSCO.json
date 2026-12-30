@@ -8,8 +8,7 @@
   "levels",
   "bands",
   "maFlags",
-  "events",
-  "storms"
+  "events"
  ],
  "count": 355,
  "levels": [
@@ -5355,99 +5354,6 @@
    "edge": "upper",
    "price": 101.41,
    "stormRange": "98.5\u2013101.41"
-  }
- ],
- "stormCount": 9,
- "storms": [
-  {
-   "kind": "Volatility storm",
-   "lower": 124.14,
-   "upper": 124.92,
-   "massS": 3,
-   "massR": 17,
-   "bands": 2,
-   "levels": 7,
-   "cat": 1
-  },
-  {
-   "kind": "Volatility storm",
-   "lower": 103.14,
-   "upper": 123.16,
-   "massS": 286,
-   "massR": 276,
-   "bands": 30,
-   "levels": 146,
-   "cat": 4
-  },
-  {
-   "kind": "Volatility storm",
-   "lower": 98.5,
-   "upper": 101.41,
-   "massS": 13,
-   "massR": 17,
-   "bands": 4,
-   "levels": 13,
-   "cat": 1
-  },
-  {
-   "kind": "Forming storm",
-   "lower": 96.0,
-   "upper": 97.83,
-   "massS": 6,
-   "massR": 17,
-   "bands": 3,
-   "levels": 10,
-   "cat": 1
-  },
-  {
-   "kind": "Volatility storm",
-   "lower": 92.67,
-   "upper": 95.43,
-   "massS": 27,
-   "massR": 16,
-   "bands": 5,
-   "levels": 20,
-   "cat": 1
-  },
-  {
-   "kind": "Forming storm",
-   "lower": 91.0,
-   "upper": 91.67,
-   "massS": 14,
-   "massR": 9,
-   "bands": 2,
-   "levels": 6,
-   "cat": 1
-  },
-  {
-   "kind": "Volatility storm",
-   "lower": 89.32,
-   "upper": 90.45,
-   "massS": 8,
-   "massR": 12,
-   "bands": 2,
-   "levels": 8,
-   "cat": 1
-  },
-  {
-   "kind": "Volatility storm",
-   "lower": 84.24,
-   "upper": 85.12,
-   "massS": 4,
-   "massR": 11,
-   "bands": 2,
-   "levels": 7,
-   "cat": 1
-  },
-  {
-   "kind": "Volatility storm",
-   "lower": 72.8,
-   "upper": 82.65,
-   "massS": 194,
-   "massR": 164,
-   "bands": 19,
-   "levels": 85,
-   "cat": 3
   }
  ]
 }

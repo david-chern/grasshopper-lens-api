@@ -94,9 +94,9 @@
 <body>
 <header class="strip">
   <span class="prod">Grasshopper Lens API</span>
-  <span class="stamp">API <strong>v0.1.0</strong></span>
-  <span class="stamp">Lens <strong>v2.2.4</strong></span>
-  <span class="stamp">Data through <strong>December 18, 2026</strong></span>
+  <span class="stamp">API <strong>v0.1.1</strong></span>
+  <span class="stamp">Lens <strong>v2.4.0</strong></span>
+  <span class="stamp">Data through <strong>December 28, 2026</strong></span>
 </header>
 <main>
 <h1>Grasshopper Lens API</h1>
@@ -105,43 +105,29 @@ Grasshopper Lens dataset. No account, no API key, nothing to install:
 every answer is a plain web address you can open in a browser.</p>
 
 <div class="new">
-<strong>New in API v0.1.0 — the Premium tier arrives
-(preview), and Standard gets its paperwork.</strong>
+<strong>New in API v0.1.1 — the data catches up:
+Lens v2.4.0, through the December 28, 2026 close.</strong>
 <ul>
-  <li><strong>Premium (preview):</strong> a second, key-gated tier
-      that computes answers per query — a cross-ticker screener,
-      nearest levels from any price, per-ticker dataset diffs, the
-      Trade-Rec Engine’s signals feed, and full-universe bulk
-      exports. It answers from its own base address (given with
-      your key), carries a <em>preview</em> label, and is free
-      during the preview with hand-issued keys, team first. See
-      <a href="#tiers">Two tiers</a> below. Standard is unchanged
-      by it: public, keyless, and staying that way.</li>
-  <li><strong>An OpenAPI spec:</strong> the whole contract — both
-      tiers — as one machine-readable document at
-      <a href="api/v1/openapi.json"><code>api/v1/openapi.json</code></a>,
-      so tools can integrate against the API instead of against
-      this page’s prose.</li>
-  <li><strong>CSV exports:</strong> the
-      <a href="api/v1/catalogue.csv">catalogue</a> and every
-      per-ticker levels file (e.g.
-      <a href="api/v1/levels/SPY.csv"><code>api/v1/levels/SPY.csv</code></a>)
-      now also publish as CSV, for spreadsheet users.</li>
-  <li><strong>A universe changelog:</strong>
-      <a href="api/v1/changelog.json"><code>api/v1/changelog.json</code></a>
-      counts what changed between the previous dataset and the
-      current one — new, retired, newly-broken and re-rated
-      levels per ticker.</li>
-  <li><strong>A compact view (service form):</strong>
-      <code>?view=compact</code> on the service’s levels endpoint
-      returns numbers instead of display strings. The default
-      answer is byte-unchanged.</li>
-  <li><strong>Nothing about the current data changed:</strong> same
-      data — Lens v2.2.4 (dataset <code>data_v160</code>)
-      through the December 18, 2026 close, with
-      <strong>483 “MA meets level” alert events across
-      95 tickers</strong> and <strong>527
-      storms across 100 tickers</strong>.</li>
+  <li><strong>A bigger, fresher dataset:</strong> the API now
+      serves Lens v2.4.0 (dataset <code>data_v167</code>)
+      through the December 28, 2026 close. Ten Tier-2 tickers
+      (EWJ, IBIT, ITB, MELI, MUB, SLV, SOFI, TLT, XBI, XLU) join the
+      universe — 116 tickers in all — with
+      <strong>137 “MA meets level” alert events across
+      10 tickers</strong> (every one a first-coverage
+      event for a Tier-2 name) and <strong>582
+      storms across 116 tickers</strong>.</li>
+  <li><strong>Premium re-synced:</strong> the Premium tier’s
+      doorway answers from the same data_v167 artifacts; its
+      snapshot had stood at December 18, 2026.</li>
+  <li><strong>History grows:</strong> data_v160 is retained as a
+      versioned dataset, so <code>?dataset=data_v160</code> answers
+      exactly as it did. The retained sequence jumps from
+      data_v160 to data_v167 — Lens published datasets data_v161
+      through data_v166 in the Lens v2.3.x line, but this API did
+      not publish them, so they are not retained here.</li>
+  <li><strong>Nothing else moved:</strong> every endpoint, field
+      and answer shape is unchanged from API v0.1.0.</li>
 </ul>
 </div>
 
@@ -156,7 +142,7 @@ every answer is a plain web address you can open in a browser.</p>
       <a href="api/v1/levels/SPY.json"><code>api/v1/levels/SPY.json</code></a> —
       the levels, bands, moving-average flags, alert events and storms
       for SPY. Swap <code>SPY</code> for any symbol from the
-      <a href="#catalogue">ticker catalogue</a> (100 tickers).</li>
+      <a href="#catalogue">ticker catalogue</a> (116 tickers).</li>
   <li><strong>Or ask from the command line.</strong> The same addresses
       work with <code>curl</code> — copy, paste, run:</li>
 </ol>
@@ -313,7 +299,7 @@ none. Each answer’s <code>surfaces</code> list says what it
 carries.</p>
 <p><strong>Releases are not datasets.</strong> History is by
 published dataset, because the two do not map 1:1 — Lens v2.2.2,
-v2.2.3 and v2.2.4 all ride the current dataset
+v2.2.3 and v2.2.4 all rode one dataset
 (<code>data_v160</code>), and the same happened earlier in the line
 (v2.1.2 rode <code>data_v153</code>; v2.1.6 and v2.1.7 rode
 <code>data_v156</code>; v2.2.0 and v2.2.1 rode
@@ -321,7 +307,10 @@ v2.2.3 and v2.2.4 all ride the current dataset
 release that <em>published</em> it. There is no
 <code>data_v157</code>: the Lens sequence jumps from
 <code>data_v156</code> to <code>data_v158</code>, and no v157
-dataset was retained. One more worth knowing:
+dataset was retained. The sequence also jumps from
+<code>data_v160</code> to <code>data_v167</code>: Lens published
+datasets data_v161 through data_v166 in the v2.3.x line, but
+this API did not publish them, so they are not retained here. One more worth knowing:
 <code>data_v158</code> holds the same market data as
 <code>data_v156</code> (through the December 16, 2026 close) —
 what changed was the rating scale (SCALE_MAX 100) and the arrival
@@ -335,25 +324,26 @@ of MA flags, so the closes match and the ratings differ.</p>
 <tr><td><a href="api/v1/history/data_v156/meta.json"><code>data_v156</code></a></td><td>Lens v2.1.5</td><td>2026-12-16</td><td>696.15</td><td>levels, bands</td></tr>
 <tr><td><a href="api/v1/history/data_v158/meta.json"><code>data_v158</code></a></td><td>Lens v2.1.8</td><td>2026-12-16</td><td>696.15</td><td>levels, bands, maFlags</td></tr>
 <tr><td><a href="api/v1/history/data_v159/meta.json"><code>data_v159</code></a></td><td>Lens v2.1.9</td><td>2026-12-17</td><td>719.14</td><td>levels, bands, maFlags, events</td></tr>
-<tr><td><a href="api/v1/history/data_v160/meta.json"><code>data_v160</code></a></td><td>Lens v2.2.4 (current)</td><td>2026-12-18</td><td>727.39</td><td>levels, bands, maFlags, events, storms</td></tr>
+<tr><td><a href="api/v1/history/data_v160/meta.json"><code>data_v160</code></a></td><td>Lens v2.2.4</td><td>2026-12-18</td><td>727.39</td><td>levels, bands, maFlags, events</td></tr>
+<tr><td><a href="api/v1/history/data_v167/meta.json"><code>data_v167</code></a></td><td>Lens v2.4.0 (current)</td><td>2026-12-28</td><td>738.58</td><td>levels, bands, maFlags, events, storms</td></tr>
 </table></div>
 <p class="muted">“Also rode” notes and the full per-dataset detail
 are in the <a href="api/v1/versions.json">versions index</a>.</p>
 
 <h2>What an alert event looks like</h2>
-<p>One real event from the December 18, 2026 close:</p>
+<p>One real event from the December 28, 2026 close:</p>
 <div class="prewrap"><pre><code>{
   "eventType": "maMeetsLevel",
-  "date": "2026-12-18",
+  "date": "2026-12-28",
   "ma": "21-day",
-  "maValue": 341.79,
+  "maValue": 88.97,
   "kind": "level",
-  "price": 341.57,
+  "price": 89.1,
   "role": "RESISTANCE",
   "tf": "weekly",
-  "rating": 2
+  "rating": 3
 }</code></pre></div>
-<p>Read it as a sentence: <em>on December 18, 2026, AAPL’s 21-day moving average (at 341.79) newly met the weekly resistance level at 341.57 (rating 2/100).</em> An event with
+<p>Read it as a sentence: <em>on December 28, 2026, EWJ’s 21-day moving average (at 88.97) newly met the weekly resistance level at 89.1 (rating 3/100).</em> An event with
 <code>"kind": "band"</code> met a band instead of a single price, and
 <code>"kind": "storm edge"</code> met the edge of a storm range.</p>
 
@@ -364,13 +354,13 @@ trading range:</p>
   "kind": "Volatility storm",
   "lower": 639.85,
   "upper": 781.62,
-  "massS": 498,
-  "massR": 543,
-  "bands": 35,
-  "levels": 205,
+  "massS": 502,
+  "massR": 548,
+  "bands": 36,
+  "levels": 207,
   "cat": 5
 }</code></pre></div>
-<p>Read it as: a volatility storm spanning 639.85–781.62, built from 35 chained bands covering 205 levels, with mass 1041 (support 498, resistance 543) — Category 5. A storm’s <code>cat</code> (category) grades
+<p>Read it as: a volatility storm spanning 639.85–781.62, built from 36 chained bands covering 207 levels, with mass 1050 (support 502, resistance 548) — Category 5. A storm’s <code>cat</code> (category) grades
 its mass on a five-step scale: Category 1 under 100, Category 2 from
 100–249, Category 3 from 250–499, Category 4 from 500–999, and
 Category 5 at 1000 and above.</p>
@@ -397,8 +387,8 @@ Category 5 at 1000 and above.</p>
   <dt>Alert event (“MA meets level”)</dt>
   <dd>An MA flag that is <em>new</em>: the moving average was not on that
       level, band or storm edge at the previous close, and it is now.
-      Events are the “what changed at this close” list — 483 of
-      them across 95 tickers at the December 18, 2026 close.</dd>
+      Events are the “what changed at this close” list — 137 of
+      them across 10 tickers at the December 28, 2026 close.</dd>
   <dt>Storm</dt>
   <dd>A structure of two or more bands chained together (bands link when
       they overlap or sit within a short gap). A chain of support bands is
@@ -443,7 +433,7 @@ Category 5 at 1000 and above.</p>
 <ul>
   <li><strong>Freshness is printed, never implied.</strong> Every answer
       carries <code>dataThrough</code>. This release’s data runs through
-      December 18, 2026; if that date matters to you, check
+      December 28, 2026; if that date matters to you, check
       <code>meta.json</code> before quoting numbers.</li>
   <li><strong>Timeframes:</strong> this static site carries every timeframe
       in each per-ticker file; filter on each level’s <code>tf</code> field.
@@ -462,8 +452,8 @@ Category 5 at 1000 and above.</p>
       promise belongs to the service form; the static form’s
       promise is that every file it does carry is the service’s
       own answer, byte for byte.</li>
-  <li><strong>Versions:</strong> the API version (v0.1.0) and the
-      Lens release (v2.2.4) are separate lines — the API can gain
+  <li><strong>Versions:</strong> the API version (v0.1.1) and the
+      Lens release (v2.4.0) are separate lines — the API can gain
       a surface (like storms) without the underlying Lens data changing,
       and the data can refresh without the API changing.</li>
 </ul>

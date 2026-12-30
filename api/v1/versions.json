@@ -1,7 +1,7 @@
 {
  "product": "Grasshopper Lens API",
- "apiVersion": "0.1.0",
- "current": "data_v160",
+ "apiVersion": "0.1.1",
+ "current": "data_v167",
  "note": "Each dataset is labeled with the Lens release that published it and its own data-through date, from the Lens release records \u2014 see build_history.py. Releases do not map 1:1 to datasets; alsoRodeBy lists the later releases that rode the same dataset.",
  "versions": [
   {
@@ -137,15 +137,44 @@
     "levels",
     "bands",
     "maFlags",
+    "events"
+   ],
+   "current": false,
+   "alsoRodeBy": [
+    "2.2.3"
+   ],
+   "note": "The Dec 18, 2026 fold-in, first published by Lens v2.2.2. Lens v2.2.3 (version stamps) and v2.2.4 (storms) rode it; the API serves it under its current label, v2.2.4. It was the current dataset until data_v167 succeeded it.",
+   "events": {
+    "count": 483,
+    "tickers": 95,
+    "date": "2026-12-18",
+    "priorDataset": "data_v159"
+   },
+   "firstPublishedBy": "2.2.2"
+  },
+  {
+   "dataset": "data_v167",
+   "lensRelease": "2.4.0",
+   "pageVersion": "1.14.0",
+   "dataThrough": "2026-12-28",
+   "spyClose": 738.58,
+   "tickers": 116,
+   "surfaces": [
+    "levels",
+    "bands",
+    "maFlags",
     "events",
     "storms"
    ],
    "current": true,
-   "alsoRodeBy": [
-    "2.2.3"
-   ],
-   "note": "The Dec 18, 2026 fold-in, first published by Lens v2.2.2. Lens v2.2.3 (version stamps) and v2.2.4 (storms) rode it; the API serves it under its current label, v2.2.4. This is the current dataset \u2014 the same files as data/, events/ and storms/, not a vendored copy.",
-   "firstPublishedBy": "2.2.2"
+   "alsoRodeBy": [],
+   "note": "The Dec 28, 2026 fold-in, first published by Lens v2.4.0. The universe grows from 106 to 116 tickers: ten Tier-2 names (EWJ, IBIT, ITB, MELI, MUB, SLV, SOFI, TLT, XBI, XLU) publish their first datasets. Lens datasets data_v161 through data_v166 were never published by this API, so the retained sequence jumps from data_v160 to data_v167. This is the current dataset \u2014 the same files as data/, events/ and storms/, not a vendored copy.",
+   "events": {
+    "count": 926,
+    "tickers": 113,
+    "date": "2026-12-28",
+    "priorDataset": "data_v163 flags (= the page MA_PREV_FLAG_KEYS set); empty for the six Tier-1 and ten Tier-2 tickers"
+   }
   }
  ]
 }

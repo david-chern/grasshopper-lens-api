@@ -8,8 +8,7 @@
   "levels",
   "bands",
   "maFlags",
-  "events",
-  "storms"
+  "events"
  ],
  "count": 308,
  "levels": [
@@ -4500,59 +4499,6 @@
    "band": "285.40\u2013287.88",
    "role": "RESISTANCE",
    "bstr": "6/100"
-  }
- ],
- "stormCount": 5,
- "storms": [
-  {
-   "kind": "Volatility storm",
-   "lower": 277.6,
-   "upper": 297.25,
-   "massS": 114,
-   "massR": 112,
-   "bands": 11,
-   "levels": 48,
-   "cat": 2
-  },
-  {
-   "kind": "Volatility storm",
-   "lower": 272.51,
-   "upper": 275.78,
-   "massS": 11,
-   "massR": 5,
-   "bands": 2,
-   "levels": 6,
-   "cat": 1
-  },
-  {
-   "kind": "Volatility storm",
-   "lower": 241.2,
-   "upper": 269.39,
-   "massS": 167,
-   "massR": 217,
-   "bands": 18,
-   "levels": 93,
-   "cat": 3
-  },
-  {
-   "kind": "Volatility storm",
-   "lower": 213.51,
-   "upper": 235.66,
-   "massS": 179,
-   "massR": 220,
-   "bands": 17,
-   "levels": 81,
-   "cat": 3
-  },
-  {
-   "kind": "Volatility storm",
-   "lower": 198.98,
-   "upper": 212.35,
-   "massS": 147,
-   "massR": 71,
-   "bands": 11,
-   "levels": 50,
-   "cat": 2
   }
  ]
 }
